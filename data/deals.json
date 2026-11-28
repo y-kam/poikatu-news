@@ -229600,17 +229600,16 @@
    "site": "point_island",
    "deal_id": "0410521",
    "title": "apollostation THE PLATINUM",
-   "points_text": "277200ポイント",
-   "yen": 27720.0,
+   "points_text": "220000ポイント",
+   "yen": 22000.0,
    "percent": null,
    "url": "https://www.point-island.com/ct.asp?adv=0410521",
    "condition": "カード発行",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-28",
-   "renewed_at": "2026-11-28 05:00",
-   "renewed_from": "220000ポイント"
+   "last_seen": "2026-11-29",
+   "renew_hold": true
   },
   "point_island:mSMRI11": {
    "site": "point_island",
@@ -294629,7 +294628,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "site_new": false,
    "renew_hold": true
   },
@@ -295102,7 +295101,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-29",
    "site_new": false,
    "renew_hold": true
   },
@@ -296121,7 +296120,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-29",
    "renewed_at": "2026-09-02 13:00",
    "renewed_from": "315P"
   },
@@ -407743,17 +407742,17 @@
    "site": "moppy",
    "deal_id": "162058",
    "title": "占い館プレミアムコース",
-   "points_text": "1,700P",
-   "yen": 1700.0,
+   "points_text": "1,800P",
+   "yen": 1800.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=162058",
    "condition": "新規有料会員登録",
    "seeded": false,
    "first_seen": "2026-08-28",
    "first_seen_at": "2026-08-28 13:00",
-   "last_seen": "2026-08-28",
+   "last_seen": "2026-11-29",
    "site_new": true,
-   "renewed_at": "2026-11-27 21:16"
+   "renewed_at": "2026-11-29 05:00"
   },
   "moppy:162057": {
    "site": "moppy",
@@ -472785,7 +472784,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "backfill_dated": true,
    "site_new": false,
    "renew_hold": true
@@ -472818,7 +472817,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-29",
    "backfill_dated": true,
    "site_new": false
   },
@@ -473061,7 +473060,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-09-22",
+   "last_seen": "2026-11-29",
    "backfill_dated": true,
    "site_new": false
   },
@@ -474320,7 +474319,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-02",
+   "last_seen": "2026-11-29",
    "backfill_dated": true,
    "site_new": false
   },
@@ -474400,7 +474399,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-29",
    "backfill_dated": true,
    "site_new": false
   },
@@ -501837,7 +501836,7 @@
    "seeded": false,
    "first_seen": "2026-09-10",
    "first_seen_at": "2026-09-10 01:00",
-   "last_seen": "2026-10-10",
+   "last_seen": "2026-11-29",
    "site_new": false
   },
   "moppy:161320": {
@@ -502053,7 +502052,7 @@
    "seeded": false,
    "first_seen": "2026-09-10",
    "first_seen_at": "2026-09-10 01:00",
-   "last_seen": "2026-10-26",
+   "last_seen": "2026-11-29",
    "site_new": false
   },
   "moppy:157261": {
@@ -585694,17 +585693,16 @@
    "site": "point_land",
    "deal_id": "0410521",
    "title": "apollostation THE PLATINUM",
-   "points_text": "277200ポイント",
-   "yen": 27720.0,
+   "points_text": "220000ポイント",
+   "yen": 22000.0,
    "percent": null,
    "url": "https://www.point-land.net/cert.asp?adv=0410521",
    "condition": "カード発行",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-28",
-   "renewed_at": "2026-11-28 05:00",
-   "renewed_from": "220000ポイント"
+   "last_seen": "2026-11-29",
+   "renew_hold": true
   },
   "point_land:11145091": {
    "site": "point_land",
@@ -639695,7 +639693,7 @@
    "seeded": false,
    "first_seen": "2026-09-17",
    "first_seen_at": "2026-09-17 15:00",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-29",
    "site_new": false
   },
   "moppy:152666": {
@@ -639710,7 +639708,7 @@
    "seeded": false,
    "first_seen": "2026-09-17",
    "first_seen_at": "2026-09-17 15:00",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-29",
    "site_new": false
   },
   "moppy:135486": {
@@ -639725,7 +639723,7 @@
    "seeded": false,
    "first_seen": "2026-09-17",
    "first_seen_at": "2026-09-17 15:00",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-29",
    "site_new": false
   },
   "moppy:145192": {
@@ -780639,7 +780637,7 @@
    "seeded": false,
    "first_seen": "2026-11-10",
    "first_seen_at": "2026-11-10 21:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "site_new": false
   },
   "pointtown:11177": {
@@ -798541,7 +798539,7 @@
    "seeded": false,
    "first_seen": "2026-11-18",
    "first_seen_at": "2026-11-18 21:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "site_new": false
   },
   "moppy:162441": {
@@ -804875,7 +804873,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "site_new": false,
    "renewed_at": "2026-11-28 05:00"
   },
@@ -808219,7 +808217,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "poikatsu_club:22297": {
    "site": "poikatsu_club",
@@ -808592,7 +808590,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 01:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "renewed_at": "2026-11-25 21:00",
    "renewed_from": "54pt"
   },
@@ -810422,7 +810420,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "pointchips:1476": {
    "site": "pointchips",
@@ -810991,7 +810989,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 21:00",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "mikoshi_mall:4066": {
    "site": "mikoshi_mall",
@@ -811969,7 +811967,7 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 11:00",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "pointchips:1520": {
    "site": "pointchips",
@@ -814440,7 +814438,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 13:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "delisted_at": "2026-11-27"
   },
   "warau:209659": {
@@ -814700,7 +814698,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 15:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "delisted_at": "2026-11-28"
   },
   "warau:209669": {

@@ -1149,8 +1149,8 @@
    "first_seen": "2026-07-05",
    "last_seen": "2026-11-29",
    "condition": "口座開設後、 45日以内に新規ポジション10万通貨以上取引",
-   "site_new": false,
-   "renewed_at": "2026-11-29 01:00",
+   "site_new": true,
+   "renewed_at": "2026-11-29 13:15",
    "renewed_from": "3,000P"
   },
   "moppy:159795": {
@@ -78319,7 +78319,7 @@
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-11-26",
-   "site_new": true,
+   "site_new": false,
    "renew_hold": true
   },
   "moppy:154905": {
@@ -78350,7 +78350,8 @@
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-11-29",
-   "site_new": false
+   "site_new": true,
+   "renewed_at": "2026-11-29 13:15"
   },
   "moppy:154474": {
    "site": "moppy",
@@ -79674,8 +79675,7 @@
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-11-26",
-   "site_new": true,
-   "renewed_at": "2026-11-26 13:16"
+   "site_new": false
   },
   "moppy:155880": {
    "site": "moppy",
@@ -777135,7 +777135,8 @@
    "first_seen": "2026-11-09",
    "first_seen_at": "2026-11-09 21:00",
    "last_seen": "2026-11-29",
-   "site_new": false
+   "site_new": true,
+   "renewed_at": "2026-11-29 13:15"
   },
   "pointtown:10712": {
    "site": "pointtown",
@@ -809468,9 +809469,7 @@
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 15:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-28 01:00",
-   "renewed_from": "250pt"
+   "site_new": false
   },
   "amefri:142928": {
    "site": "amefri",
@@ -809485,8 +809484,7 @@
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 15:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-28 01:00"
+   "site_new": false
   },
   "amefri:142927": {
    "site": "amefri",
@@ -809793,8 +809791,7 @@
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-28 01:00"
+   "site_new": false
   },
   "amefri:142936": {
    "site": "amefri",
@@ -809809,8 +809806,7 @@
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-28 01:00"
+   "site_new": false
   },
   "amefri:142935": {
    "site": "amefri",
@@ -809825,7 +809821,7 @@
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
    "last_seen": "2026-11-25",
-   "site_new": true
+   "site_new": false
   },
   "amefri:142933": {
    "site": "amefri",
@@ -809840,8 +809836,7 @@
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-28 01:00"
+   "site_new": false
   },
   "amefri:142940": {
    "site": "amefri",
@@ -810689,8 +810684,7 @@
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 21:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-28 01:00"
+   "site_new": false
   },
   "amefri:142945": {
    "site": "amefri",
@@ -810705,8 +810699,7 @@
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 21:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-28 01:00"
+   "site_new": false
   },
   "amefri:142944": {
    "site": "amefri",
@@ -810721,8 +810714,7 @@
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 21:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-28 01:00"
+   "site_new": false
   },
   "amefri:142949": {
    "site": "amefri",
@@ -811246,7 +811238,8 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
    "last_seen": "2026-11-26",
-   "site_new": true
+   "site_new": true,
+   "dead_streak": 1
   },
   "warau:209605": {
    "site": "warau",
@@ -811316,7 +811309,8 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-11-27",
+   "dead_streak": 1
   },
   "warau:209519": {
    "site": "warau",
@@ -811330,7 +811324,8 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-11-27",
+   "dead_streak": 1
   },
   "warau:209119": {
    "site": "warau",
@@ -811344,7 +811339,8 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-11-27",
+   "dead_streak": 1
   },
   "warau:206271": {
    "site": "warau",
@@ -811763,8 +811759,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 10:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "amefri:142961": {
    "site": "amefri",
@@ -811779,8 +811774,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 10:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "amefri:142960": {
    "site": "amefri",
@@ -811795,8 +811789,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 10:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "poikatsu_club:22336": {
    "site": "poikatsu_club",
@@ -811895,8 +811888,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 11:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "amefri:142966": {
    "site": "amefri",
@@ -811911,8 +811903,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 11:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "amefri:142965": {
    "site": "amefri",
@@ -811927,8 +811918,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 11:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "poikatsu_club:22284": {
    "site": "poikatsu_club",
@@ -812227,8 +812217,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 13:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "amefri:142969": {
    "site": "amefri",
@@ -812243,8 +812232,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 13:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "amefri:142968": {
    "site": "amefri",
@@ -812259,8 +812247,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 13:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "amefri:142828": {
    "site": "amefri",
@@ -812505,7 +812492,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 17:00",
    "last_seen": "2026-11-26",
-   "site_new": true
+   "site_new": false
   },
   "warau:209637": {
    "site": "warau",
@@ -812764,8 +812751,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 17:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "amefri:142979": {
    "site": "amefri",
@@ -812780,8 +812766,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 17:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "amefri:142978": {
    "site": "amefri",
@@ -812796,8 +812781,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 17:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "ponta_bonuspark:4680": {
    "site": "ponta_bonuspark",
@@ -813289,8 +813273,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 21:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "amefri:142999": {
    "site": "amefri",
@@ -813305,8 +813288,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 21:00",
    "last_seen": "2026-11-29",
-   "site_new": true,
-   "renewed_at": "2026-11-29 01:00"
+   "site_new": false
   },
   "kurashiru_reward:20427": {
    "site": "kurashiru_reward",
@@ -813616,7 +813598,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 01:00",
    "last_seen": "2026-11-27",
-   "site_new": true
+   "site_new": false
   },
   "powl:47556": {
    "site": "powl",
@@ -815971,7 +815953,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
    "last_seen": "2026-11-29",
-   "site_new": true
+   "site_new": false
   },
   "amefri:143024": {
    "site": "amefri",
@@ -815986,7 +815968,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
    "last_seen": "2026-11-29",
-   "site_new": true
+   "site_new": false
   },
   "entamenet:g188686043": {
    "site": "entamenet",
@@ -816833,7 +816815,7 @@
    "first_seen": "2026-11-28",
    "first_seen_at": "2026-11-28 05:00",
    "last_seen": "2026-11-29",
-   "dead_streak": 2
+   "delisted_at": "2026-11-29"
   },
   "hapitas:104673": {
    "site": "hapitas",

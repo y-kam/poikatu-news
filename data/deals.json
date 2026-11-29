@@ -125943,16 +125943,17 @@
    "site": "powl",
    "deal_id": "19429",
    "title": "Qoo10（キューテン）※購入金額の制限なし！リピートOK！",
-   "points_text": "7%還元",
+   "points_text": "8%還元",
    "yen": null,
-   "percent": 7.0,
+   "percent": 8.0,
    "url": "https://web.powl.jp/reward/19429",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-11-29",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-11-29 13:00",
+   "renewed_from": "7%還元"
   },
   "powl:6445": {
    "site": "powl",
@@ -796222,7 +796223,7 @@
    "seeded": false,
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 15:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "renew_hold": true
   },
   "pointtown:11187": {
@@ -805031,7 +805032,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "site_new": false,
    "renewed_at": "2026-11-28 11:00"
   },
@@ -805047,7 +805048,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "site_new": false,
    "renewed_at": "2026-11-28 13:00"
   },
@@ -805063,7 +805064,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "site_new": false,
    "renewed_at": "2026-11-28 13:00"
   },
@@ -805079,7 +805080,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "site_new": false,
    "renewed_at": "2026-11-28 13:00"
   },
@@ -807026,7 +807027,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 11:00",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "poikatsu_club:22279": {
    "site": "poikatsu_club",
@@ -807040,7 +807041,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 11:00",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "poikatsu_club:22278": {
    "site": "poikatsu_club",
@@ -807054,7 +807055,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 11:00",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "warau:209517": {
    "site": "warau",
@@ -808343,7 +808344,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "gendama:1599727": {
    "site": "gendama",
@@ -815780,7 +815781,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "warau:209709": {
    "site": "warau",
@@ -815794,7 +815795,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "warau:209710": {
    "site": "warau",
@@ -815808,7 +815809,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "warau:209689": {
    "site": "warau",
@@ -816916,6 +816917,20 @@
    "seeded": false,
    "first_seen": "2026-11-29",
    "first_seen_at": "2026-11-29 01:00",
+   "last_seen": "2026-11-29"
+  },
+  "poikatsu_club:22366": {
+   "site": "poikatsu_club",
+   "deal_id": "22366",
+   "title": "11月限定！100以上還元！Paddy（男性のみ）",
+   "points_text": "16000pt",
+   "yen": 16000.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/22366",
+   "condition": "<p>新規アプリインストール後、男性初回月額登録<br class=\"hard-break\">※対象プラン：1ヶ月プラン、3ヶ月プラン<br class=\"hard-break\">※アプリインストールのみではポイント通帳に反映されません。<br class=\"hard-break\"><br class=\"hard-break\">【却下条件】<br class=\"hard-break\">●<span style=\"color: rgb(17, 17, 17)\">PCなどでアプリを経由せずにご登録された場合</span><br class=\"hard-break\">●<span style=\"color: rgb(17, 17, 17)\">女性のご登録</span><br class=\"hard-break\">●<span style=\"color: rgb(17, 17, 17)\">過去にpaddyの有料プランへご登録されたことがある方</span><br class=\"hard-break\">●<span style=\"color: rgb(17, 17, 17)\">登録後すぐのキャンセル、解約</span><br class=\"hard-break\">●同一ユーザー／IPでの2回目以降の利用<br class=\"hard-break\">●広告主へ直接お問い合わせする事を固く禁じます。<br class=\"hard-break\">●不備・不正・虚偽・架空・重複・いたずら・キャンセル・未入金・返品<br class=\"hard-break\"><br class=\"hard-break\">【ポイント未反映／否認】<br class=\"hard-break\">広告先の下記情報を記載のうえ、ポイ活倶楽部にお問い合わせください。<br class=\"hard-break\">──────────<br class=\"hard-break\">〇調査可能期間：<br class=\"hard-break\">ご利用日より30日以内<br class=\"hard-break\"><br class=\"hard-break\">〇必須情報：<br class=\"hard-break\">・お名前（氏名）<br class=\"hard-break\">・メールアドレス<br class=\"hard-break\">・ご登録完了メール<br class=\"hard-break\">・決済番号（決済完了メールまたは購入履歴に記載の番号）<br class=\"hard-break\">──────────<br class=\"hard-break\">※ポイントに関するお問い合わせは、必ずポイ活倶楽部までお願いいたします。</p>",
+   "seeded": false,
+   "first_seen": "2026-11-29",
+   "first_seen_at": "2026-11-29 13:00",
    "last_seen": "2026-11-29"
   }
  }

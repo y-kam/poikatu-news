@@ -292655,7 +292655,7 @@
    "first_seen": "2026-07-09",
    "first_seen_at": "2026-07-09 15:00",
    "last_seen": "2026-11-26",
-   "site_new": true,
+   "site_new": false,
    "renew_hold": true
   },
   "pointtown:10770": {
@@ -342481,8 +342481,7 @@
    "first_seen": "2026-07-24",
    "first_seen_at": "2026-07-24 11:00",
    "last_seen": "2026-11-27",
-   "site_new": true,
-   "renewed_at": "2026-11-26 21:16"
+   "site_new": false
   },
   "warau:204901": {
    "site": "warau",
@@ -343381,9 +343380,7 @@
    "first_seen": "2026-07-24",
    "first_seen_at": "2026-07-24 21:00",
    "last_seen": "2026-11-26",
-   "site_new": true,
-   "renewed_at": "2026-11-26 13:16",
-   "renewed_from": "16,000P"
+   "site_new": false
   },
   "moppy:159444": {
    "site": "moppy",
@@ -780107,8 +780104,7 @@
    "first_seen": "2026-11-10",
    "first_seen_at": "2026-11-10 17:00",
    "last_seen": "2026-11-26",
-   "site_new": true,
-   "renewed_at": "2026-11-26 21:16"
+   "site_new": false
   },
   "warau:208983": {
    "site": "warau",
@@ -807514,7 +807510,7 @@
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
    "last_seen": "2026-11-29",
-   "site_new": true
+   "site_new": false
   },
   "moppy:1853": {
    "site": "moppy",
@@ -811247,7 +811243,7 @@
    "first_seen_at": "2026-11-26 01:00",
    "last_seen": "2026-11-26",
    "site_new": true,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "warau:209605": {
    "site": "warau",
@@ -811318,7 +811314,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
    "last_seen": "2026-11-27",
-   "dead_streak": 1
+   "delisted_at": "2026-11-29"
   },
   "warau:209519": {
    "site": "warau",
@@ -811333,7 +811329,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
    "last_seen": "2026-11-27",
-   "dead_streak": 1
+   "delisted_at": "2026-11-29"
   },
   "warau:209119": {
    "site": "warau",
@@ -811348,7 +811344,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
    "last_seen": "2026-11-27",
-   "dead_streak": 1
+   "delisted_at": "2026-11-29"
   },
   "warau:206271": {
    "site": "warau",

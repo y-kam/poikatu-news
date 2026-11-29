@@ -68100,17 +68100,16 @@
    "site": "line_catalog",
    "deal_id": "yahooshopping",
    "title": "Yahoo!ショッピング｜ヤフーショッピング【リピート購入OK】",
-   "points_text": "1.2%還元",
+   "points_text": "0.5%還元",
    "yen": null,
-   "percent": 1.2,
+   "percent": 0.5,
    "url": "https://ec.line.me/shop/yahooshopping/",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-22 01:00",
-   "renewed_from": "0.5%還元"
+   "renew_hold": true
   },
   "line_catalog:qoo10": {
    "site": "line_catalog",
@@ -291299,18 +291298,17 @@
    "site": "moppy",
    "deal_id": "157048",
    "title": "11/30まで超還元★JCBカード S/ジェーシービーカードエス",
-   "points_text": "12,000P",
-   "yen": 12000.0,
+   "points_text": "11,000P",
+   "yen": 11000.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=157048",
    "condition": "申込から3ヶ月以内に、新規カード発行",
    "seeded": false,
    "first_seen": "2026-07-09",
    "first_seen_at": "2026-07-09 01:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "site_new": true,
-   "renewed_at": "2026-11-27 13:16",
-   "renewed_from": "10,000P"
+   "renew_hold": true
   },
   "moppy:148561": {
    "site": "moppy",
@@ -293567,7 +293565,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "renew_hold": true,
    "site_new": false
   },
@@ -293903,7 +293901,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "site_new": false
   },
   "moppy:161650": {
@@ -294007,7 +294005,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-30",
    "site_new": false
   },
   "moppy:160765": {
@@ -296239,7 +296237,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-30",
    "renewed_at": "2026-09-01 15:00",
    "renewed_from": "378P",
    "site_new": false
@@ -296454,7 +296452,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "renewed_at": "2026-09-04 17:00",
    "renewed_from": "147P"
   },
@@ -353783,7 +353781,7 @@
    "seeded": false,
    "first_seen": "2026-07-31",
    "first_seen_at": "2026-07-31 01:00",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "delisted_at": "2026-07-31",
    "renewed_at": "2026-10-02 21:00",
    "renewed_from": "0.8%"
@@ -473096,7 +473094,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "backfill_dated": true,
    "site_new": false,
    "renew_hold": true
@@ -473713,7 +473711,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "backfill_dated": true,
    "site_new": true,
    "renewed_at": "2026-10-29 05:00",
@@ -482156,7 +482154,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "backfill_dated": true,
    "site_new": false,
    "renewed_at": "2026-10-19 21:00",
@@ -502010,7 +502008,7 @@
    "seeded": false,
    "first_seen": "2026-09-10",
    "first_seen_at": "2026-09-10 01:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "site_new": false
   },
   "moppy:157245": {
@@ -510966,7 +510964,7 @@
    "seeded": false,
    "first_seen": "2026-09-15",
    "first_seen_at": "2026-09-15 01:00",
-   "last_seen": "2026-11-07",
+   "last_seen": "2026-11-30",
    "site_new": false
   },
   "moppy:157271": {
@@ -673997,7 +673995,7 @@
    "seeded": false,
    "first_seen": "2026-09-23",
    "first_seen_at": "2026-09-23 05:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "site_new": false
   },
   "hapitas:94384": {
@@ -683983,7 +683981,7 @@
    "seeded": false,
    "first_seen": "2026-09-29",
    "first_seen_at": "2026-09-29 05:00",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-30",
    "site_new": false
   },
   "moppy:145281": {
@@ -683998,7 +683996,7 @@
    "seeded": false,
    "first_seen": "2026-09-29",
    "first_seen_at": "2026-09-29 05:00",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "site_new": false
   },
   "hapitas:103372": {
@@ -724635,7 +724633,7 @@
    "seeded": false,
    "first_seen": "2026-10-15",
    "first_seen_at": "2026-10-15 01:00",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-30",
    "site_new": false
   },
   "amefri:112778": {
@@ -760204,7 +760202,7 @@
    "seeded": false,
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-11-30"
   },
   "point_museum:0409671": {
    "site": "point_museum",
@@ -767182,7 +767180,7 @@
    "seeded": false,
    "first_seen": "2026-11-04",
    "first_seen_at": "2026-11-04 17:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "point_stadium:v36249": {
    "site": "point_stadium",
@@ -804814,7 +804812,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "site_new": false,
    "renewed_at": "2026-11-28 01:00"
   },
@@ -804830,7 +804828,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "site_new": false,
    "renewed_at": "2026-11-28 05:00"
   },
@@ -804846,7 +804844,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "site_new": false,
    "renewed_at": "2026-11-28 08:00"
   },
@@ -808174,7 +808172,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22297": {
    "site": "poikatsu_club",
@@ -808188,7 +808186,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22300": {
    "site": "poikatsu_club",
@@ -808202,7 +808200,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22299": {
    "site": "poikatsu_club",
@@ -808216,7 +808214,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22296": {
    "site": "poikatsu_club",
@@ -808230,7 +808228,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22287": {
    "site": "poikatsu_club",
@@ -808563,7 +808561,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 01:00",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22292": {
    "site": "poikatsu_club",
@@ -808577,7 +808575,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 01:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22291": {
    "site": "poikatsu_club",
@@ -810378,7 +810376,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "pointchips:1476": {
    "site": "pointchips",
@@ -814698,7 +814696,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 15:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "warau:209667": {
    "site": "warau",
@@ -815750,7 +815748,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "warau:209709": {
    "site": "warau",
@@ -815764,7 +815762,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "warau:209710": {
    "site": "warau",
@@ -815778,7 +815776,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "warau:209689": {
    "site": "warau",
@@ -817006,6 +817004,20 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 01:00",
+   "last_seen": "2026-11-30"
+  },
+  "hapitas:104672": {
+   "site": "hapitas",
+   "deal_id": "104672",
+   "title": "【実質99％還元！】NMN|定期2回目購入　| 免疫分析研究センター",
+   "points_text": "6,100pt",
+   "yen": 6100.0,
+   "percent": null,
+   "url": "https://hapitas.jp/item/detail/itemid/104672/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-11-30",
+   "first_seen_at": "2026-11-30 05:00",
    "last_seen": "2026-11-30"
   }
  }

@@ -229791,7 +229791,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-09-01"
+   "last_seen": "2026-12-01"
   },
   "point_island:k4877": {
    "site": "point_island",
@@ -241296,7 +241296,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-08-28"
+   "last_seen": "2026-12-01"
   },
   "point_stadium:k4877": {
    "site": "point_stadium",
@@ -252846,13 +252846,13 @@
    "points_text": "350pt",
    "yen": 35.0,
    "percent": null,
-   "url": "https://www.nyandaful.jp/p_detail.asp?m=s25952",
+   "url": "https://www.nyandaful.jp/p_detail.asp?m=s25952&it=1",
    "condition": "P 無料会員登録で",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-08-28",
-   "renewed_at": "2026-08-19 21:00"
+   "last_seen": "2026-12-01",
+   "renewed_at": "2026-12-01 08:00"
   },
   "nyandaful:k4877": {
    "site": "nyandaful",
@@ -357843,7 +357843,7 @@
    "seeded": false,
    "first_seen": "2026-08-01",
    "first_seen_at": "2026-08-01 01:00",
-   "last_seen": "2026-08-26",
+   "last_seen": "2026-12-01",
    "delisted_at": "2026-10-02"
   },
   "nyandaful:s27072": {
@@ -389212,7 +389212,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-09-04"
+   "last_seen": "2026-12-01"
   },
   "point_museum:0411624": {
    "site": "point_museum",
@@ -809185,17 +809185,17 @@
    "site": "amefri",
    "deal_id": "142926",
    "title": "Solitaire Kingdom: Card Rush（多段階）【Android】",
-   "points_text": "31,820pt",
-   "yen": 3182.0,
+   "points_text": "32,040pt",
+   "yen": 3204.0,
    "percent": null,
    "url": "https://www.amefri.net/detail/id/142926",
    "condition": "条件達成",
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 13:00",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "site_new": false,
-   "renewed_at": "2026-11-30 15:00"
+   "renewed_at": "2026-12-01 08:00"
   },
   "amefri:142923": {
    "site": "amefri",
@@ -813460,7 +813460,7 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 21:00",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "renewed_at": "2026-11-30 17:00",
    "renewed_from": "57pt"
   },
@@ -820729,6 +820729,146 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 07:29",
+   "last_seen": "2026-12-01"
+  },
+  "powl:47406": {
+   "site": "powl",
+   "deal_id": "47406",
+   "title": "dwango.jp（ドワンゴ）825円コース以上（iOS）",
+   "points_text": "12,000pt",
+   "yen": 1200.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/47406",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 08:00",
+   "last_seen": "2026-12-01"
+  },
+  "powl:47407": {
+   "site": "powl",
+   "deal_id": "47407",
+   "title": "dwango.jp（ドワンゴ）825円コース以上（Android）",
+   "points_text": "12,000pt",
+   "yen": 1200.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/47407",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 08:00",
+   "last_seen": "2026-12-01"
+  },
+  "powl:47408": {
+   "site": "powl",
+   "deal_id": "47408",
+   "title": "animelo mix（アニメロミックス）825円コース以上（iOS）",
+   "points_text": "12,000pt",
+   "yen": 1200.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/47408",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 08:00",
+   "last_seen": "2026-12-01"
+  },
+  "powl:47409": {
+   "site": "powl",
+   "deal_id": "47409",
+   "title": "animelo mix（アニメロミックス）825円コース以上（Android）",
+   "points_text": "12,000pt",
+   "yen": 1200.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/47409",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 08:00",
+   "last_seen": "2026-12-01"
+  },
+  "powl:47410": {
+   "site": "powl",
+   "deal_id": "47410",
+   "title": "animelo mix（アニメロミックス）（iOS）",
+   "points_text": "5,600pt",
+   "yen": 560.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/47410",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 08:00",
+   "last_seen": "2026-12-01"
+  },
+  "powl:47411": {
+   "site": "powl",
+   "deal_id": "47411",
+   "title": "animelo mix（アニメロミックス）（Android）",
+   "points_text": "5,600pt",
+   "yen": 560.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/47411",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 08:00",
+   "last_seen": "2026-12-01"
+  },
+  "powl:47412": {
+   "site": "powl",
+   "deal_id": "47412",
+   "title": "dwango.jp（ドワンゴ）（iOS）",
+   "points_text": "5,600pt",
+   "yen": 560.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/47412",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 08:00",
+   "last_seen": "2026-12-01"
+  },
+  "powl:47413": {
+   "site": "powl",
+   "deal_id": "47413",
+   "title": "dwango.jp（ドワンゴ）（Android）",
+   "points_text": "5,600pt",
+   "yen": 560.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/47413",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 08:00",
+   "last_seen": "2026-12-01"
+  },
+  "poikatsu_club:22332": {
+   "site": "poikatsu_club",
+   "deal_id": "22332",
+   "title": "アニメロミックス（iOS）",
+   "points_text": "936pt",
+   "yen": 936.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/22332",
+   "condition": "【825円(税込)コース以上】登録で報酬獲得となります\nアプリのインストールは必要ございません\n※下記注意事項を読んだ上でご挑戦ください。ご挑戦された方は本注意事項に同意の上、ご利用するものとします※\n\n獲得条件達成期限はご登録日から起算して当日まで、\nお問い合わせ受付期限はご登録日から起算して30日以内までとなります。\n\n■注意事項\n・広告クリックから獲得に至るまで、同一の標準ブラウザ内で遷移されていない場合、獲得対象外となることがあります\n・キャンペーンは予告なく変更・終了する場合がございます\n・URLを他のユーザーに対し共有したり、コピーしたURLを用いたキャンペーン紹介はお控えください\n※コピーしたURLからのキャンペーンアクセスは獲得対象外となります\n\n■獲得対象外条件\n・softbank：2200円【税込】コース、3300円【税込】コース、5500円【税込】コース、11000円【税込】コースは非対応となります\n・docomo：3300円【税込】コース、5500円【税込】コース、11000円【税込】コースは非対応となります\n・クレジットカード決済での登録は獲得対象外\n・他のコースに登録履歴のある方は獲得対象外\n・登録履歴がある方は獲得対象外\n・同一ユーザーの2回目のお申し込み\n（過去サイトに登録したことがある場合は獲得対象外）\n・公共WiFiをご利用し獲得条件に到達した場合\n・他端末での同一IPからの獲得条件到達は獲得対象外となります\n※1端末目のみ有効になります\n・不備･不正･虚偽･いたずら･未入金･キャンセル\n・本キャンペーンページ以外からのお申し込み\n・日本国内以外からのアクセスまたは日本国以外のIPを利用したアクセスは獲得対象外\n・広告主に正常な申込でないと判断された場合\n・個人のブログやSNS等に記載されているリンクからアクセスした場合は獲得対象外\n・アドブロック（広告ブロック）を使用されている場合\n\n■お問い合わせに関して\n獲得条件達成後に報酬が未獲得の場合、本サイトのお問い合わせフォームよりご連絡ください。\n※広告主へ直接お問い合わせする事を固く禁じます。お問い合わせされた場合、いかなる理由があろうと報酬獲得対象外と致します。\n報酬未獲得に関する調査の際は下記が必要になりますのでご準備ください。\n獲得条件に到達した日時をご連絡ください。\n・ご登録情報（氏名、メールアドレス）\n\n※報酬未獲得につきまして、広告主側で調査が必要なため、1ヶ月以上お待たせする場合がございます",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 08:00",
+   "last_seen": "2026-12-01"
+  },
+  "poikatsu_club:22333": {
+   "site": "poikatsu_club",
+   "deal_id": "22333",
+   "title": "アニメロミックス（Android）",
+   "points_text": "936pt",
+   "yen": 936.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/22333",
+   "condition": "【825円(税込)コース以上】登録で報酬獲得となります\nアプリのインストールは必要ございません\n※下記注意事項を読んだ上でご挑戦ください。ご挑戦された方は本注意事項に同意の上、ご利用するものとします※\n\n獲得条件達成期限はご登録日から起算して当日まで、\nお問い合わせ受付期限はご登録日から起算して30日以内までとなります。\n\n■注意事項\n・広告クリックから獲得に至るまで、同一の標準ブラウザ内で遷移されていない場合、獲得対象外となることがあります\n・キャンペーンは予告なく変更・終了する場合がございます\n・URLを他のユーザーに対し共有したり、コピーしたURLを用いたキャンペーン紹介はお控えください\n※コピーしたURLからのキャンペーンアクセスは獲得対象外となります\n\n■獲得対象外条件\n・softbank：2200円【税込】コース、3300円【税込】コース、5500円【税込】コース、11000円【税込】コースは非対応となります\n・docomo：3300円【税込】コース、5500円【税込】コース、11000円【税込】コースは非対応となります\n・クレジットカード決済での登録は獲得対象外\n・他のコースに登録履歴のある方は獲得対象外\n・登録履歴がある方は獲得対象外\n・同一ユーザーの2回目のお申し込み\n（過去サイトに登録したことがある場合は獲得対象外）\n・公共WiFiをご利用し獲得条件に到達した場合\n・他端末での同一IPからの獲得条件到達は獲得対象外となります\n※1端末目のみ有効になります\n・不備･不正･虚偽･いたずら･未入金･キャンセル\n・本キャンペーンページ以外からのお申し込み\n・日本国内以外からのアクセスまたは日本国以外のIPを利用したアクセスは獲得対象外\n・広告主に正常な申込でないと判断された場合\n・個人のブログやSNS等に記載されているリンクからアクセスした場合は獲得対象外\n・アドブロック（広告ブロック）を使用されている場合\n\n■お問い合わせに関して\n獲得条件達成後に報酬が未獲得の場合、本サイトのお問い合わせフォームよりご連絡ください。\n※広告主へ直接お問い合わせする事を固く禁じます。お問い合わせされた場合、いかなる理由があろうと報酬獲得対象外と致します。\n報酬未獲得に関する調査の際は下記が必要になりますのでご準備ください。\n獲得条件に到達した日時をご連絡ください。\n・ご登録情報（氏名、メールアドレス）\n\n※報酬未獲得につきまして、広告主側で調査が必要なため、1ヶ月以上お待たせする場合がございます",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 08:00",
    "last_seen": "2026-12-01"
   }
  }

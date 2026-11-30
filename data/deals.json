@@ -50556,17 +50556,16 @@
    "site": "rebates",
    "deal_id": "25038",
    "title": "ADO電動アシスト自転車",
-   "points_text": "3.0%",
+   "points_text": "1.5%",
    "yen": null,
-   "percent": 3.0,
+   "percent": 1.5,
    "url": "https://www.rebates.jp/adoebike.jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-02 10:00",
-   "renewed_from": "1.5%"
+   "renew_hold": true
   },
   "rebates:25051": {
    "site": "rebates",
@@ -51108,9 +51107,9 @@
    "site": "rebates",
    "deal_id": "22361",
    "title": "BROOKS",
-   "points_text": "7.5%",
+   "points_text": "4.5%",
    "yen": null,
-   "percent": 7.5,
+   "percent": 4.5,
    "url": "https://www.rebates.jp/brooksrunning.co.com",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -52340,17 +52339,16 @@
    "site": "rebates",
    "deal_id": "20663",
    "title": "FlexiSpot",
-   "points_text": "6.0%",
+   "points_text": "4.5%",
    "yen": null,
-   "percent": 6.0,
+   "percent": 4.5,
    "url": "https://www.rebates.jp/flexispot.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-13 10:00",
-   "renewed_from": "4.5%"
+   "renew_hold": true
   },
   "rebates:25251": {
    "site": "rebates",
@@ -52981,8 +52979,8 @@
    "site": "rebates",
    "deal_id": "22235",
    "title": "JALカードCLUB EST（3種）",
-   "points_text": "7,000",
-   "yen": 7000.0,
+   "points_text": "4,950",
+   "yen": 4950.0,
    "percent": null,
    "url": "https://www.rebates.jp/jalcard.jal.co.com-clubest",
    "seeded": false,
@@ -52990,15 +52988,14 @@
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-01 10:00",
-   "renewed_from": "5,500"
+   "renew_hold": true
   },
   "rebates:22239": {
    "site": "rebates",
    "deal_id": "22239",
    "title": "JALカードVISA（2種）",
-   "points_text": "5,000",
-   "yen": 5000.0,
+   "points_text": "2,740",
+   "yen": 2740.0,
    "percent": null,
    "url": "https://www.rebates.jp/jalcard.jal.co.com-visa",
    "seeded": false,
@@ -53012,8 +53009,8 @@
    "site": "rebates",
    "deal_id": "22236",
    "title": "JALカードnavi",
-   "points_text": "2,500",
-   "yen": 2500.0,
+   "points_text": "2,055",
+   "yen": 2055.0,
    "percent": null,
    "url": "https://www.rebates.jp/jalcard.jal.co.com-navi",
    "seeded": false,
@@ -53021,15 +53018,14 @@
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-10-01 10:00",
-   "renewed_from": "2,055"
+   "renew_hold": true
   },
   "rebates:22237": {
    "site": "rebates",
    "deal_id": "22237",
    "title": "JALカードsuica（3種）",
-   "points_text": "2,750",
-   "yen": 2750.0,
+   "points_text": "2,740",
+   "yen": 2740.0,
    "percent": null,
    "url": "https://www.rebates.jp/jalcard.jal.co.com-suica",
    "seeded": false,
@@ -53043,8 +53039,8 @@
    "site": "rebates",
    "deal_id": "22240",
    "title": "JALカード（CLUB-A・ゴールド）",
-   "points_text": "7,750",
-   "yen": 7750.0,
+   "points_text": "4,950",
+   "yen": 4950.0,
    "percent": null,
    "url": "https://www.rebates.jp/jalcard.jal.co.com-gold",
    "seeded": false,
@@ -53052,8 +53048,7 @@
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-01 10:00",
-   "renewed_from": "4,950"
+   "renew_hold": true
   },
   "rebates:22234": {
    "site": "rebates",
@@ -54742,9 +54737,9 @@
    "site": "rebates",
    "deal_id": "25057",
    "title": "Qualit",
-   "points_text": "7.5%",
+   "points_text": "5.0%",
    "yen": null,
-   "percent": 7.5,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/yrl-qualit.com",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -55372,16 +55367,17 @@
    "site": "rebates",
    "deal_id": "14830",
    "title": "Shoplist",
-   "points_text": "4.5%",
+   "points_text": "10.0%",
    "yen": null,
-   "percent": 4.5,
+   "percent": 10.0,
    "url": "https://www.rebates.jp/shop-list",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-11-30 10:00",
+   "renewed_from": "4.5%"
   },
   "rebates:16320": {
    "site": "rebates",
@@ -55783,9 +55779,9 @@
    "site": "rebates",
    "deal_id": "16768",
    "title": "Travelist（国内格安航空券）",
-   "points_text": "4.5%",
+   "points_text": "3.0%",
    "yen": null,
-   "percent": 4.5,
+   "percent": 3.0,
    "url": "https://www.rebates.jp/travelist.com",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -56469,17 +56465,16 @@
    "site": "rebates",
    "deal_id": "24603",
    "title": "atmos公式サイト",
-   "points_text": "4.0%",
+   "points_text": "2.0%",
    "yen": null,
-   "percent": 4.0,
+   "percent": 2.0,
    "url": "https://www.rebates.jp/atmos-tokyo.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-25 10:00",
-   "renewed_from": "1.0%"
+   "renew_hold": true
   },
   "rebates:22613": {
    "site": "rebates",
@@ -56655,24 +56650,23 @@
    "site": "rebates",
    "deal_id": "24579",
    "title": "est（エスト）公式オンラインショップ",
-   "points_text": "6.0%",
+   "points_text": "2.0%",
    "yen": null,
-   "percent": 6.0,
+   "percent": 2.0,
    "url": "https://www.rebates.jp/onlineshop.est-online.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-19 10:00",
-   "renewed_from": "2.0%"
+   "renew_hold": true
   },
   "rebates:21192": {
    "site": "rebates",
    "deal_id": "21192",
    "title": "every frecious",
-   "points_text": "10,000",
-   "yen": 10000.0,
+   "points_text": "5,000",
+   "yen": 5000.0,
    "percent": null,
    "url": "https://www.rebates.jp/every.frecious.com",
    "seeded": false,
@@ -56680,8 +56674,7 @@
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-09 10:00",
-   "renewed_from": "5,000"
+   "renew_hold": true
   },
   "rebates:22748": {
    "site": "rebates",
@@ -61312,8 +61305,8 @@
    "site": "rebates",
    "deal_id": "23424",
    "title": "ディズニー英語システム",
-   "points_text": "200",
-   "yen": 200.0,
+   "points_text": "100",
+   "yen": 100.0,
    "percent": null,
    "url": "https://www.rebates.jp/world-family.co.jp",
    "seeded": false,
@@ -61321,8 +61314,7 @@
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-10-01 10:00",
-   "renewed_from": "100"
+   "renew_hold": true
   },
   "rebates:14703": {
    "site": "rebates",
@@ -61873,17 +61865,16 @@
    "site": "rebates",
    "deal_id": "20722",
    "title": "ヒューマンアカデミー通信講座",
-   "points_text": "7.5%",
+   "points_text": "3.5%",
    "yen": null,
-   "percent": 7.5,
+   "percent": 3.5,
    "url": "https://www.rebates.jp/tanomana.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-01 10:00",
-   "renewed_from": "3.5%"
+   "renew_hold": true
   },
   "rebates:13971": {
    "site": "rebates",
@@ -62094,17 +62085,16 @@
    "site": "rebates",
    "deal_id": "14708",
    "title": "フェリシモ",
-   "points_text": "7.0%",
+   "points_text": "3.0%",
    "yen": null,
-   "percent": 7.0,
+   "percent": 3.0,
    "url": "https://www.rebates.jp/felissimo",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-16 10:00",
-   "renewed_from": "3.0%"
+   "renew_hold": true
   },
   "rebates:18658": {
    "site": "rebates",
@@ -62326,17 +62316,16 @@
    "site": "rebates",
    "deal_id": "14751",
    "title": "プーマ公式ストア",
-   "points_text": "7.5%",
+   "points_text": "4.5%",
    "yen": null,
-   "percent": 7.5,
+   "percent": 4.5,
    "url": "https://www.rebates.jp/puma-jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-24 10:00",
-   "renewed_from": "4.5%"
+   "renew_hold": true
   },
   "rebates:24896": {
    "site": "rebates",
@@ -63358,9 +63347,9 @@
    "site": "rebates",
    "deal_id": "15502",
    "title": "レンズアップル",
-   "points_text": "4.5%",
+   "points_text": "3.0%",
    "yen": null,
-   "percent": 4.5,
+   "percent": 3.0,
    "url": "https://www.rebates.jp/lens-apple",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -63675,9 +63664,9 @@
    "site": "rebates",
    "deal_id": "18737",
    "title": "九州お取り寄せ本舗",
-   "points_text": "9.0%",
+   "points_text": "7.5%",
    "yen": null,
-   "percent": 9.0,
+   "percent": 7.5,
    "url": "https://www.rebates.jp/otoriyose_site",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -63747,9 +63736,9 @@
    "site": "rebates",
    "deal_id": "15797",
    "title": "伊藤久右衛門",
-   "points_text": "7.0%",
+   "points_text": "4.5%",
    "yen": null,
-   "percent": 7.0,
+   "percent": 4.5,
    "url": "https://www.rebates.jp/itohkyuemon.com",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -63762,9 +63751,9 @@
    "site": "rebates",
    "deal_id": "24215",
    "title": "元禄三年創業　山本山",
-   "points_text": "7.5%",
+   "points_text": "5.0%",
    "yen": null,
-   "percent": 7.5,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/yamamotoyama.co.jp",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -63877,17 +63866,16 @@
    "site": "rebates",
    "deal_id": "16941",
    "title": "大阪王将公式通販 本店",
-   "points_text": "5.0%",
+   "points_text": "2.5%",
    "yen": null,
-   "percent": 5.0,
+   "percent": 2.5,
    "url": "https://www.rebates.jp/o-ohsho.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-09-01 10:00",
-   "renewed_from": "2.5%"
+   "renew_hold": true
   },
   "rebates:15049": {
    "site": "rebates",
@@ -64583,8 +64571,8 @@
    "site": "rebates",
    "deal_id": "24519",
    "title": "楽天銀行口座開設",
-   "points_text": "1,500",
-   "yen": 1500.0,
+   "points_text": "225",
+   "yen": 225.0,
    "percent": null,
    "url": "https://www.rebates.jp/rakuten-bank.co.jp",
    "seeded": false,
@@ -64592,8 +64580,7 @@
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-02 13:00",
-   "renewed_from": "225"
+   "renew_hold": true
   },
   "rebates:15658": {
    "site": "rebates",
@@ -64688,8 +64675,8 @@
    "site": "rebates",
    "deal_id": "21220",
    "title": "生協の宅配 パルシステム",
-   "points_text": "1,000",
-   "yen": 1000.0,
+   "points_text": "429",
+   "yen": 429.0,
    "percent": null,
    "url": "https://www.rebates.jp/pal-system.co.com",
    "seeded": false,
@@ -64697,8 +64684,7 @@
    "last_seen": "2026-11-30",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-05 10:00",
-   "renewed_from": "429"
+   "renew_hold": true
   },
   "rebates:16674": {
    "site": "rebates",
@@ -64961,9 +64947,9 @@
    "site": "rebates",
    "deal_id": "22143",
    "title": "衹園辻利",
-   "points_text": "7.0%",
+   "points_text": "5.0%",
    "yen": null,
-   "percent": 7.0,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/shop.giontsujiri.co.com",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -64976,9 +64962,9 @@
    "site": "rebates",
    "deal_id": "16235",
    "title": "西川ストア公式",
-   "points_text": "8.0%",
+   "points_text": "3.0%",
    "yen": null,
-   "percent": 8.0,
+   "percent": 3.0,
    "url": "https://www.rebates.jp/nishikawa-store.com",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -125931,16 +125917,17 @@
    "site": "powl",
    "deal_id": "19429",
    "title": "Qoo10（キューテン）※購入金額の制限なし！リピートOK！",
-   "points_text": "7%還元",
+   "points_text": "8%還元",
    "yen": null,
-   "percent": 7.0,
+   "percent": 8.0,
    "url": "https://web.powl.jp/reward/19429",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-11-30",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-11-30 10:00",
+   "renewed_from": "7%還元"
   },
   "powl:6445": {
    "site": "powl",
@@ -291860,9 +291847,9 @@
    "site": "rebates",
    "deal_id": "25363",
    "title": "Accor Plus",
-   "points_text": "5.0%",
+   "points_text": "4.0%",
    "yen": null,
-   "percent": 5.0,
+   "percent": 4.0,
    "url": "https://www.rebates.jp/accorplus.com",
    "condition": "",
    "seeded": false,
@@ -318379,8 +318366,8 @@
    "site": "moppy",
    "deal_id": "161599",
    "title": "DMM JCBカード",
-   "points_text": "5,000P",
-   "yen": 5000.0,
+   "points_text": "5,500P",
+   "yen": 5500.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=161599",
    "condition": "新規カード発行（受け取り確認必須）",
@@ -318389,7 +318376,8 @@
    "first_seen_at": "2026-07-11 01:00",
    "last_seen": "2026-11-30",
    "site_new": true,
-   "renew_hold": true
+   "renewed_at": "2026-11-30 10:00",
+   "renewed_from": "5,000P"
   },
   "moppy:160952": {
    "site": "moppy",
@@ -322028,17 +322016,17 @@
    "site": "moppy",
    "deal_id": "140425",
    "title": "★超還元★JCB CARD W/JCB CARD W plus L(39歳以下限定)",
-   "points_text": "14,000P",
-   "yen": 14000.0,
+   "points_text": "13,000P",
+   "yen": 13000.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=140425",
    "condition": "申込後、3ヶ月以内の新規カード発行",
    "seeded": false,
    "first_seen": "2026-07-14",
    "first_seen_at": "2026-07-14 01:00",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "site_new": true,
-   "renewed_at": "2026-11-24 21:16"
+   "renew_hold": true
   },
   "moppy:147143": {
    "site": "moppy",
@@ -375837,7 +375825,7 @@
    "seeded": false,
    "first_seen": "2026-08-13",
    "first_seen_at": "2026-08-13 15:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "delisted_at": "2026-08-26",
    "renewed_at": "2026-11-12 11:00",
    "renewed_from": "51,000コイン"
@@ -500065,15 +500053,17 @@
    "site": "kurashiru_reward",
    "deal_id": "18845",
    "title": "ドコモ光",
-   "points_text": "2,400,000コイン",
-   "yen": 24000.0,
+   "points_text": "2,640,000コイン",
+   "yen": 26400.0,
    "percent": null,
    "url": "https://www.rewards.kurashiru.com/ads/18845",
    "condition": "新規WEBお申込み後、60日以内の回線開通 で",
    "seeded": false,
    "first_seen": "2026-09-09",
    "first_seen_at": "2026-09-09 15:12",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-11-30",
+   "renewed_at": "2026-11-30 10:00",
+   "renewed_from": "2,400,000コイン"
   },
   "kurashiru_reward:18843": {
    "site": "kurashiru_reward",
@@ -718779,15 +718769,17 @@
    "site": "kurashiru_reward",
    "deal_id": "19455",
    "title": "ウォーターワン（サーバーレンタル料永年無料）",
-   "points_text": "1,000,000コイン",
-   "yen": 10000.0,
+   "points_text": "1,200,000コイン",
+   "yen": 12000.0,
    "percent": null,
    "url": "https://www.rewards.kurashiru.com/ads/19455",
    "condition": "新規契約後サーバー設置 で",
    "seeded": false,
    "first_seen": "2026-10-09",
    "first_seen_at": "2026-10-09 13:00",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-11-30",
+   "renewed_at": "2026-11-30 10:00",
+   "renewed_from": "1,000,000コイン"
   },
   "powl:42389": {
    "site": "powl",
@@ -804999,7 +804991,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "site_new": false,
    "renewed_at": "2026-11-28 11:00"
   },
@@ -805015,7 +805007,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "site_new": false,
    "renewed_at": "2026-11-28 13:00"
   },
@@ -805031,7 +805023,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "site_new": false,
    "renewed_at": "2026-11-28 13:00"
   },
@@ -805995,7 +805987,7 @@
    "seeded": false,
    "first_seen": "2026-11-21",
    "first_seen_at": "2026-11-21 01:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22274": {
    "site": "poikatsu_club",
@@ -806998,7 +806990,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 11:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22279": {
    "site": "poikatsu_club",
@@ -807012,7 +807004,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 11:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22278": {
    "site": "poikatsu_club",
@@ -807026,7 +807018,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 11:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "warau:209517": {
    "site": "warau",
@@ -808273,7 +808265,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22290": {
    "site": "poikatsu_club",
@@ -808301,7 +808293,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "poikatsu_club:22288": {
    "site": "poikatsu_club",
@@ -808315,7 +808307,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "gendama:1599727": {
    "site": "gendama",
@@ -815843,7 +815835,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-11-30"
   },
   "warau:209665": {
    "site": "warau",

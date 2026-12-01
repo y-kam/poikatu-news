@@ -50514,16 +50514,17 @@
    "site": "rebates",
    "deal_id": "15173",
    "title": "@cosme SHOPPING",
-   "points_text": "1.0%",
+   "points_text": "2.0%",
    "yen": null,
-   "percent": 1.0,
+   "percent": 2.0,
    "url": "https://www.rebates.jp/cosmeshopping",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-01",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-01 10:00",
+   "renewed_from": "1.0%"
   },
   "rebates:22644": {
    "site": "rebates",
@@ -53802,16 +53803,17 @@
    "site": "rebates",
    "deal_id": "21646",
    "title": "MARK & LONA",
-   "points_text": "4.5%",
+   "points_text": "6.0%",
    "yen": null,
-   "percent": 4.5,
+   "percent": 6.0,
    "url": "https://www.rebates.jp/markandlona.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-01",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-01 10:00",
+   "renewed_from": "4.5%"
   },
   "rebates:21789": {
    "site": "rebates",
@@ -54255,9 +54257,9 @@
    "site": "rebates",
    "deal_id": "20170",
    "title": "Naturecan",
-   "points_text": "7.5%",
+   "points_text": "6.5%",
    "yen": null,
-   "percent": 7.5,
+   "percent": 6.5,
    "url": "https://www.rebates.jp/naturecan.jp",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -56933,16 +56935,17 @@
    "site": "rebates",
    "deal_id": "23824",
    "title": "to/one(トーン)",
-   "points_text": "3.5%",
+   "points_text": "4.0%",
    "yen": null,
-   "percent": 3.5,
+   "percent": 4.0,
    "url": "https://www.rebates.jp/toonecosmetics.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-01",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-01 10:00",
+   "renewed_from": "3.5%"
   },
   "rebates:24186": {
    "site": "rebates",
@@ -57433,9 +57436,9 @@
    "site": "rebates",
    "deal_id": "19782",
    "title": "【地域限定】イオンネットスーパー",
-   "points_text": "1.0%",
+   "points_text": "0.8%",
    "yen": null,
-   "percent": 1.0,
+   "percent": 0.8,
    "url": "https://www.rebates.jp/shop.aeon.com",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -58515,16 +58518,17 @@
    "site": "rebates",
    "deal_id": "14663",
    "title": "イイハナ・ドットコム",
-   "points_text": "9.0%",
+   "points_text": "10.0%",
    "yen": null,
-   "percent": 9.0,
+   "percent": 10.0,
    "url": "https://www.rebates.jp/e87",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-01",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-01 10:00",
+   "renewed_from": "9.0%"
   },
   "rebates:22232": {
    "site": "rebates",
@@ -59354,16 +59358,17 @@
    "site": "rebates",
    "deal_id": "14819",
    "title": "カタログ通販ベルーナ",
-   "points_text": "4.5%",
+   "points_text": "7.0%",
    "yen": null,
-   "percent": 4.5,
+   "percent": 7.0,
    "url": "https://www.rebates.jp/belluna",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-01",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-01 10:00",
+   "renewed_from": "4.5%"
   },
   "rebates:14447": {
    "site": "rebates",
@@ -59712,8 +59717,8 @@
    "site": "rebates",
    "deal_id": "25105",
    "title": "クルマ買取ソコカラ",
-   "points_text": "12,000",
-   "yen": 12000.0,
+   "points_text": "12,500",
+   "yen": 12500.0,
    "percent": null,
    "url": "https://www.rebates.jp/hanamaru870.net",
    "seeded": false,
@@ -59721,23 +59726,23 @@
    "last_seen": "2026-12-01",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-01 10:00",
+   "renewed_from": "12,000"
   },
   "rebates:14749": {
    "site": "rebates",
    "deal_id": "14749",
    "title": "クロックス",
-   "points_text": "7.5%",
+   "points_text": "3.5%",
    "yen": null,
-   "percent": 7.5,
+   "percent": 3.5,
    "url": "https://www.rebates.jp/crocs-jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-01",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-20 10:00",
-   "renewed_from": "3.5%"
+   "renew_hold": true
   },
   "rebates:19842": {
    "site": "rebates",
@@ -61849,17 +61854,16 @@
    "site": "rebates",
    "deal_id": "14645",
    "title": "ピザハット",
-   "points_text": "20.0%",
+   "points_text": "8.0%",
    "yen": null,
-   "percent": 20.0,
+   "percent": 8.0,
    "url": "https://www.rebates.jp/pizzahut",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-01",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-17 10:00",
-   "renewed_from": "8.0%"
+   "renew_hold": true
   },
   "rebates:14823": {
    "site": "rebates",
@@ -62459,17 +62463,16 @@
    "site": "rebates",
    "deal_id": "24820",
    "title": "ポーラ公式オンラインストア",
-   "points_text": "最大9.0%",
+   "points_text": "最大5.0%",
    "yen": null,
-   "percent": 9.0,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/pola.co.jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-01",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-20 10:00",
-   "renewed_from": "最大5.0%"
+   "renew_hold": true
   },
   "rebates:20538": {
    "site": "rebates",
@@ -63880,16 +63883,17 @@
    "site": "rebates",
    "deal_id": "21713",
    "title": "快眠タイムズストア",
-   "points_text": "7.5%",
+   "points_text": "10.0%",
    "yen": null,
-   "percent": 7.5,
+   "percent": 10.0,
    "url": "https://www.rebates.jp/kaimin-times.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-01",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-01 10:00",
+   "renewed_from": "7.5%"
   },
   "rebates:18937": {
    "site": "rebates",
@@ -64453,8 +64457,8 @@
    "site": "rebates",
    "deal_id": "24519",
    "title": "楽天銀行口座開設",
-   "points_text": "225",
-   "yen": 225.0,
+   "points_text": "1,500",
+   "yen": 1500.0,
    "percent": null,
    "url": "https://www.rebates.jp/rakuten-bank.co.jp",
    "seeded": false,
@@ -64462,7 +64466,8 @@
    "last_seen": "2026-12-01",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-01 10:00",
+   "renewed_from": "225"
   },
   "rebates:15658": {
    "site": "rebates",
@@ -64915,9 +64920,9 @@
    "site": "rebates",
    "deal_id": "14832",
    "title": "資生堂オンラインストア",
-   "points_text": "3.5%",
+   "points_text": "1.0%",
    "yen": null,
-   "percent": 3.5,
+   "percent": 1.0,
    "url": "https://www.rebates.jp/shiseido-jp",
    "seeded": false,
    "first_seen": "2026-07-05",
@@ -81554,7 +81559,7 @@
    "condition": "無料会員登録",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-14",
+   "last_seen": "2026-12-01",
    "delisted_at": "2026-08-20"
   },
   "point_island:k4196": {
@@ -81568,7 +81573,7 @@
    "condition": "無料登録後投稿",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-12-01",
    "delisted_at": "2026-10-16"
   },
   "point_island:k4477": {
@@ -81582,7 +81587,7 @@
    "condition": "無料会員登録",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-14",
+   "last_seen": "2026-12-01",
    "renewed_at": "2026-10-01 10:00",
    "renewed_from": "1400ポイント",
    "delisted_at": "2026-10-16"
@@ -81598,7 +81603,7 @@
    "condition": "無料会員登録",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-12-01",
    "renewed_at": "2026-10-01 10:00",
    "renewed_from": "1400ポイント",
    "delisted_at": "2026-10-16"
@@ -82110,7 +82115,7 @@
    "condition": "無料会員登録で",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-10",
+   "last_seen": "2026-12-01",
    "delisted_at": "2026-08-20"
   },
   "point_stadium:k4196": {
@@ -82124,7 +82129,7 @@
    "condition": "無料登録後投稿で",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-10",
+   "last_seen": "2026-12-01",
    "delisted_at": "2026-10-16"
   },
   "point_stadium:k4477": {
@@ -82138,7 +82143,7 @@
    "condition": "無料会員登録で",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-10",
+   "last_seen": "2026-12-01",
    "renewed_at": "2026-10-01 10:00",
    "renewed_from": "1400ポイント",
    "delisted_at": "2026-10-16"
@@ -82154,7 +82159,7 @@
    "condition": "無料会員登録で",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-12-01",
    "renewed_at": "2026-10-01 10:00",
    "renewed_from": "1400ポイント",
    "delisted_at": "2026-10-16"
@@ -82531,7 +82536,7 @@
    "condition": "無料会員登録",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-12-01",
    "delisted_at": "2026-08-20"
   },
   "point_land:k4196": {
@@ -82545,7 +82550,7 @@
    "condition": "無料登録後投稿",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-12-01",
    "delisted_at": "2026-10-16"
   },
   "point_land:s25623": {
@@ -83043,12 +83048,12 @@
    "points_text": "500pt",
    "yen": 50.0,
    "percent": null,
-   "url": "https://www.nyandaful.jp/p_detail.asp?m=c12906",
+   "url": "https://www.nyandaful.jp/p_detail.asp?m=c12906&it=1",
    "condition": "無料会員登録で",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-08",
-   "renewed_at": "2026-11-02 05:00",
+   "last_seen": "2026-12-01",
+   "renewed_at": "2026-12-01 10:00",
    "delisted_at": "2026-08-20"
   },
   "nyandaful:k4196": {
@@ -83058,12 +83063,12 @@
    "points_text": "1,500pt",
    "yen": 150.0,
    "percent": null,
-   "url": "https://www.nyandaful.jp/p_detail.asp?m=k4196",
+   "url": "https://www.nyandaful.jp/p_detail.asp?m=k4196&it=1",
    "condition": "無料登録後投稿で",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-10",
-   "renewed_at": "2026-11-02 05:00",
+   "last_seen": "2026-12-01",
+   "renewed_at": "2026-12-01 10:00",
    "delisted_at": "2026-10-16"
   },
   "nyandaful:k4477": {
@@ -83073,12 +83078,12 @@
    "points_text": "1,500pt",
    "yen": 150.0,
    "percent": null,
-   "url": "https://www.nyandaful.jp/p_detail.asp?m=k4477",
+   "url": "https://www.nyandaful.jp/p_detail.asp?m=k4477&it=1",
    "condition": "無料会員登録で",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-10",
-   "renewed_at": "2026-11-02 05:00",
+   "last_seen": "2026-12-01",
+   "renewed_at": "2026-12-01 10:00",
    "delisted_at": "2026-10-16"
   },
   "nyandaful:k4588": {
@@ -83088,12 +83093,12 @@
    "points_text": "1,500pt",
    "yen": 150.0,
    "percent": null,
-   "url": "https://www.nyandaful.jp/p_detail.asp?m=k4588",
+   "url": "https://www.nyandaful.jp/p_detail.asp?m=k4588&it=1",
    "condition": "無料会員登録で",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-10-31",
-   "renewed_at": "2026-10-27 13:00",
+   "last_seen": "2026-12-01",
+   "renewed_at": "2026-12-01 10:00",
    "renewed_from": "1,400pt",
    "delisted_at": "2026-10-16"
   },
@@ -93511,7 +93516,7 @@
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-10-23",
+   "last_seen": "2026-12-01",
    "seed_filled": true
   },
   "powl:16883": {
@@ -322843,16 +322848,17 @@
    "site": "rebates",
    "deal_id": "25044",
    "title": "SABON (サボン）",
-   "points_text": "2.5%",
+   "points_text": "5.0%",
    "yen": null,
-   "percent": 2.5,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/sabon.co.jp",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-14",
    "first_seen_at": "2026-07-14 11:00",
    "last_seen": "2026-12-01",
-   "renew_hold": true
+   "renewed_at": "2026-12-01 10:00",
+   "renewed_from": "2.5%"
   },
   "ponta_bonuspark:4629": {
    "site": "ponta_bonuspark",
@@ -389409,8 +389415,8 @@
    "site": "point_museum",
    "deal_id": "11142265",
    "title": "よかもーる",
-   "points_text": "58pt (100円購入毎に)",
-   "yen": 5.8,
+   "points_text": "70pt (100円購入毎に)",
+   "yen": 7.0,
    "percent": null,
    "url": "https://www.point-museum.com/ct.asp?adv=11142265",
    "condition": "買い物",
@@ -389419,7 +389425,7 @@
    "first_seen": "2000-01-01",
    "last_seen": "2026-12-01",
    "backfill_dated": true,
-   "renewed_at": "2026-11-25 13:00",
+   "renewed_at": "2026-12-01 10:00",
    "renewed_from": "16pt (100円購入毎に)"
   },
   "point_museum:j4259": {
@@ -390386,7 +390392,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-10",
+   "last_seen": "2026-12-01",
    "renewed_at": "2026-10-01 10:00",
    "renewed_from": "1,400pt"
   },
@@ -404990,17 +404996,16 @@
    "site": "rebates",
    "deal_id": "14027",
    "title": "SmartBuyGlasses JP",
-   "points_text": "9.0%",
+   "points_text": "4.5%",
    "yen": null,
-   "percent": 9.0,
+   "percent": 4.5,
    "url": "https://www.rebates.jp/smartbuyglasses_jp",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-08-27",
    "first_seen_at": "2026-08-27 10:00",
    "last_seen": "2026-12-01",
-   "renewed_at": "2026-11-20 10:00",
-   "renewed_from": "4.5%"
+   "renew_hold": true
   },
   "amefri:139715": {
    "site": "amefri",
@@ -808853,17 +808858,17 @@
    "site": "amefri",
    "deal_id": "142919",
    "title": "棚整理マスター（多段階）【Android】",
-   "points_text": "67,910pt",
-   "yen": 6791.0,
+   "points_text": "68,370pt",
+   "yen": 6837.0,
    "percent": null,
    "url": "https://www.amefri.net/detail/id/142919",
    "condition": "条件達成",
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 11:00",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "site_new": false,
-   "renewed_at": "2026-11-28 15:00"
+   "renewed_at": "2026-12-01 10:00"
   },
   "amefri:142918": {
    "site": "amefri",
@@ -809201,17 +809206,17 @@
    "site": "amefri",
    "deal_id": "142923",
    "title": "ゾンビ・パニック（多段階）【Android】",
-   "points_text": "64,510pt",
-   "yen": 6451.0,
+   "points_text": "64,910pt",
+   "yen": 6491.0,
    "percent": null,
    "url": "https://www.amefri.net/detail/id/142923",
    "condition": "条件達成",
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 13:00",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "site_new": false,
-   "renewed_at": "2026-11-28 15:00"
+   "renewed_at": "2026-12-01 10:00"
   },
   "ponta_bonuspark:4673": {
    "site": "ponta_bonuspark",
@@ -812936,7 +812941,7 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 17:00",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   "poikatsu_club:22354": {
    "site": "poikatsu_club",
@@ -820869,6 +820874,62 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 08:00",
+   "last_seen": "2026-12-01"
+  },
+  "warau:209818": {
+   "site": "warau",
+   "deal_id": "209818",
+   "title": "【合計3,000円相当】楽天銀行 口座開設",
+   "points_text": "1,500pt",
+   "yen": 1500.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209818",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 10:00",
+   "last_seen": "2026-12-01"
+  },
+  "warau:209817": {
+   "site": "warau",
+   "deal_id": "209817",
+   "title": "生協の宅配パルシステム（新規入会）",
+   "points_text": "4,700pt",
+   "yen": 4700.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209817",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 10:00",
+   "last_seen": "2026-12-01"
+  },
+  "powl:48285": {
+   "site": "powl",
+   "deal_id": "48285",
+   "title": "BOOK WALKER（ブックウォーカー）",
+   "points_text": "5,000pt",
+   "yen": 500.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/48285",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 10:00",
+   "last_seen": "2026-12-01"
+  },
+  "powl:42831": {
+   "site": "powl",
+   "deal_id": "42831",
+   "title": "タカラトミーモール",
+   "points_text": "8%還元",
+   "yen": null,
+   "percent": 8.0,
+   "url": "https://web.powl.jp/reward/42831",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-01",
+   "first_seen_at": "2026-12-01 10:00",
    "last_seen": "2026-12-01"
   }
  }

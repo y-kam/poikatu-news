@@ -682,7 +682,7 @@
    "last_seen": "2026-07-15",
    "condition": "「DMM×DAZNホーダイ」の初回登録完了",
    "renewed_at": "2026-07-15 01:00",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "nifty_point:0001225222F0": {
    "site": "nifty_point",
@@ -81755,7 +81755,8 @@
    "condition": "申込",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-07-09"
+   "last_seen": "2026-07-09",
+   "dead_streak": 1
   },
   "point_island:k4910": {
    "site": "point_island",
@@ -82341,7 +82342,8 @@
    "condition": "申込で",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-07-06"
+   "last_seen": "2026-07-06",
+   "dead_streak": 1
   },
   "point_land:f53858": {
    "site": "point_land",
@@ -84152,7 +84154,7 @@
    "first_seen": "2026-07-06",
    "last_seen": "2026-10-23",
    "renew_hold": true,
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:17051": {
    "site": "kurashiru_reward",
@@ -84623,7 +84625,7 @@
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-09-10",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:16829": {
    "site": "kurashiru_reward",
@@ -84975,7 +84977,7 @@
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-09-08",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:16716": {
    "site": "kurashiru_reward",
@@ -86369,7 +86371,7 @@
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-07-31",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:16139": {
    "site": "kurashiru_reward",
@@ -86383,7 +86385,7 @@
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-07-31",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:16138": {
    "site": "kurashiru_reward",
@@ -287556,7 +287558,7 @@
    "first_seen": "2026-07-07",
    "first_seen_at": "2026-07-07 17:00",
    "last_seen": "2026-07-21",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_stadium:221120": {
    "site": "point_stadium",
@@ -287571,7 +287573,7 @@
    "first_seen": "2026-07-07",
    "first_seen_at": "2026-07-07 17:00",
    "last_seen": "2026-07-17",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_land:221120": {
    "site": "point_land",
@@ -287586,7 +287588,7 @@
    "first_seen": "2026-07-07",
    "first_seen_at": "2026-07-07 17:00",
    "last_seen": "2026-07-13",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_land:6w0000600112": {
    "site": "point_land",
@@ -287616,7 +287618,7 @@
    "first_seen": "2026-07-07",
    "first_seen_at": "2026-07-07 17:00",
    "last_seen": "2026-07-15",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "powl:35769": {
    "site": "powl",
@@ -288303,7 +288305,7 @@
    "last_seen": "2026-10-29",
    "site_new": false,
    "renew_hold": true,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:141585": {
    "site": "moppy",
@@ -312272,7 +312274,7 @@
    "first_seen_at": "2026-07-09 21:00",
    "last_seen": "2026-10-14",
    "renew_hold": true,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "kurashiru_reward:17549": {
    "site": "kurashiru_reward",
@@ -319210,7 +319212,7 @@
    "first_seen_at": "2026-07-12 01:00",
    "last_seen": "2026-12-01",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:155681": {
    "site": "moppy",
@@ -319362,7 +319364,7 @@
    "first_seen_at": "2026-07-12 08:00",
    "last_seen": "2026-10-10",
    "renew_hold": true,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "pointincome:153853": {
    "site": "pointincome",
@@ -331033,7 +331035,7 @@
    "last_seen": "2026-11-02",
    "site_new": false,
    "renew_hold": true,
-   "dead_streak": 2
+   "delisted_at": "2026-12-01"
   },
   "moppy:157032": {
    "site": "moppy",
@@ -331066,7 +331068,7 @@
    "last_seen": "2026-10-22",
    "site_new": false,
    "renew_hold": true,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:159113": {
    "site": "moppy",
@@ -334799,7 +334801,7 @@
    "first_seen_at": "2026-07-20 21:00",
    "last_seen": "2026-07-20",
    "site_new": false,
-   "dead_streak": 2
+   "delisted_at": "2026-12-01"
   },
   "point_land:s26802": {
    "site": "point_land",
@@ -340779,7 +340781,7 @@
    "last_seen": "2026-11-25",
    "site_new": false,
    "renew_hold": true,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:4645": {
    "site": "moppy",
@@ -342600,7 +342602,7 @@
    "first_seen_at": "2026-07-24 13:00",
    "last_seen": "2026-07-31",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:151356": {
    "site": "moppy",
@@ -344382,7 +344384,7 @@
    "first_seen_at": "2026-07-25 01:01",
    "last_seen": "2026-12-01",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:153354": {
    "site": "moppy",
@@ -349531,7 +349533,7 @@
    "first_seen": "2026-07-29",
    "first_seen_at": "2026-07-29 01:00",
    "last_seen": "2026-08-04",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_stadium:6w0000579942": {
    "site": "point_stadium",
@@ -349546,7 +349548,7 @@
    "first_seen": "2026-07-29",
    "first_seen_at": "2026-07-29 01:00",
    "last_seen": "2026-08-02",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_land:6w0000579942": {
    "site": "point_land",
@@ -349561,7 +349563,7 @@
    "first_seen": "2026-07-29",
    "first_seen_at": "2026-07-29 01:00",
    "last_seen": "2026-07-31",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "nyandaful:6w0000579942": {
    "site": "nyandaful",
@@ -349576,7 +349578,7 @@
    "first_seen": "2026-07-29",
    "first_seen_at": "2026-07-29 01:00",
    "last_seen": "2026-08-01",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "pointier:16755": {
    "site": "pointier",
@@ -360402,8 +360404,7 @@
    "seeded": false,
    "first_seen": "2026-08-03",
    "first_seen_at": "2026-08-03 11:00",
-   "last_seen": "2026-08-03",
-   "dead_streak": 1
+   "last_seen": "2026-08-03"
   },
   "warau:205184": {
    "site": "warau",
@@ -360417,8 +360418,7 @@
    "seeded": false,
    "first_seen": "2026-08-03",
    "first_seen_at": "2026-08-03 11:00",
-   "last_seen": "2026-08-03",
-   "dead_streak": 1
+   "last_seen": "2026-08-03"
   },
   "warau:205182": {
    "site": "warau",
@@ -360553,8 +360553,7 @@
    "seeded": false,
    "first_seen": "2026-08-03",
    "first_seen_at": "2026-08-03 13:00",
-   "last_seen": "2026-08-03",
-   "dead_streak": 1
+   "last_seen": "2026-08-03"
   },
   "warau:205187": {
    "site": "warau",
@@ -369197,7 +369196,7 @@
    "last_seen": "2026-11-27",
    "renewed_at": "2026-11-06 13:00",
    "renewed_from": "180,000コイン",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:18110": {
    "site": "kurashiru_reward",
@@ -376709,7 +376708,7 @@
    "last_seen": "2026-11-09",
    "renewed_at": "2026-11-09 01:00",
    "renewed_from": "4,800P",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "nifty_point:0001279922F0": {
    "site": "nifty_point",
@@ -383156,7 +383155,8 @@
    "seeded": false,
    "first_seen": "2026-08-18",
    "first_seen_at": "2026-08-18 15:00",
-   "last_seen": "2026-08-19"
+   "last_seen": "2026-08-19",
+   "dead_streak": 1
   },
   "warau:205590": {
    "site": "warau",
@@ -397600,7 +397600,7 @@
    "first_seen_at": "2026-08-21 21:00",
    "last_seen": "2026-11-02",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:6829": {
    "site": "moppy",
@@ -419258,7 +419258,7 @@
    "first_seen": "2026-09-02",
    "first_seen_at": "2026-09-02 01:00",
    "last_seen": "2026-09-02",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:206191": {
    "site": "warau",
@@ -422797,7 +422797,7 @@
    "first_seen": "2026-09-03",
    "first_seen_at": "2026-09-03 11:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:40339": {
    "site": "powl",
@@ -422812,7 +422812,7 @@
    "first_seen": "2026-09-03",
    "first_seen_at": "2026-09-03 11:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "poikatsu_club:20740": {
    "site": "poikatsu_club",
@@ -503403,7 +503403,7 @@
    "first_seen": "2026-09-10",
    "first_seen_at": "2026-09-10 15:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:40804": {
    "site": "powl",
@@ -503577,7 +503577,7 @@
    "first_seen_at": "2026-09-10 17:00",
    "last_seen": "2026-10-23",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "warau:206630": {
    "site": "warau",
@@ -508582,7 +508582,7 @@
    "first_seen": "2026-09-12",
    "first_seen_at": "2026-09-12 01:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:40759": {
    "site": "powl",
@@ -508597,7 +508597,7 @@
    "first_seen": "2026-09-12",
    "first_seen_at": "2026-09-12 01:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:40952": {
    "site": "powl",
@@ -512007,7 +512007,7 @@
    "first_seen": "2026-09-15",
    "first_seen_at": "2026-09-15 13:00",
    "last_seen": "2026-09-15",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "amefri:140767": {
    "site": "amefri",
@@ -516157,7 +516157,7 @@
    "first_seen": "2026-09-16",
    "first_seen_at": "2026-09-16 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:19008": {
    "site": "kurashiru_reward",
@@ -668602,7 +668602,7 @@
    "first_seen": "2026-09-18",
    "first_seen_at": "2026-09-18 01:00",
    "last_seen": "2026-09-18",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:206898": {
    "site": "warau",
@@ -670370,7 +670370,7 @@
    "last_seen": "2026-11-30",
    "renewed_at": "2026-11-06 01:00",
    "renewed_from": "29,000pt",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:41244": {
    "site": "powl",
@@ -685922,7 +685922,7 @@
    "first_seen": "2026-09-29",
    "first_seen_at": "2026-09-29 21:00",
    "last_seen": "2026-09-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "nifty_point:0001282622F0": {
    "site": "nifty_point",
@@ -694549,7 +694549,7 @@
    "last_seen": "2026-11-30",
    "renewed_at": "2026-11-16 10:00",
    "renewed_from": "260,000pt",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:41825": {
    "site": "powl",
@@ -695920,7 +695920,7 @@
    "first_seen": "2026-10-01",
    "first_seen_at": "2026-10-01 10:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "poikatsu_club:21214": {
    "site": "poikatsu_club",
@@ -717532,7 +717532,8 @@
    "first_seen": "2026-10-08",
    "first_seen_at": "2026-10-08 21:00",
    "last_seen": "2026-12-01",
-   "site_new": false
+   "site_new": true,
+   "renewed_at": "2026-12-01 21:16"
   },
   "moppy:162282": {
    "site": "moppy",
@@ -717547,7 +717548,8 @@
    "first_seen": "2026-10-08",
    "first_seen_at": "2026-10-08 21:00",
    "last_seen": "2026-12-01",
-   "site_new": false
+   "site_new": true,
+   "renewed_at": "2026-12-01 21:16"
   },
   "moppy:160022": {
    "site": "moppy",
@@ -717730,7 +717732,6 @@
    "first_seen": "2026-10-08",
    "first_seen_at": "2026-10-08 21:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1,
    "renew_hold": true
   },
   "amefri:141399": {
@@ -719308,7 +719309,7 @@
    "first_seen": "2026-10-09",
    "first_seen_at": "2026-10-09 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "poikatsu_club:21364": {
    "site": "poikatsu_club",
@@ -720508,7 +720509,7 @@
    "first_seen": "2026-10-09",
    "first_seen_at": "2026-10-09 21:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:42386": {
    "site": "powl",
@@ -720523,7 +720524,7 @@
    "first_seen": "2026-10-09",
    "first_seen_at": "2026-10-09 21:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:42388": {
    "site": "powl",
@@ -727142,7 +727143,7 @@
    "first_seen_at": "2026-10-15 21:00",
    "last_seen": "2026-10-25",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:145672": {
    "site": "moppy",
@@ -727158,7 +727159,7 @@
    "first_seen_at": "2026-10-15 21:00",
    "last_seen": "2026-10-25",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:162313": {
    "site": "moppy",
@@ -729079,7 +729080,7 @@
    "first_seen": "2026-10-16",
    "first_seen_at": "2026-10-16 17:00",
    "last_seen": "2026-10-16",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:207794": {
    "site": "warau",
@@ -744469,7 +744470,7 @@
    "first_seen": "2026-10-26",
    "first_seen_at": "2026-10-26 01:00",
    "last_seen": "2026-10-26",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208261": {
    "site": "warau",
@@ -748073,7 +748074,7 @@
    "first_seen": "2026-10-27",
    "first_seen_at": "2026-10-27 15:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:43671": {
    "site": "powl",
@@ -749911,7 +749912,7 @@
    "first_seen_at": "2026-10-28 01:02",
    "last_seen": "2026-11-27",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "hapitas:103950": {
    "site": "hapitas",
@@ -751200,7 +751201,7 @@
    "first_seen": "2026-10-28",
    "first_seen_at": "2026-10-28 15:00",
    "last_seen": "2026-11-04",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_stadium:s27629": {
    "site": "point_stadium",
@@ -751229,7 +751230,7 @@
    "first_seen": "2026-10-28",
    "first_seen_at": "2026-10-28 15:00",
    "last_seen": "2026-11-04",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_land:s27629": {
    "site": "point_land",
@@ -751258,7 +751259,7 @@
    "first_seen": "2026-10-28",
    "first_seen_at": "2026-10-28 15:00",
    "last_seen": "2026-10-31",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "nyandaful:s27629": {
    "site": "nyandaful",
@@ -751287,7 +751288,7 @@
    "first_seen": "2026-10-28",
    "first_seen_at": "2026-10-28 15:00",
    "last_seen": "2026-11-02",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_museum:s27629": {
    "site": "point_museum",
@@ -751316,7 +751317,7 @@
    "first_seen": "2026-10-28",
    "first_seen_at": "2026-10-28 15:00",
    "last_seen": "2026-11-11",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "poikatsu_club:21732": {
    "site": "poikatsu_club",
@@ -751781,7 +751782,7 @@
    "first_seen": "2026-10-28",
    "first_seen_at": "2026-10-28 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "poikatsu_club:21734": {
    "site": "poikatsu_club",
@@ -752036,7 +752037,7 @@
    "first_seen_at": "2026-10-28 21:00",
    "last_seen": "2026-11-27",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:162375": {
    "site": "moppy",
@@ -752052,7 +752053,7 @@
    "first_seen_at": "2026-10-28 21:00",
    "last_seen": "2026-11-27",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "pointtown:11151": {
    "site": "pointtown",
@@ -754414,7 +754415,7 @@
    "first_seen": "2026-10-29",
    "first_seen_at": "2026-10-29 21:00",
    "last_seen": "2026-10-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:207931": {
    "site": "warau",
@@ -755672,7 +755673,7 @@
    "first_seen": "2026-10-30",
    "first_seen_at": "2026-10-30 15:00",
    "last_seen": "2026-11-06",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_island:s27681": {
    "site": "point_island",
@@ -755687,7 +755688,7 @@
    "first_seen": "2026-10-30",
    "first_seen_at": "2026-10-30 15:00",
    "last_seen": "2026-11-06",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_stadium:s27623": {
    "site": "point_stadium",
@@ -755716,7 +755717,7 @@
    "first_seen": "2026-10-30",
    "first_seen_at": "2026-10-30 15:00",
    "last_seen": "2026-11-04",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_stadium:s27681": {
    "site": "point_stadium",
@@ -755731,7 +755732,7 @@
    "first_seen": "2026-10-30",
    "first_seen_at": "2026-10-30 15:00",
    "last_seen": "2026-11-04",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_land:s27623": {
    "site": "point_land",
@@ -755760,7 +755761,7 @@
    "first_seen": "2026-10-30",
    "first_seen_at": "2026-10-30 15:00",
    "last_seen": "2026-11-04",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_land:s27681": {
    "site": "point_land",
@@ -755775,7 +755776,7 @@
    "first_seen": "2026-10-30",
    "first_seen_at": "2026-10-30 15:00",
    "last_seen": "2026-11-02",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "nyandaful:s27623": {
    "site": "nyandaful",
@@ -755804,7 +755805,7 @@
    "first_seen": "2026-10-30",
    "first_seen_at": "2026-10-30 15:00",
    "last_seen": "2026-11-04",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "nyandaful:s27681": {
    "site": "nyandaful",
@@ -755819,7 +755820,7 @@
    "first_seen": "2026-10-30",
    "first_seen_at": "2026-10-30 15:00",
    "last_seen": "2026-11-04",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "powl:44068": {
    "site": "powl",
@@ -755926,7 +755927,7 @@
    "first_seen": "2026-10-30",
    "first_seen_at": "2026-10-30 15:00",
    "last_seen": "2026-11-14",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_museum:s27681": {
    "site": "point_museum",
@@ -755941,7 +755942,7 @@
    "first_seen": "2026-10-30",
    "first_seen_at": "2026-10-30 15:00",
    "last_seen": "2026-11-13",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "poikatsu_club:21777": {
    "site": "poikatsu_club",
@@ -757765,7 +757766,7 @@
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-11-02",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208609": {
    "site": "warau",
@@ -757780,7 +757781,7 @@
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-11-02",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:185676": {
    "site": "warau",
@@ -757809,7 +757810,7 @@
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-11-02",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208509": {
    "site": "warau",
@@ -757824,7 +757825,7 @@
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-11-02",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208510": {
    "site": "warau",
@@ -757839,7 +757840,7 @@
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-11-02",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208560": {
    "site": "warau",
@@ -757989,7 +757990,7 @@
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-11-02",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208579": {
    "site": "warau",
@@ -758018,7 +758019,7 @@
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-11-02",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208575": {
    "site": "warau",
@@ -758277,7 +758278,7 @@
    "last_seen": "2026-11-11",
    "renewed_at": "2026-11-10 01:00",
    "renewed_from": "5,000P",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "nifty_point:0001288122F0": {
    "site": "nifty_point",
@@ -758293,7 +758294,7 @@
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-11-12",
    "renew_hold": true,
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "nifty_point:0001287622F0": {
    "site": "nifty_point",
@@ -759507,7 +759508,7 @@
    "last_seen": "2026-11-30",
    "renewed_at": "2026-11-10 01:00",
    "renewed_from": "40,000pt",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:44053": {
    "site": "powl",
@@ -759524,7 +759525,7 @@
    "last_seen": "2026-11-30",
    "renewed_at": "2026-11-10 01:00",
    "renewed_from": "50,000pt",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:43866": {
    "site": "powl",
@@ -759768,7 +759769,7 @@
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-11-30",
    "renew_hold": true,
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:44050": {
    "site": "powl",
@@ -759798,7 +759799,7 @@
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-11-30",
    "renew_hold": true,
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:44052": {
    "site": "powl",
@@ -760042,7 +760043,7 @@
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:44067": {
    "site": "powl",
@@ -761327,7 +761328,7 @@
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 05:00",
    "last_seen": "2026-11-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "entamenet:0410492": {
    "site": "entamenet",
@@ -761416,7 +761417,7 @@
    "last_seen": "2026-11-30",
    "site_new": true,
    "renewed_at": "2026-11-30 13:15",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "entamenet:f25051_01": {
    "site": "entamenet",
@@ -761962,7 +761963,7 @@
    "first_seen": "2026-11-02",
    "first_seen_at": "2026-11-02 01:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:43821": {
    "site": "powl",
@@ -763144,7 +763145,6 @@
    "first_seen": "2026-11-02",
    "first_seen_at": "2026-11-02 13:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1,
    "renew_hold": true
   },
   "point_hiroba:5749": {
@@ -763516,7 +763516,7 @@
    "first_seen": "2026-11-02",
    "first_seen_at": "2026-11-02 15:00",
    "last_seen": "2026-11-02",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "amefri:142171": {
    "site": "amefri",
@@ -763595,7 +763595,7 @@
    "first_seen": "2026-11-02",
    "first_seen_at": "2026-11-02 15:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:44100": {
    "site": "powl",
@@ -763610,7 +763610,7 @@
    "first_seen": "2026-11-02",
    "first_seen_at": "2026-11-02 15:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:44101": {
    "site": "powl",
@@ -763625,7 +763625,7 @@
    "first_seen": "2026-11-02",
    "first_seen_at": "2026-11-02 15:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:43836": {
    "site": "powl",
@@ -764768,7 +764768,7 @@
    "first_seen_at": "2026-11-03 05:00",
    "last_seen": "2026-11-10",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "hapitas:104131": {
    "site": "hapitas",
@@ -766993,7 +766993,7 @@
    "last_seen": "2026-11-30",
    "renewed_at": "2026-11-19 10:00",
    "renewed_from": "3,000,000コイン",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:19969": {
    "site": "kurashiru_reward",
@@ -767010,7 +767010,7 @@
    "last_seen": "2026-11-30",
    "renewed_at": "2026-11-19 11:00",
    "renewed_from": "1,500,000コイン",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:44010": {
    "site": "powl",
@@ -767334,7 +767334,7 @@
    "first_seen": "2026-11-04",
    "first_seen_at": "2026-11-04 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_stadium:v36249": {
    "site": "point_stadium",
@@ -767378,7 +767378,7 @@
    "first_seen": "2026-11-04",
    "first_seen_at": "2026-11-04 17:00",
    "last_seen": "2026-11-16",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "point_land:v36249": {
    "site": "point_land",
@@ -767422,7 +767422,7 @@
    "first_seen": "2026-11-04",
    "first_seen_at": "2026-11-04 17:00",
    "last_seen": "2026-11-11",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "nyandaful:v36249": {
    "site": "nyandaful",
@@ -767466,7 +767466,7 @@
    "first_seen": "2026-11-04",
    "first_seen_at": "2026-11-04 17:00",
    "last_seen": "2026-11-14",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "kurashiru_reward:19974": {
    "site": "kurashiru_reward",
@@ -767553,7 +767553,7 @@
    "first_seen": "2026-11-04",
    "first_seen_at": "2026-11-04 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "poikatsu_club:21856": {
    "site": "poikatsu_club",
@@ -775324,7 +775324,7 @@
    "first_seen": "2026-11-08",
    "first_seen_at": "2026-11-08 01:00",
    "last_seen": "2026-11-09",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208364": {
    "site": "warau",
@@ -775339,7 +775339,7 @@
    "first_seen": "2026-11-08",
    "first_seen_at": "2026-11-08 01:00",
    "last_seen": "2026-11-09",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208366": {
    "site": "warau",
@@ -775354,7 +775354,7 @@
    "first_seen": "2026-11-08",
    "first_seen_at": "2026-11-08 01:00",
    "last_seen": "2026-11-09",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208367": {
    "site": "warau",
@@ -775369,7 +775369,7 @@
    "first_seen": "2026-11-08",
    "first_seen_at": "2026-11-08 01:00",
    "last_seen": "2026-11-09",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208362": {
    "site": "warau",
@@ -775384,7 +775384,7 @@
    "first_seen": "2026-11-08",
    "first_seen_at": "2026-11-08 01:00",
    "last_seen": "2026-11-09",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208878": {
    "site": "warau",
@@ -776967,7 +776967,7 @@
    "first_seen": "2026-11-09",
    "first_seen_at": "2026-11-09 17:00",
    "last_seen": "2026-11-09",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208914": {
    "site": "warau",
@@ -776982,7 +776982,7 @@
    "first_seen": "2026-11-09",
    "first_seen_at": "2026-11-09 17:00",
    "last_seen": "2026-11-09",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208919": {
    "site": "warau",
@@ -777592,7 +777592,7 @@
    "first_seen": "2026-11-09",
    "first_seen_at": "2026-11-09 21:00",
    "last_seen": "2026-11-09",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208927": {
    "site": "warau",
@@ -779332,7 +779332,7 @@
    "first_seen": "2026-11-10",
    "first_seen_at": "2026-11-10 11:00",
    "last_seen": "2026-11-10",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208958": {
    "site": "warau",
@@ -779347,7 +779347,7 @@
    "first_seen": "2026-11-10",
    "first_seen_at": "2026-11-10 11:00",
    "last_seen": "2026-11-10",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208957": {
    "site": "warau",
@@ -779362,7 +779362,7 @@
    "first_seen": "2026-11-10",
    "first_seen_at": "2026-11-10 11:00",
    "last_seen": "2026-11-10",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208956": {
    "site": "warau",
@@ -779377,7 +779377,7 @@
    "first_seen": "2026-11-10",
    "first_seen_at": "2026-11-10 11:00",
    "last_seen": "2026-11-10",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208955": {
    "site": "warau",
@@ -779392,7 +779392,7 @@
    "first_seen": "2026-11-10",
    "first_seen_at": "2026-11-10 11:00",
    "last_seen": "2026-11-10",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208954": {
    "site": "warau",
@@ -779407,7 +779407,7 @@
    "first_seen": "2026-11-10",
    "first_seen_at": "2026-11-10 11:00",
    "last_seen": "2026-11-10",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208953": {
    "site": "warau",
@@ -779437,7 +779437,7 @@
    "first_seen": "2026-11-10",
    "first_seen_at": "2026-11-10 11:00",
    "last_seen": "2026-11-10",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208950": {
    "site": "warau",
@@ -780218,7 +780218,7 @@
    "last_seen": "2026-11-30",
    "site_new": true,
    "renewed_at": "2026-11-30 13:15",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:162416": {
    "site": "moppy",
@@ -780235,7 +780235,7 @@
    "last_seen": "2026-11-30",
    "site_new": true,
    "renew_hold": true,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "moppy:162417": {
    "site": "moppy",
@@ -780782,7 +780782,8 @@
    "first_seen": "2026-11-10",
    "first_seen_at": "2026-11-10 21:00",
    "last_seen": "2026-12-01",
-   "site_new": false
+   "site_new": false,
+   "dead_streak": 1
   },
   "pointtown:11177": {
    "site": "pointtown",
@@ -781973,7 +781974,7 @@
    "first_seen": "2026-11-11",
    "first_seen_at": "2026-11-11 01:00",
    "last_seen": "2026-11-11",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209009": {
    "site": "warau",
@@ -781988,7 +781989,7 @@
    "first_seen": "2026-11-11",
    "first_seen_at": "2026-11-11 01:00",
    "last_seen": "2026-11-11",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209005": {
    "site": "warau",
@@ -782520,7 +782521,7 @@
    "first_seen": "2026-11-11",
    "first_seen_at": "2026-11-11 11:00",
    "last_seen": "2026-11-11",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209020": {
    "site": "warau",
@@ -786437,7 +786438,7 @@
    "first_seen": "2026-11-12",
    "first_seen_at": "2026-11-12 15:00",
    "last_seen": "2026-11-12",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209108": {
    "site": "warau",
@@ -788039,7 +788040,7 @@
    "first_seen": "2026-11-12",
    "first_seen_at": "2026-11-12 21:00",
    "last_seen": "2026-11-13",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "line_catalog:viewtravel_ekinet": {
    "site": "line_catalog",
@@ -790724,7 +790725,8 @@
    "first_seen": "2026-11-13",
    "first_seen_at": "2026-11-13 17:00",
    "last_seen": "2026-12-01",
-   "renew_hold": true
+   "renew_hold": true,
+   "dead_streak": 1
   },
   "poikatsu_club:22102": {
    "site": "poikatsu_club",
@@ -791134,8 +791136,7 @@
    "seeded": false,
    "first_seen": "2026-11-13",
    "first_seen_at": "2026-11-13 21:00",
-   "last_seen": "2026-11-13",
-   "dead_streak": 1
+   "last_seen": "2026-11-13"
   },
   "amefri:142632": {
    "site": "amefri",
@@ -791745,7 +791746,7 @@
    "first_seen_at": "2026-11-14 01:00",
    "last_seen": "2026-11-15",
    "site_new": false,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "hapitas:104048": {
    "site": "hapitas",
@@ -792358,7 +792359,7 @@
    "first_seen": "2026-11-15",
    "first_seen_at": "2026-11-15 01:00",
    "last_seen": "2026-11-16",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "nifty_point:0001289222F0": {
    "site": "nifty_point",
@@ -794836,7 +794837,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209110": {
    "site": "warau",
@@ -794851,7 +794852,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209225": {
    "site": "warau",
@@ -794866,7 +794867,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209114": {
    "site": "warau",
@@ -794881,7 +794882,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209116": {
    "site": "warau",
@@ -794896,7 +794897,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209228": {
    "site": "warau",
@@ -794911,7 +794912,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209223": {
    "site": "warau",
@@ -794956,7 +794957,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209229": {
    "site": "warau",
@@ -794971,7 +794972,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209243": {
    "site": "warau",
@@ -794986,7 +794987,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209245": {
    "site": "warau",
@@ -795001,7 +795002,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209246": {
    "site": "warau",
@@ -795016,7 +795017,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209244": {
    "site": "warau",
@@ -795031,7 +795032,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209259": {
    "site": "warau",
@@ -795046,7 +795047,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209249": {
    "site": "warau",
@@ -795061,7 +795062,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209250": {
    "site": "warau",
@@ -795076,7 +795077,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209253": {
    "site": "warau",
@@ -795091,7 +795092,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209254": {
    "site": "warau",
@@ -795121,7 +795122,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209257": {
    "site": "warau",
@@ -795136,7 +795137,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209258": {
    "site": "warau",
@@ -795151,7 +795152,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209298": {
    "site": "warau",
@@ -795165,7 +795166,8 @@
    "seeded": false,
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
-   "last_seen": "2026-11-17"
+   "last_seen": "2026-11-17",
+   "dead_streak": 1
   },
   "warau:209297": {
    "site": "warau",
@@ -795209,7 +795211,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:195254": {
    "site": "warau",
@@ -795224,7 +795226,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209236": {
    "site": "warau",
@@ -795283,7 +795285,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "nifty_point:0001289622F0": {
    "site": "nifty_point",
@@ -795377,7 +795379,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 01:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:46253": {
    "site": "powl",
@@ -795755,7 +795757,7 @@
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 13:00",
    "last_seen": "2026-11-17",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209313": {
    "site": "warau",
@@ -798196,7 +798198,7 @@
    "first_seen": "2026-11-18",
    "first_seen_at": "2026-11-18 15:00",
    "last_seen": "2026-11-19",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209363": {
    "site": "warau",
@@ -798211,7 +798213,7 @@
    "first_seen": "2026-11-18",
    "first_seen_at": "2026-11-18 15:00",
    "last_seen": "2026-11-19",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "nifty_point:0001290022F0": {
    "site": "nifty_point",
@@ -798530,7 +798532,7 @@
    "first_seen": "2026-11-18",
    "first_seen_at": "2026-11-18 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:42912": {
    "site": "powl",
@@ -799701,7 +799703,7 @@
    "first_seen": "2026-11-19",
    "first_seen_at": "2026-11-19 01:00",
    "last_seen": "2026-11-19",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "amefri:119326": {
    "site": "amefri",
@@ -801342,7 +801344,7 @@
    "first_seen": "2026-11-19",
    "first_seen_at": "2026-11-19 21:00",
    "last_seen": "2026-11-20",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209420": {
    "site": "warau",
@@ -802041,7 +802043,7 @@
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 01:00",
    "last_seen": "2026-11-20",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:208386": {
    "site": "warau",
@@ -802202,7 +802204,7 @@
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 01:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "poikatsu_club:22198": {
    "site": "poikatsu_club",
@@ -803951,7 +803953,7 @@
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 15:00",
    "last_seen": "2026-11-20",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "amefri:142827": {
    "site": "amefri",
@@ -804197,7 +804199,7 @@
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 17:00",
    "last_seen": "2026-11-20",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209470": {
    "site": "warau",
@@ -804799,7 +804801,8 @@
    "last_seen": "2026-11-30",
    "site_new": false,
    "renewed_at": "2026-11-30 21:00",
-   "renewed_from": "907P"
+   "renewed_from": "907P",
+   "dead_streak": 1
   },
   "pointtown:11194": {
    "site": "pointtown",
@@ -806449,7 +806452,7 @@
    "first_seen": "2026-11-22",
    "first_seen_at": "2026-11-22 01:00",
    "last_seen": "2026-11-24",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:47031": {
    "site": "powl",
@@ -811564,7 +811567,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
    "last_seen": "2026-11-27",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209603": {
    "site": "warau",
@@ -811579,7 +811582,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
    "last_seen": "2026-11-27",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209564": {
    "site": "warau",
@@ -811608,7 +811611,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
    "last_seen": "2026-11-27",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209520": {
    "site": "warau",
@@ -815082,7 +815085,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 15:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209667": {
    "site": "warau",
@@ -815097,7 +815100,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 15:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "amefri:143013": {
    "site": "amefri",
@@ -815623,7 +815626,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:20486": {
    "site": "kurashiru_reward",
@@ -815638,7 +815641,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:20485": {
    "site": "kurashiru_reward",
@@ -815653,7 +815656,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:20481": {
    "site": "kurashiru_reward",
@@ -815724,7 +815727,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:47970": {
    "site": "powl",
@@ -815739,7 +815742,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "point_hiroba:5765": {
    "site": "point_hiroba",
@@ -816159,7 +816162,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209710": {
    "site": "warau",
@@ -816174,7 +816177,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209689": {
    "site": "warau",
@@ -816470,7 +816473,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:20494": {
    "site": "kurashiru_reward",
@@ -816485,7 +816488,7 @@
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 21:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "kurashiru_reward:20490": {
    "site": "kurashiru_reward",
@@ -816798,7 +816801,7 @@
    "first_seen": "2026-11-28",
    "first_seen_at": "2026-11-28 01:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209695": {
    "site": "warau",
@@ -816813,7 +816816,7 @@
    "first_seen": "2026-11-28",
    "first_seen_at": "2026-11-28 01:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209696": {
    "site": "warau",
@@ -816828,7 +816831,7 @@
    "first_seen": "2026-11-28",
    "first_seen_at": "2026-11-28 01:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209692": {
    "site": "warau",
@@ -817062,8 +817065,7 @@
    "first_seen": "2026-11-28",
    "first_seen_at": "2026-11-28 01:00",
    "last_seen": "2026-12-01",
-   "site_new": true,
-   "renewed_at": "2026-12-01 01:00"
+   "site_new": false
   },
   "amefri:143033": {
    "site": "amefri",
@@ -817078,8 +817080,7 @@
    "first_seen": "2026-11-28",
    "first_seen_at": "2026-11-28 01:00",
    "last_seen": "2026-12-01",
-   "site_new": true,
-   "renewed_at": "2026-12-01 01:00"
+   "site_new": false
   },
   "powl:44108": {
    "site": "powl",
@@ -817334,7 +817335,7 @@
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 01:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209720": {
    "site": "warau",
@@ -817393,7 +817394,7 @@
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 01:00",
    "last_seen": "2026-11-30",
-   "site_new": true
+   "site_new": false
   },
   "amefri:143035": {
    "site": "amefri",
@@ -817408,7 +817409,7 @@
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 01:00",
    "last_seen": "2026-11-30",
-   "site_new": true
+   "site_new": false
   },
   "point_hiroba:2711": {
    "site": "point_hiroba",
@@ -817707,7 +817708,7 @@
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 11:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209725": {
    "site": "warau",
@@ -817809,7 +817810,7 @@
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 11:00",
    "last_seen": "2026-11-30",
-   "site_new": true
+   "site_new": false
   },
   "amefri:143039": {
    "site": "amefri",
@@ -818144,7 +818145,8 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 15:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": false
   },
   "amefri:142251": {
    "site": "amefri",
@@ -818158,7 +818160,8 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 15:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": false
   },
   "amefri:143047": {
    "site": "amefri",
@@ -818418,7 +818421,7 @@
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "amefri:143052": {
    "site": "amefri",
@@ -818537,7 +818540,8 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "point_stadium:v36853": {
    "site": "point_stadium",
@@ -818551,7 +818555,8 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "point_land:v36853": {
    "site": "point_land",
@@ -818565,7 +818570,8 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "nyandaful:v36853": {
    "site": "nyandaful",
@@ -818579,7 +818585,8 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "powl:48124": {
    "site": "powl",
@@ -818623,7 +818630,7 @@
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
    "last_seen": "2026-11-30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "powl:48118": {
    "site": "powl",
@@ -818680,7 +818687,8 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "poikatsu_club:22401": {
    "site": "poikatsu_club",
@@ -819089,7 +819097,8 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "powl:42700": {
    "site": "powl",
@@ -819346,7 +819355,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209815": {
    "site": "warau",
@@ -819361,7 +819370,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209814": {
    "site": "warau",
@@ -819376,7 +819385,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209813": {
    "site": "warau",
@@ -819391,7 +819400,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209811": {
    "site": "warau",
@@ -819406,7 +819415,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209812": {
    "site": "warau",
@@ -819421,7 +819430,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209808": {
    "site": "warau",
@@ -819436,7 +819445,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209810": {
    "site": "warau",
@@ -819451,7 +819460,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209809": {
    "site": "warau",
@@ -819466,7 +819475,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209802": {
    "site": "warau",
@@ -819648,7 +819657,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209723": {
    "site": "warau",
@@ -819662,7 +819672,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209751": {
    "site": "warau",
@@ -819816,7 +819827,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143090": {
    "site": "amefri",
@@ -819830,7 +819842,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143089": {
    "site": "amefri",
@@ -819844,7 +819857,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143088": {
    "site": "amefri",
@@ -819858,7 +819872,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143087": {
    "site": "amefri",
@@ -819872,7 +819887,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143077": {
    "site": "amefri",
@@ -819886,7 +819902,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143076": {
    "site": "amefri",
@@ -819900,7 +819917,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "entamenet:0411681": {
    "site": "entamenet",
@@ -821274,7 +821292,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 11:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209823": {
    "site": "warau",
@@ -821359,7 +821377,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 11:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "amefri:143091": {
    "site": "amefri",
@@ -821373,7 +821391,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 11:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "point_island:k4924": {
    "site": "point_island",
@@ -821501,7 +821520,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 13:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "warau:209826": {
    "site": "warau",
@@ -821516,7 +821535,7 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 13:00",
    "last_seen": "2026-12-01",
-   "dead_streak": 1
+   "delisted_at": "2026-12-01"
   },
   "amefri:143093": {
    "site": "amefri",
@@ -821530,7 +821549,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 13:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143092": {
    "site": "amefri",
@@ -821544,7 +821564,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 13:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "point_island:s27800": {
    "site": "point_island",
@@ -821810,7 +821831,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 15:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209831": {
    "site": "warau",
@@ -821894,7 +821916,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 15:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "amefri:143096": {
    "site": "amefri",
@@ -821908,7 +821931,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 15:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143098": {
    "site": "amefri",
@@ -821922,7 +821946,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 15:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "point_island:220179": {
    "site": "point_island",
@@ -822174,7 +822199,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209848": {
    "site": "warau",
@@ -822188,7 +822214,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209847": {
    "site": "warau",
@@ -822202,7 +822229,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209845": {
    "site": "warau",
@@ -822216,7 +822244,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209843": {
    "site": "warau",
@@ -822230,7 +822259,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209844": {
    "site": "warau",
@@ -822244,7 +822274,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209836": {
    "site": "warau",
@@ -822258,7 +822289,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209835": {
    "site": "warau",
@@ -822272,7 +822304,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209834": {
    "site": "warau",
@@ -822286,7 +822319,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209842": {
    "site": "warau",
@@ -822300,7 +822334,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209850": {
    "site": "warau",
@@ -822314,7 +822349,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209840": {
    "site": "warau",
@@ -822328,7 +822364,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209841": {
    "site": "warau",
@@ -822342,7 +822379,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209832": {
    "site": "warau",
@@ -822412,7 +822450,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143112": {
    "site": "amefri",
@@ -822426,7 +822465,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143104": {
    "site": "amefri",
@@ -822440,7 +822480,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143103": {
    "site": "amefri",
@@ -822454,7 +822495,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143102": {
    "site": "amefri",
@@ -822468,7 +822510,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143119": {
    "site": "amefri",
@@ -822482,7 +822525,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143118": {
    "site": "amefri",
@@ -822496,7 +822540,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143110": {
    "site": "amefri",
@@ -822510,7 +822555,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143109": {
    "site": "amefri",
@@ -822524,7 +822570,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143108": {
    "site": "amefri",
@@ -822538,7 +822585,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143113": {
    "site": "amefri",
@@ -822552,7 +822600,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": false
   },
   "point_island:5s00000027692001": {
    "site": "point_island",
@@ -822850,7 +822899,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": false
   },
   "moppy:162492": {
    "site": "moppy",
@@ -822864,7 +822914,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": false
   },
   "warau:209857": {
    "site": "warau",
@@ -822878,7 +822929,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:176874": {
    "site": "warau",
@@ -822892,7 +822944,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209864": {
    "site": "warau",
@@ -822920,7 +822973,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209859": {
    "site": "warau",
@@ -822934,7 +822988,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209853": {
    "site": "warau",
@@ -822976,7 +823031,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "amefri:143126": {
    "site": "amefri",
@@ -822990,7 +823046,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143124": {
    "site": "amefri",
@@ -823004,7 +823061,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143121": {
    "site": "amefri",
@@ -823018,7 +823076,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143130": {
    "site": "amefri",
@@ -823032,7 +823091,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143129": {
    "site": "amefri",
@@ -823046,7 +823106,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143128": {
    "site": "amefri",
@@ -823060,7 +823121,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "amefri:143120": {
    "site": "amefri",
@@ -823074,7 +823136,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "site_new": true
   },
   "entamenet:r27740": {
    "site": "entamenet",

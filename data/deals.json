@@ -58887,16 +58887,17 @@
    "site": "rebates",
    "deal_id": "24246",
    "title": "エアクロモール",
-   "points_text": "5.0%",
+   "points_text": "15.0%",
    "yen": null,
-   "percent": 5.0,
+   "percent": 15.0,
    "url": "https://www.rebates.jp/mall.air-closet.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-02",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-02 10:00",
+   "renewed_from": "5.0%"
   },
   "rebates:16569": {
    "site": "rebates",
@@ -59239,16 +59240,17 @@
    "site": "rebates",
    "deal_id": "15123",
    "title": "オルビス",
-   "points_text": "1.5%",
+   "points_text": "最大15.0%",
    "yen": null,
-   "percent": 1.5,
+   "percent": 15.0,
    "url": "https://www.rebates.jp/orbis-jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-02",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-02 10:00",
+   "renewed_from": "1.5%"
   },
   "rebates:22623": {
    "site": "rebates",
@@ -62518,17 +62520,16 @@
    "site": "rebates",
    "deal_id": "13287",
    "title": "マイプロテイン",
-   "points_text": "最大14.0%",
+   "points_text": "最大8.0%",
    "yen": null,
-   "percent": 14.0,
+   "percent": 8.0,
    "url": "https://www.rebates.jp/myprotein.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-02",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-17 10:00",
-   "renewed_from": "最大8.0%"
+   "renew_hold": true
   },
   "rebates:14659": {
    "site": "rebates",
@@ -64932,16 +64933,17 @@
    "site": "rebates",
    "deal_id": "14832",
    "title": "資生堂オンラインストア",
-   "points_text": "1.0%",
+   "points_text": "3.5%",
    "yen": null,
-   "percent": 1.0,
+   "percent": 3.5,
    "url": "https://www.rebates.jp/shiseido-jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-02",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-02 10:00",
+   "renewed_from": "1.0%"
   },
   "rebates:24839": {
    "site": "rebates",
@@ -375809,8 +375811,8 @@
    "site": "kurashiru_reward",
    "deal_id": "18227",
    "title": "【最短5分で即完了！】Travel Wallet（トラベルウォレット）",
-   "points_text": "51,000コイン",
-   "yen": 510.0,
+   "points_text": "72,000コイン",
+   "yen": 720.0,
    "percent": null,
    "url": "https://www.rewards.kurashiru.com/ads/18227",
    "condition": "新規アプリインストール後90日以内にカード発行 で",
@@ -375819,7 +375821,8 @@
    "first_seen_at": "2026-08-13 15:00",
    "last_seen": "2026-12-02",
    "delisted_at": "2026-08-26",
-   "renew_hold": true
+   "renewed_at": "2026-12-02 10:00",
+   "renewed_from": "51,000コイン"
   },
   "poikatsu_club:20319": {
    "site": "poikatsu_club",
@@ -411710,7 +411713,7 @@
    "seeded": false,
    "first_seen": "2026-08-31",
    "first_seen_at": "2026-08-31 17:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "renewed_at": "2026-11-27 21:00",
    "renewed_from": "3096pt"
   },
@@ -796283,15 +796286,17 @@
    "site": "powl",
    "deal_id": "46367",
    "title": "東京ガスのウォーターサーバー",
-   "points_text": "52,400pt",
-   "yen": 5240.0,
+   "points_text": "96,000pt",
+   "yen": 9600.0,
    "percent": null,
    "url": "https://web.powl.jp/reward/46367",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-11-17",
    "first_seen_at": "2026-11-17 15:00",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-02",
+   "renewed_at": "2026-12-02 10:00",
+   "renewed_from": "52,400pt"
   },
   "poikatsu_club:22162": {
    "site": "poikatsu_club",
@@ -809735,7 +809740,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 15:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "site_new": false,
    "renewed_at": "2026-12-01 01:00"
   },
@@ -810712,7 +810717,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "renewed_at": "2026-12-01 05:00",
    "renewed_from": "最大 361 pt"
   },
@@ -819388,16 +819393,17 @@
    "site": "warau",
    "deal_id": "209813",
    "title": "【myChips】Clash of Critters（StepUp）",
-   "points_text": "26,798pt",
-   "yen": 26798.0,
+   "points_text": "16,432pt",
+   "yen": 16432.0,
    "percent": null,
    "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209813",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01",
-   "delisted_at": "2026-12-01"
+   "last_seen": "2026-12-02",
+   "delisted_at": "2026-12-01",
+   "renew_hold": true
   },
   "warau:209811": {
    "site": "warau",
@@ -819712,7 +819718,7 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "warau:206187": {
    "site": "warau",
@@ -823724,6 +823730,48 @@
    "seeded": false,
    "first_seen": "2026-12-02",
    "first_seen_at": "2026-12-02 07:29",
+   "last_seen": "2026-12-02"
+  },
+  "amefri:123671": {
+   "site": "amefri",
+   "deal_id": "123671",
+   "title": "GMO あおぞら銀行(個人デビット)",
+   "points_text": "30,000pt",
+   "yen": 3000.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/123671",
+   "condition": "カード発行完了",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 10:00",
+   "last_seen": "2026-12-02"
+  },
+  "amefri:143131": {
+   "site": "amefri",
+   "deal_id": "143131",
+   "title": "フォーチュンクッキー（10,000円課金プログラム）",
+   "points_text": "20,000pt",
+   "yen": 2000.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143131",
+   "condition": "新規利用",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 10:00",
+   "last_seen": "2026-12-02"
+  },
+  "powl:48346": {
+   "site": "powl",
+   "deal_id": "48346",
+   "title": "[無料]アンケートでFamiPay ギフトプレゼント",
+   "points_text": "800pt",
+   "yen": 80.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/48346",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 10:00",
    "last_seen": "2026-12-02"
   }
  }

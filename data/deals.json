@@ -64861,16 +64861,17 @@
    "site": "rebates",
    "deal_id": "16235",
    "title": "西川ストア公式",
-   "points_text": "3.0%",
+   "points_text": "8.0%",
    "yen": null,
-   "percent": 3.0,
+   "percent": 8.0,
    "url": "https://www.rebates.jp/nishikawa-store.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-02",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-02 13:00",
+   "renewed_from": "3.0%"
   },
   "rebates:24066": {
    "site": "rebates",
@@ -106378,15 +106379,16 @@
    "site": "powl",
    "deal_id": "19351",
    "title": "言霊-愛のことば-",
-   "points_text": "3,200pt",
-   "yen": 320.0,
+   "points_text": "2,800pt",
+   "yen": 280.0,
    "percent": null,
    "url": "https://web.powl.jp/reward/19351",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-02",
-   "seed_filled": true
+   "seed_filled": true,
+   "renew_hold": true
   },
   "powl:19341": {
    "site": "powl",
@@ -106420,15 +106422,16 @@
    "site": "powl",
    "deal_id": "19339",
    "title": "奈良の霊能者・法瀧",
-   "points_text": "3,200pt",
-   "yen": 320.0,
+   "points_text": "2,800pt",
+   "yen": 280.0,
    "percent": null,
    "url": "https://web.powl.jp/reward/19339",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-02",
-   "seed_filled": true
+   "seed_filled": true,
+   "renew_hold": true
   },
   "powl:19338": {
    "site": "powl",
@@ -136749,7 +136752,7 @@
    "condition": "新規無料会員登録＋200万円以上投資完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-02",
    "seed_filled": true
   },
   "tamaru_mall:1921": {
@@ -137257,7 +137260,7 @@
    "condition": "新規無料会員登録＋10万円以上投資完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-02",
    "seed_filled": true
   },
   "tamaru_mall:2055": {
@@ -138074,7 +138077,7 @@
    "condition": "商品購入",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "seed_filled": true
   },
   "tamaru_mall:1627": {
@@ -138312,7 +138315,7 @@
    "condition": "発券完了 ＋ 入会翌月末日までに1円以上利用",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "seed_filled": true,
    "renew_hold": true
   },
@@ -139145,7 +139148,7 @@
    "condition": "契約完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "seed_filled": true,
    "renewed_at": "2026-09-04 21:00",
    "renewed_from": "6,500コイン"
@@ -140272,7 +140275,7 @@
    "condition": "初回資料請求後、本人電話確認後に資料受け取り完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-12-02",
    "seed_filled": true
   },
   "tamaru_mall:121": {
@@ -140526,7 +140529,7 @@
    "condition": "新規無料会員登録＋100万円以上投資完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-02",
    "seed_filled": true
   },
   "tamaru_mall:2402": {
@@ -140745,7 +140748,7 @@
    "condition": "ツアー予約完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "seed_filled": true
   },
   "tamaru_mall:2452": {
@@ -140759,7 +140762,7 @@
    "condition": "ツアー予約完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "seed_filled": true
   },
   "tamaru_mall:2453": {
@@ -140773,7 +140776,7 @@
    "condition": "ツアー予約完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "seed_filled": true
   },
   "tamaru_mall:2466": {
@@ -141115,7 +141118,7 @@
    "condition": "国内線予約＋搭乗完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "renew_hold": true,
    "seed_filled": true
   },
@@ -141130,7 +141133,7 @@
    "condition": "国際線予約＋搭乗完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "renew_hold": true,
    "seed_filled": true
   },
@@ -141145,7 +141148,7 @@
    "condition": "ホテル予約＋宿泊完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "renew_hold": true,
    "seed_filled": true
   },
@@ -170003,8 +170006,8 @@
    "site": "mikoshi_mall",
    "deal_id": "980",
    "title": "JCB Biz ONE　ゴールド",
-   "points_text": "25650pt",
-   "yen": 23085.0,
+   "points_text": "28350pt",
+   "yen": 25515.0,
    "percent": null,
    "url": "https://web.mikoshi.jp/shopping/980",
    "condition": "新規カード発行",
@@ -170012,7 +170015,7 @@
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-02",
    "seed_filled": true,
-   "renewed_at": "2026-12-02 11:00",
+   "renewed_at": "2026-12-02 13:00",
    "renewed_from": "6840pt"
   },
   "mikoshi_mall:1148": {
@@ -294241,7 +294244,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-12-02"
   },
   "moppy:147035": {
    "site": "moppy",
@@ -332024,19 +332027,20 @@
   "moppy:149052": {
    "site": "moppy",
    "deal_id": "149052",
-   "title": "【2枚持ちOK】三井住友カード Visa（NL）",
-   "points_text": "8,000P",
-   "yen": 8000.0,
+   "title": "※12/6まで15,000P※三井住友カード（NL）",
+   "points_text": "15,000P",
+   "yen": 15000.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=149052",
    "condition": "新規クレジットカード発行",
    "seeded": false,
    "first_seen": "2026-07-17",
    "first_seen_at": "2026-07-17 15:00",
-   "last_seen": "2026-11-10",
+   "last_seen": "2026-12-02",
    "site_new": true,
-   "renew_hold": true,
-   "delisted_at": "2026-11-11"
+   "delisted_at": "2026-11-11",
+   "renewed_at": "2026-12-02 13:00",
+   "renewed_from": "8,000P"
   },
   "pointtown:1166": {
    "site": "pointtown",
@@ -377117,8 +377121,8 @@
    "site": "powl",
    "deal_id": "38574",
    "title": "【最短5分で即完了！】Travel Wallet（トラベルウォレット）（Android）",
-   "points_text": "7,000pt",
-   "yen": 700.0,
+   "points_text": "9,600pt",
+   "yen": 960.0,
    "percent": null,
    "url": "https://web.powl.jp/reward/38574",
    "condition": "",
@@ -377127,7 +377131,8 @@
    "first_seen_at": "2026-08-13 21:00",
    "last_seen": "2026-12-02",
    "delisted_at": "2026-08-26",
-   "renew_hold": true
+   "renewed_at": "2026-12-02 13:00",
+   "renewed_from": "7,000pt"
   },
   "powl:38573": {
    "site": "powl",
@@ -656963,7 +656968,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-02",
    "renew_hold": true
   },
   "gendama:1581292": {
@@ -656993,7 +656998,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-11",
+   "last_seen": "2026-12-02",
    "renew_hold": true
   },
   "gendama:1580955": {
@@ -707948,7 +707953,7 @@
    "seeded": false,
    "first_seen": "2026-10-06",
    "first_seen_at": "2026-10-06 13:00",
-   "last_seen": "2026-10-31",
+   "last_seen": "2026-12-02",
    "seed_filled": true,
    "renew_hold": true
   },
@@ -764753,7 +764758,7 @@
    "seeded": false,
    "first_seen": "2026-11-03",
    "first_seen_at": "2026-11-03 05:00",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-02",
    "site_new": false,
    "delisted_at": "2026-11-19"
   },
@@ -765597,7 +765602,7 @@
    "seeded": false,
    "first_seen": "2026-11-04",
    "first_seen_at": "2026-11-04 11:00",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "delisted_at": "2026-11-19"
   },
   "point_museum:0409678": {
@@ -810737,7 +810742,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "renewed_at": "2026-12-01 13:00",
    "renewed_from": "最大 2,991 pt"
   },
@@ -814930,7 +814935,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 13:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "nyandaful:mNMB1": {
    "site": "nyandaful",
@@ -814944,7 +814949,8 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 13:00",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-02",
+   "renewed_at": "2026-12-02 13:00"
   },
   "tamaru_mall:2954": {
    "site": "tamaru_mall",
@@ -814958,7 +814964,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 13:00",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-02"
   },
   "point_museum:mNMB1": {
    "site": "point_museum",
@@ -818518,7 +818524,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "site_new": true
   },
   "amefri:143051": {
@@ -818548,7 +818554,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "dead_streak": 1
   },
   "point_stadium:v36853": {
@@ -818563,7 +818569,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "dead_streak": 1
   },
   "point_land:v36853": {
@@ -818578,7 +818584,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "dead_streak": 1
   },
   "nyandaful:v36853": {
@@ -818593,7 +818599,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "dead_streak": 1
   },
   "powl:48124": {
@@ -818637,7 +818643,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "delisted_at": "2026-12-01"
   },
   "powl:48118": {
@@ -818695,7 +818701,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "dead_streak": 1
   },
   "poikatsu_club:22401": {
@@ -818780,7 +818786,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 17:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "warau:209805": {
    "site": "warau",
@@ -819105,7 +819111,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 21:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "dead_streak": 1
   },
   "powl:42700": {
@@ -823822,6 +823828,454 @@
    "seeded": false,
    "first_seen": "2026-12-02",
    "first_seen_at": "2026-12-02 11:00",
+   "last_seen": "2026-12-02"
+  },
+  "moppy:162501": {
+   "site": "moppy",
+   "deal_id": "162501",
+   "title": "Jointo α（ジョイントアルファ）",
+   "points_text": "1,000P",
+   "yen": 1000.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162501",
+   "condition": "新規本会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "moppy:162500": {
+   "site": "moppy",
+   "deal_id": "162500",
+   "title": "ニフティ不動産アンケート回答",
+   "points_text": "30P",
+   "yen": 30.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162500",
+   "condition": "新規アンケート回答",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "warau:209870": {
+   "site": "warau",
+   "deal_id": "209870",
+   "title": "プロの簡単 E・レシピ  for dバリューパス",
+   "points_text": "840pt",
+   "yen": 840.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209870",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "amefri:143135": {
+   "site": "amefri",
+   "deal_id": "143135",
+   "title": "1枚からOK！750円〜作れるオリジナルTシャツ【NICE Tシャツ】",
+   "points_text": "10,500pt",
+   "yen": 1050.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143135",
+   "condition": "Tシャツ制作依頼＋商品受取",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "amefri:143134": {
+   "site": "amefri",
+   "deal_id": "143134",
+   "title": "会社設立書類が無料で作れるオンラインサービスGVA 会社設立",
+   "points_text": "17,500pt",
+   "yen": 1750.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143134",
+   "condition": "新規プラン申込",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "amefri:143133": {
+   "site": "amefri",
+   "deal_id": "143133",
+   "title": "クレカ不要・コンビニ払いOKの格安SIM【即モバ】",
+   "points_text": "26,000pt",
+   "yen": 2600.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143133",
+   "condition": "申込後の契約成立+2か月以上の継続利用",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "amefri:143132": {
+   "site": "amefri",
+   "deal_id": "143132",
+   "title": "クロックス 公式オンラインショップ",
+   "points_text": "2.1％",
+   "yen": null,
+   "percent": 2.1,
+   "url": "https://www.amefri.net/detail/id/143132",
+   "condition": "商品購入",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "amefri:143136": {
+   "site": "amefri",
+   "deal_id": "143136",
+   "title": "WOWOWオンデマンド（新規有料会員登録）【iOS・Android・PC】",
+   "points_text": "25,300pt",
+   "yen": 2530.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143136",
+   "condition": "新規有料会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "entamenet:jw0000705747": {
+   "site": "entamenet",
+   "deal_id": "jw0000705747",
+   "title": "コスモ・ザ・カード・オーパス　カード発行＋給油利用",
+   "points_text": "7,650円",
+   "yen": 7650.0,
+   "percent": null,
+   "url": "https://www.yentame.net/detailad.asp?aid=jw0000705747",
+   "condition": "新規カード発行＋給油15L以上の利用",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_island:v36893": {
+   "site": "point_island",
+   "deal_id": "v36893",
+   "title": "WOWOWオンデマンド",
+   "points_text": "21420ポイント",
+   "yen": 2142.0,
+   "percent": null,
+   "url": "https://www.point-island.com/ct.asp?adv=v36893",
+   "condition": "有料会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_island:s27740": {
+   "site": "point_island",
+   "deal_id": "s27740",
+   "title": "Jointo α（ジョイントアルファ）",
+   "points_text": "8750ポイント",
+   "yen": 875.0,
+   "percent": null,
+   "url": "https://www.point-island.com/ct.asp?adv=s27740",
+   "condition": "本会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_island:11040364": {
+   "site": "point_island",
+   "deal_id": "11040364",
+   "title": "SK本舗",
+   "points_text": "29ポイント",
+   "yen": 2.9,
+   "percent": null,
+   "url": "https://www.point-island.com/ct.asp?adv=11040364",
+   "condition": "買い物",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_island:s27838": {
+   "site": "point_island",
+   "deal_id": "s27838",
+   "title": "ジャストフィット軽井沢",
+   "points_text": "38500ポイント",
+   "yen": 3850.0,
+   "percent": null,
+   "url": "https://www.point-island.com/ct.asp?adv=s27838",
+   "condition": "出資",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_stadium:v36893": {
+   "site": "point_stadium",
+   "deal_id": "v36893",
+   "title": "WOWOWオンデマンド",
+   "points_text": "21420ポイント",
+   "yen": 2142.0,
+   "percent": null,
+   "url": "https://www.point-stadium.com/cert.asp?adv=v36893",
+   "condition": "有料会員登録で",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_stadium:s27740": {
+   "site": "point_stadium",
+   "deal_id": "s27740",
+   "title": "Jointo α（ジョイントアルファ）",
+   "points_text": "8750ポイント",
+   "yen": 875.0,
+   "percent": null,
+   "url": "https://www.point-stadium.com/cert.asp?adv=s27740",
+   "condition": "本会員登録で",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_stadium:11040364": {
+   "site": "point_stadium",
+   "deal_id": "11040364",
+   "title": "SK本舗",
+   "points_text": "29ポイント",
+   "yen": 2.9,
+   "percent": null,
+   "url": "https://www.point-stadium.com/cert.asp?adv=11040364",
+   "condition": "買い物で 100円毎に",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_stadium:s27838": {
+   "site": "point_stadium",
+   "deal_id": "s27838",
+   "title": "ジャストフィット軽井沢",
+   "points_text": "38500ポイント",
+   "yen": 3850.0,
+   "percent": null,
+   "url": "https://www.point-stadium.com/cert.asp?adv=s27838",
+   "condition": "出資で",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_land:v36893": {
+   "site": "point_land",
+   "deal_id": "v36893",
+   "title": "WOWOWオンデマンド",
+   "points_text": "21420ポイント",
+   "yen": 2142.0,
+   "percent": null,
+   "url": "https://www.point-land.net/cert.asp?adv=v36893",
+   "condition": "有料会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_land:s27740": {
+   "site": "point_land",
+   "deal_id": "s27740",
+   "title": "Jointo α（ジョイントアルファ）",
+   "points_text": "8750ポイント",
+   "yen": 875.0,
+   "percent": null,
+   "url": "https://www.point-land.net/cert.asp?adv=s27740",
+   "condition": "本会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_land:11040364": {
+   "site": "point_land",
+   "deal_id": "11040364",
+   "title": "SK本舗",
+   "points_text": "100円購入毎に 29ポイント",
+   "yen": 2.9,
+   "percent": null,
+   "url": "https://www.point-land.net/cert.asp?adv=11040364",
+   "condition": "買い物",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_land:s27838": {
+   "site": "point_land",
+   "deal_id": "s27838",
+   "title": "ジャストフィット軽井沢",
+   "points_text": "38500ポイント",
+   "yen": 3850.0,
+   "percent": null,
+   "url": "https://www.point-land.net/cert.asp?adv=s27838",
+   "condition": "出資",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "nyandaful:v36893": {
+   "site": "nyandaful",
+   "deal_id": "v36893",
+   "title": "WOWOWオンデマンド",
+   "points_text": "21,420pt",
+   "yen": 2142.0,
+   "percent": null,
+   "url": "https://www.nyandaful.jp/p_detail.asp?m=v36893&it=1",
+   "condition": "有料会員登録で",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "nyandaful:s27740": {
+   "site": "nyandaful",
+   "deal_id": "s27740",
+   "title": "Jointo α（ジョイントアルファ）",
+   "points_text": "8,750pt",
+   "yen": 875.0,
+   "percent": null,
+   "url": "https://www.nyandaful.jp/p_detail.asp?m=s27740&it=1",
+   "condition": "本会員登録で",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "nyandaful:11040364": {
+   "site": "nyandaful",
+   "deal_id": "11040364",
+   "title": "SK本舗",
+   "points_text": "29pt",
+   "yen": 2.9,
+   "percent": null,
+   "url": "https://www.nyandaful.jp/p_detail.asp?m=11040364&it=1",
+   "condition": "100円購入毎に",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "nyandaful:s27838": {
+   "site": "nyandaful",
+   "deal_id": "s27838",
+   "title": "ジャストフィット軽井沢",
+   "points_text": "38,500pt",
+   "yen": 3850.0,
+   "percent": null,
+   "url": "https://www.nyandaful.jp/p_detail.asp?m=s27838&it=1",
+   "condition": "出資で",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_museum:v36893": {
+   "site": "point_museum",
+   "deal_id": "v36893",
+   "title": "WOWOWオンデマンド",
+   "points_text": "21,420pt",
+   "yen": 2142.0,
+   "percent": null,
+   "url": "https://www.point-museum.com/ct.asp?adv=v36893",
+   "condition": "有料会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_museum:s27740": {
+   "site": "point_museum",
+   "deal_id": "s27740",
+   "title": "Jointo α（ジョイントアルファ）",
+   "points_text": "8,750pt",
+   "yen": 875.0,
+   "percent": null,
+   "url": "https://www.point-museum.com/ct.asp?adv=s27740",
+   "condition": "本会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_museum:1575793": {
+   "site": "point_museum",
+   "deal_id": "1575793",
+   "title": "Tika-ティカ-",
+   "points_text": "58pt (100円購入毎に)",
+   "yen": 5.8,
+   "percent": null,
+   "url": "https://www.point-museum.com/ct.asp?adv=1575793",
+   "condition": "買い物",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_museum:11040364": {
+   "site": "point_museum",
+   "deal_id": "11040364",
+   "title": "SK本舗",
+   "points_text": "29pt (100円購入毎に)",
+   "yen": 2.9,
+   "percent": null,
+   "url": "https://www.point-museum.com/ct.asp?adv=11040364",
+   "condition": "買い物",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "point_museum:s27838": {
+   "site": "point_museum",
+   "deal_id": "s27838",
+   "title": "ジャストフィット軽井沢",
+   "points_text": "38,500pt",
+   "yen": 3850.0,
+   "percent": null,
+   "url": "https://www.point-museum.com/ct.asp?adv=s27838",
+   "condition": "出資",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "poikatsu_club:22440": {
+   "site": "poikatsu_club",
+   "deal_id": "22440",
+   "title": "Arrow Turns: Puzzle Tap Out(アローターンズ: パズルタップアウト)（iOS）",
+   "points_text": "340pt",
+   "yen": 340.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/22440",
+   "condition": "▼成果条件<br/>・新規アプリインストール後、30日以内に各成果地点到達で成果<br/><br/>【成果受付期間】インストール後、30日以内<br/>【成果調査受付期間】案件クリック後、45日以内<br/><br/>▼条件達成に関する注意事項<br/>・案件をクリックしてから1時間以内にアプリ起動まで完了しなかった場合、報酬の対象外となることがあります。<br/>※案件をクリックしてからアプリ起動までに1時間を超える場合は、アプリ起動前に再度案件をクリックしてください。<br/>・本案件経由でアプリをインストールした際の条件が適用されます。<br/>※同時期に同一アプリの他の案件に参加されている場合は、本案件に参加できません。<br/>・アプリをインストールした日を起算日として、30日間（720時間）以内での達成が条件となります。<br/>・案件をクリックした端末でアプリをインストールしてください。<br/>・アプリをインストールした端末で条件を達成してください、他の端末にデータの引き継ぎを行うと報酬の対象外となります。<br/>・案件をクリックしてから条件を達成するまでに、ブラウザおよび通信環境を変更した場合、報酬の対象外となることがあります。<br/>・通信環境が不安定な状態やオフラインモードで条件を達成した場合、報酬の対象外となることがあります。<br/>・条件達成後、報酬の反映までに一定の時間を要する場合があります。<br/>・案件は予告なく変更・終了する場合があります。<br/>・iOS15以降をご利用で、iCloud+ を利用しておりプライベートリレーの設定をONにされている場合、正常に計測できず、報酬の対象外となることがあります。<br/>プライベートリレーの設定をOFFにしてからご利用ください。<br/>※設定方法：設定→Apple ID→iCloud→プライベートリレー→スライドボタンOFF<br/>・クリックされた時点で表示されていた条件が適用されます。<br/>・予告なく条件が変更となる可能性があります。<br/><br/>▼却下条件<br/>・通信環境が不安定な状態でアプリをインストールした場合<br/>・本案件を経由したアプリのインストールが確認できない場合<br/>・過去に同一アプリをインストールしたことがある場合<br/>・過去に同一アプリ内で条件を達成したことがある場合<br/>・アプリを新規インストールした端末に、異なる端末のデータを引き継いで条件を達成した場合<br/>・アプリを新規インストールした端末とは異なる端末に、データを引き継いで条件を達成した場合<br/>・同一IPアドレスで複数端末からアプリをインストールした場合、または条件を達成した場合<br/>※ご家族やご友人などによる、同一IPアドレス環境下での複数端末からのアプリインストールや条件達成が確認された場合は報酬対象外となります。<br/>・案件の利用にあたって不正があったことが認められた場合<br/>・公共WiFiを利用してアプリをインストールした場合、または条件を達成した場合<br/>・日本国以外からの利用、または日本国以外のIPアドレスを利用した場合<br/>・「Appからのトラッキング要求を許可」設定がOFFになっている場合<br/>※設定方法：設定→プライバシー→トラッキング→「Appからのトラッキング要求を許可」をON<br/>・インストール後、履歴の『挑戦中』に表示されない場合は成果対象外となります。また、お問合せも受け付けておりませんのでご了承ください。<br/>・インストールから31日以上経過して成果条件まで到達した場合は成果対象外となります。<br/>・本ページ経由以外のインストールは成果対象外となります。<br/><br/>▼報酬が付与されない場合の調査に関して<br/>・条件達成後に報酬が付与されない場合、本サイトのお問合わせフォームよりご連絡ください。<br/>・報酬が付与されない場合の調査受付期限はアプリをインストールした日を起算日として45日間以内までとなります。<br/>・直接広告主へ問合わせることはお控えください。<br/>・本案件は広告主側に調査を依頼するため、3ヶ月程度お時間を頂戴する場合があります。<br/>・調査に関して虚偽の申告が認められた場合は却下となります。<br/>・報酬の調査依頼時に該当アプリをアンインストールしている場合は却下となります。<br/>・成果調査のためにご提供いただいた情報はお問い合わせ内容の照合・調査のみに利用し、その他の目的で利用することはございません。<br/>・報酬が付与されない場合の調査には、下記の情報が必要になります。<br/>■条件を達成したことが確認できるキャプチャ<br/>■アプリTOP画面のキャプチャ<br/>■マイページまたは、ユーザーIDが確認できるキャプチャ<br/>■条件達成日<br/>■インストール日<br/>■OS（iOS／Android）<br/>■ユーザーID<br/>ユーザーIDが確認できない場合、下記の情報が必要になります。<br/>■デバイスID（IDFA）<br/>確認方法：<br/>下記アプリをインストールしていただき、ご確認をお願いいたします。<br/>https://apps.apple.com/us/app/adjust-insights/id1125517808/<br/>※数字が全て0になってしまう場合<br/>ご利用端末の「設定」を開き、「プライバシとセキュリティー」をタップします。<br/>トラッキングをタップしていただき、「adjust Insights」を許可しご確認くださいませ。",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
+   "last_seen": "2026-12-02"
+  },
+  "poikatsu_club:22441": {
+   "site": "poikatsu_club",
+   "deal_id": "22441",
+   "title": "Arrow Turns: Puzzle Tap Out(アローターンズ: パズルタップアウト)（Android）",
+   "points_text": "340pt",
+   "yen": 340.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/22441",
+   "condition": "▼成果条件<br/>・新規アプリインストール後、30日以内に各成果地点到達で成果<br/><br/>【成果受付期間】インストール後、30日以内<br/>【成果調査受付期間】案件クリック後、45日以内<br/><br/>▼却下条件<br/>・インストール後、履歴の『挑戦中』に表示されない場合は成果対象外となります。また、お問合せも受け付けておりませんのでご了承ください。<br/>・インストールから31日以上経過して成果条件まで到達した場合は成果対象外となります。<br/>・本ページ経由以外のインストールは成果対象外となります。<br/>・過去にアプリをダウンロードしたことがある場合は成果対象外となります。<br/>・過去に成果地点まで到達したことがある場合は成果対象外となります。<br/>・成果調査依頼時に該当アプリをアンインストールしている場合は成果対象外となります。<br/>・案件クリックから同一ブラウザ内でアプリストアへ遷移後、そのままインストールされなかった場合は成果対象外となります。<br/>・案件クリックから1時間以内に初回起動まで完了しなかった場合、成果対象外となることがあります。<br/>・通信環境が不安定な状態でアプリをインストールした場合は成果対象外となります。<br/>・通信環境が不安定な状態やオフラインモードで条件を達成した場合、成果対象外となることがあります。<br/>・広告をクリックしてから条件を達成するまでに、ブラウザおよび通信環境を変更した場合、成果対象外となることがあります。<br/>・アプリを新規インストールした端末に、異なる端末のデータを引き継いで条件を達成した場合は成果対象外となります。<br/>・アプリを新規インストールした端末とは異なる端末に、データを引き継いで条件を達成した場合は成果対象外となります。<br/>・同一IPアドレスで複数端末からアプリをインストールした場合、または条件を達成した場合は成果対象外となります。<br/>※ご家族やご友人などによる、同一IPアドレス環境下での複数端末からのアプリインストールや条件達成が確認された場合も成果対象外となります。<br/>・公共WiFiを利用してアプリをインストールした場合、または条件を達成した場合は成果対象外となります。<br/>・広告の利用にあたって不正があったことが認められた場合は成果対象外となります。<br/>・日本国以外からの利用、海外IPはアクセスおよび成果対象外となります。<br/><br/>▼注意事項<br/>・使用中のアプリと、チャレンジ中のアプリでトラッキングがオフになっていると、ポイントが付与できなくなります。端末の下記設定で変更ができます。「プライバシー」⇒「トラッキング」⇒「Appからのトラッキング要求を許可」（iOSのみ）<br/>・iOS15以降をご利用で、iCloud+ を利用しておりプライベートリレーの設定をONにされている場合、正常に計測できず、成果対象外となることがあります。プライベートリレーの設定をOFFにしてからご利用ください。<br/>※設定方法：設定→Apple ID→iCloud→プライベートリレー→スライドボタンOFF<br/>・広告をクリックした端末でアプリをインストールしてください。<br/>・アプリをインストールした端末で条件を達成してください。<br/>・同時期に同一アプリの他の広告に参加されている場合は、本広告に参加できません。<br/>・成果調査の際には成果達成画面のキャプチャに対象ゲームアプリ(サイト)名を付けた物を請求させていただく場合がございます。<br/>・インストールしてから開始まで1時間以上かかる場合はアプリ初回起動前に再度案件をクリックしてください。<br/>・条件達成後、ポイントの反映までに一定の時間を要する場合があります。<br/>・クリックされた時点で表示されていた条件が適用されます。<br/>・予告なく条件が変更・終了となる可能性があります。<br/><br/>▼成果調査に関して<br/>・成果条件達成後にポイントが未付与の場合、本サイトのお問合せフォームよりご連絡ください。<br/>・直接スポンサーサイトへ問い合わせることはお控えください。<br/>・クリック発生から46日以上経過したものは調査不可となります。<br/>・本広告は広告主側に調査を依頼するため、3ヶ月程度お時間を頂戴する場合があります。<br/>・調査に関して虚偽の申告が認められた場合は却下となります。<br/>・成果調査のためにご提供いただいた情報はお問い合わせ内容の照合・調査のみに利用し、その他の目的で利用することはございません。<br/>・ポイント未付与に関する調査の際は下記が必要になりますのでご準備ください。<br/>■条件を達成したことが確認できるキャプチャ<br/>■アプリTOP画面のキャプチャ<br/>■マイページまたは、ユーザーIDが確認できるキャプチャ<br/>■条件達成日<br/>■インストール日<br/>■OS（iOS／Android）<br/>■ユーザーID<br/><br/>ユーザーIDが確認できない場合、下記の情報が必要になります。<br/>■GAID（端末ID）<br/>※端末IDの確認方法<br/>「Google advertising ID」を確認→Android端末内の「Google設定」を開き、\"広告\"をクリック、ページ下部の広告IDを確認してください。",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 13:00",
    "last_seen": "2026-12-02"
   }
  }

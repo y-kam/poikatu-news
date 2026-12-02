@@ -140627,7 +140627,7 @@
    "condition": "店頭買取予約＋来店＋査定完了",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "seed_filled": true,
    "renewed_at": "2026-10-01 01:00",
    "renewed_from": "1,500コイン"
@@ -170003,8 +170003,8 @@
    "site": "mikoshi_mall",
    "deal_id": "980",
    "title": "JCB Biz ONE　ゴールド",
-   "points_text": "6840pt",
-   "yen": 6156.0,
+   "points_text": "25650pt",
+   "yen": 23085.0,
    "percent": null,
    "url": "https://web.mikoshi.jp/shopping/980",
    "condition": "新規カード発行",
@@ -170012,7 +170012,8 @@
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-02",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-02 11:00",
+   "renewed_from": "6840pt"
   },
   "mikoshi_mall:1148": {
    "site": "mikoshi_mall",
@@ -170062,8 +170063,8 @@
    "site": "mikoshi_mall",
    "deal_id": "979",
    "title": "JCB Biz ONE　一般",
-   "points_text": "6480pt",
-   "yen": 5832.0,
+   "points_text": "27000pt",
+   "yen": 24300.0,
    "percent": null,
    "url": "https://web.mikoshi.jp/shopping/979",
    "condition": "新規カード発行",
@@ -170071,7 +170072,8 @@
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-02",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-02 11:00",
+   "renewed_from": "6480pt"
   },
   "mikoshi_mall:2170": {
    "site": "mikoshi_mall",
@@ -294077,8 +294079,8 @@
    "site": "moppy",
    "deal_id": "158596",
    "title": "商人サーガ 「魔王城でお店開けって言われた」（フロア550階クリア）",
-   "points_text": "864P",
-   "yen": 864.0,
+   "points_text": "1,100P",
+   "yen": 1100.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=158596",
    "condition": "【▼ポイント獲得条件】記載の条件を達成",
@@ -294086,7 +294088,9 @@
    "backfill": true,
    "first_seen": "2000-01-01",
    "last_seen": "2026-12-02",
-   "site_new": false
+   "site_new": false,
+   "renewed_at": "2026-12-02 11:00",
+   "renewed_from": "864P"
   },
   "moppy:156162": {
    "site": "moppy",
@@ -371488,7 +371492,7 @@
    "seeded": false,
    "first_seen": "2026-08-10",
    "first_seen_at": "2026-08-10 17:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "renewed_at": "2026-11-27 21:00",
    "renewed_from": "3096pt"
   },
@@ -811854,15 +811858,17 @@
    "site": "pointchips",
    "deal_id": "1497",
    "title": "オリパワン -トレカのオリパ-",
-   "points_text": "最大 3,400 pt",
-   "yen": 3400.0,
+   "points_text": "最大 4,250 pt",
+   "yen": 4250.0,
    "percent": null,
    "url": "https://pointchips.com/promotion/detail/1497",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-02",
+   "renewed_at": "2026-12-02 11:00",
+   "renewed_from": "最大 3,400 pt"
   },
   "pointchips:1495": {
    "site": "pointchips",
@@ -822068,15 +822074,17 @@
    "site": "powl",
    "deal_id": "16319",
    "title": "【旅行へ行こうキャンペーン・テンプレートBANK】新規会員登録プログラム",
-   "points_text": "240pt",
-   "yen": 24.0,
+   "points_text": "320pt",
+   "yen": 32.0,
    "percent": null,
    "url": "https://web.powl.jp/reward/16319",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 15:00",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-02",
+   "renewed_at": "2026-12-02 11:00",
+   "renewed_from": "240pt"
   },
   "powl:48292": {
    "site": "powl",
@@ -823772,6 +823780,48 @@
    "seeded": false,
    "first_seen": "2026-12-02",
    "first_seen_at": "2026-12-02 10:00",
+   "last_seen": "2026-12-02"
+  },
+  "warau:196268": {
+   "site": "warau",
+   "deal_id": "196268",
+   "title": "DMM FX【新規アカウント登録+1回取引】",
+   "points_text": "4,000pt",
+   "yen": 4000.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=196268",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 11:00",
+   "last_seen": "2026-12-02"
+  },
+  "warau:209865": {
+   "site": "warau",
+   "deal_id": "209865",
+   "title": "【初回31日無料】日常生活を便利でお得にする大人のモテ占い（dバリューパス）",
+   "points_text": "2,750pt",
+   "yen": 2750.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209865",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 11:00",
+   "last_seen": "2026-12-02"
+  },
+  "warau:194085": {
+   "site": "warau",
+   "deal_id": "194085",
+   "title": "Rimple",
+   "points_text": "3,100pt",
+   "yen": 3100.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=194085",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-02",
+   "first_seen_at": "2026-12-02 11:00",
    "last_seen": "2026-12-02"
   }
  }

@@ -294136,7 +294136,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "site_new": false
   },
   "moppy:161811": {
@@ -294669,7 +294669,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "site_new": false
   },
   "moppy:160804": {
@@ -295050,7 +295050,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "site_new": false
   },
   "moppy:160013": {
@@ -359357,7 +359357,7 @@
    "seeded": false,
    "first_seen": "2026-08-01",
    "first_seen_at": "2026-08-01 13:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-03",
    "site_new": true,
    "renewed_at": "2026-12-01 13:15"
   },
@@ -433697,7 +433697,7 @@
    "seeded": false,
    "first_seen": "2026-09-08",
    "first_seen_at": "2026-09-08 21:00",
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-12-03",
    "site_new": false,
    "delisted_at": "2026-10-01",
    "renewed_at": "2026-11-02 21:00",
@@ -473008,7 +473008,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-03",
    "backfill_dated": true,
    "site_new": false
   },
@@ -474078,19 +474078,18 @@
    "site": "moppy",
    "deal_id": "145284",
    "title": "【過去登録者も可】奈良の霊能者・法瀧[396円コース]",
-   "points_text": "420P",
-   "yen": 420.0,
+   "points_text": "400P",
+   "yen": 400.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=145284",
    "condition": "月額396円（税込）コース会員登録完了",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-12-03",
    "backfill_dated": true,
    "site_new": true,
-   "renewed_at": "2026-10-16 05:00",
-   "renewed_from": "400P"
+   "renew_hold": true
   },
   "moppy:145229": {
    "site": "moppy",
@@ -482051,7 +482050,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-03",
    "backfill_dated": true
   },
   "moppy:159287": {
@@ -760755,7 +760754,7 @@
    "seeded": false,
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "renewed_at": "2026-12-01 01:00",
    "renewed_from": "1152pt"
   },
@@ -826430,6 +826429,34 @@
    "seeded": false,
    "first_seen": "2026-12-03",
    "first_seen_at": "2026-12-03 01:00",
+   "last_seen": "2026-12-03"
+  },
+  "moppy:162503": {
+   "site": "moppy",
+   "deal_id": "162503",
+   "title": "楽天マガジン-15,000冊雑誌読み放題！マンガも読める",
+   "points_text": "228P",
+   "yen": 228.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162503",
+   "condition": "コミックタブ(R-TOON)にて3日連続マンガ1話読了",
+   "seeded": false,
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03 05:00",
+   "last_seen": "2026-12-03"
+  },
+  "warau:209896": {
+   "site": "warau",
+   "deal_id": "209896",
+   "title": "【myChips】増えうさぎ by クラシル（StepUp）",
+   "points_text": "1,031pt",
+   "yen": 1031.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209896",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03 05:00",
    "last_seen": "2026-12-03"
   }
  }

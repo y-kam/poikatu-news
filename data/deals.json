@@ -52908,17 +52908,16 @@
    "site": "rebates",
    "deal_id": "24655",
    "title": "IPSA 公式オンラインショップ",
-   "points_text": "8.0%",
+   "points_text": "2.5%",
    "yen": null,
-   "percent": 8.0,
+   "percent": 2.5,
    "url": "https://www.rebates.jp/ipsa.co.jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-03",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-26 10:00",
-   "renewed_from": "7.5%"
+   "renew_hold": true
   },
   "rebates:18251": {
    "site": "rebates",
@@ -61997,16 +61996,17 @@
    "site": "rebates",
    "deal_id": "14708",
    "title": "フェリシモ",
-   "points_text": "3.0%",
+   "points_text": "7.0%",
    "yen": null,
-   "percent": 3.0,
+   "percent": 7.0,
    "url": "https://www.rebates.jp/felissimo",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-03",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-03 10:00",
+   "renewed_from": "3.0%"
   },
   "rebates:18658": {
    "site": "rebates",
@@ -64932,16 +64932,16 @@
    "site": "rebates",
    "deal_id": "14832",
    "title": "資生堂オンラインストア",
-   "points_text": "3.5%",
+   "points_text": "7.0%",
    "yen": null,
-   "percent": 3.5,
+   "percent": 7.0,
    "url": "https://www.rebates.jp/shiseido-jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-03",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-02 10:00",
+   "renewed_at": "2026-12-03 10:00",
    "renewed_from": "1.0%"
   },
   "rebates:24839": {
@@ -435343,8 +435343,8 @@
    "site": "ponta_bonuspark",
    "deal_id": "4263",
    "title": "SBI証券 新規口座開設",
-   "points_text": "3,600P",
-   "yen": 3600.0,
+   "points_text": "4,200P",
+   "yen": 4200.0,
    "percent": null,
    "url": "https://www.bonuspark.jp/finance/4263.html",
    "condition": "新規申込後、90日以内の口座開設完了",
@@ -435353,7 +435353,8 @@
    "first_seen_at": "2026-09-09 13:12",
    "last_seen": "2026-12-03",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-03 10:00",
+   "renewed_from": "3,600P"
   },
   "ponta_bonuspark:4490": {
    "site": "ponta_bonuspark",
@@ -700943,7 +700944,7 @@
    "seeded": false,
    "first_seen": "2026-10-02",
    "first_seen_at": "2026-10-02 21:00",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "renew_hold": true
   },
   "poikatsu_club:21244": {
@@ -809761,7 +809762,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 15:00",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "site_new": false,
    "renewed_at": "2026-12-02 08:00"
   },
@@ -819229,7 +819230,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 21:00",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-03"
   },
   "poikatsu_club:22411": {
    "site": "poikatsu_club",
@@ -822304,7 +822305,7 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "delisted_at": "2026-12-02"
   },
   "warau:209847": {
@@ -826801,6 +826802,34 @@
    "seeded": false,
    "first_seen": "2026-12-03",
    "first_seen_at": "2026-12-03 07:34",
+   "last_seen": "2026-12-03"
+  },
+  "rebates:25604": {
+   "site": "rebates",
+   "deal_id": "25604",
+   "title": "MyComfort",
+   "points_text": "4.5%",
+   "yen": null,
+   "percent": 4.5,
+   "url": "https://www.rebates.jp/mycomfort.jp",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03 10:00",
+   "last_seen": "2026-12-03"
+  },
+  "powl:48520": {
+   "site": "powl",
+   "deal_id": "48520",
+   "title": "Quack Bag: Duck Mafia（第50章クリア）（iOS）",
+   "points_text": "3,600pt",
+   "yen": 360.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/48520",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-03",
+   "first_seen_at": "2026-12-03 10:00",
    "last_seen": "2026-12-03"
   }
  }

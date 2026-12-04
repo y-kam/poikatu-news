@@ -229547,16 +229547,17 @@
    "site": "point_island",
    "deal_id": "0410521",
    "title": "apollostation THE PLATINUM",
-   "points_text": "220000ポイント",
-   "yen": 22000.0,
+   "points_text": "277200ポイント",
+   "yen": 27720.0,
    "percent": null,
    "url": "https://www.point-island.com/ct.asp?adv=0410521",
    "condition": "カード発行",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-04",
-   "renew_hold": true
+   "last_seen": "2026-12-05",
+   "renewed_at": "2026-12-05 05:00",
+   "renewed_from": "220000ポイント"
   },
   "point_island:mSMRI11": {
    "site": "point_island",
@@ -230536,16 +230537,18 @@
    "site": "point_island",
    "deal_id": "s26845",
    "title": "GREEN SPOON（グリーンスプーン）",
-   "points_text": "15000ポイント",
-   "yen": 1500.0,
+   "points_text": "35000ポイント",
+   "yen": 3500.0,
    "percent": null,
    "url": "https://www.point-island.com/ct.asp?adv=s26845",
    "condition": "買い物",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-07-06",
-   "delisted_at": "2026-09-18"
+   "last_seen": "2026-12-05",
+   "delisted_at": "2026-09-18",
+   "renewed_at": "2026-12-05 05:00",
+   "renewed_from": "15000ポイント"
   },
   "point_island:0410545": {
    "site": "point_island",
@@ -242040,16 +242043,18 @@
    "site": "point_stadium",
    "deal_id": "s26845",
    "title": "GREEN SPOON（グリーンスプーン）",
-   "points_text": "15000ポイント",
-   "yen": 1500.0,
+   "points_text": "35000ポイント",
+   "yen": 3500.0,
    "percent": null,
    "url": "https://www.point-stadium.com/cert.asp?adv=s26845",
    "condition": "買い物で",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-07-06",
-   "delisted_at": "2026-09-18"
+   "last_seen": "2026-12-05",
+   "delisted_at": "2026-09-18",
+   "renewed_at": "2026-12-05 05:00",
+   "renewed_from": "15000ポイント"
   },
   "point_stadium:0410545": {
    "site": "point_stadium",
@@ -253616,16 +253621,18 @@
    "site": "nyandaful",
    "deal_id": "s26845",
    "title": "GREEN SPOON（グリーンスプーン）",
-   "points_text": "15,000pt",
-   "yen": 1500.0,
+   "points_text": "35,000pt",
+   "yen": 3500.0,
    "percent": null,
-   "url": "https://www.nyandaful.jp/p_detail.asp?m=s26845",
+   "url": "https://www.nyandaful.jp/p_detail.asp?m=s26845&it=1",
    "condition": "買い物で",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-07-06",
-   "delisted_at": "2026-09-18"
+   "last_seen": "2026-12-05",
+   "delisted_at": "2026-09-18",
+   "renewed_at": "2026-12-05 05:00",
+   "renewed_from": "15,000pt"
   },
   "nyandaful:0410545": {
    "site": "nyandaful",
@@ -286076,8 +286083,8 @@
    "site": "moppy",
    "deal_id": "120788",
    "title": "SBI証券（新規口座開設+50,000円以上入金）",
-   "points_text": "11,000P",
-   "yen": 11000.0,
+   "points_text": "13,000P",
+   "yen": 13000.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=120788",
    "condition": "口座開設+50,000円入金（SBIハイブリッド預金へ振替）",
@@ -286086,7 +286093,8 @@
    "first_seen_at": "2026-07-07 10:36",
    "last_seen": "2026-12-05",
    "site_new": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-05 05:00",
+   "renewed_from": "11,000P"
   },
   "moppy:158981": {
    "site": "moppy",
@@ -293093,7 +293101,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "renew_hold": true
   },
   "moppy:149863": {
@@ -296369,7 +296377,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "site_new": false,
    "renewed_at": "2026-12-04 21:00",
    "renewed_from": "270P"
@@ -325752,16 +325760,17 @@
    "site": "moppy",
    "deal_id": "157280",
    "title": "七曜姓名鑑定[396円コース]",
-   "points_text": "420P",
-   "yen": 420.0,
+   "points_text": "400P",
+   "yen": 400.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=157280",
    "condition": "月額396円（税込）コース会員登録",
    "seeded": false,
    "first_seen": "2026-07-15",
    "first_seen_at": "2026-07-15 01:00",
-   "last_seen": "2026-11-28",
-   "site_new": false
+   "last_seen": "2026-12-05",
+   "site_new": false,
+   "renew_hold": true
   },
   "moppy:157278": {
    "site": "moppy",
@@ -378086,7 +378095,7 @@
    "seeded": false,
    "first_seen": "2026-08-15",
    "first_seen_at": "2026-08-15 16:45",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "site_new": true,
    "delisted_at": "2026-09-05",
    "renew_hold": true
@@ -391539,16 +391548,18 @@
    "site": "point_museum",
    "deal_id": "s26845",
    "title": "GREEN SPOON（グリーンスプーン）",
-   "points_text": "25,600pt",
-   "yen": 2560.0,
+   "points_text": "35,000pt",
+   "yen": 3500.0,
    "percent": null,
    "url": "https://www.point-museum.com/ct.asp?adv=s26845",
    "condition": "買い物",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-08-21",
-   "delisted_at": "2026-09-18"
+   "last_seen": "2026-12-05",
+   "delisted_at": "2026-09-18",
+   "renewed_at": "2026-12-05 05:00",
+   "renewed_from": "25,600pt"
   },
   "point_museum:s26790": {
    "site": "point_museum",
@@ -401369,7 +401380,7 @@
    "seeded": false,
    "first_seen": "2026-08-25",
    "first_seen_at": "2026-08-25 15:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-05",
    "site_new": true,
    "renewed_at": "2026-11-10 13:15",
    "delisted_at": "2026-11-11"
@@ -472762,7 +472773,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "backfill_dated": true,
    "site_new": false
   },
@@ -473249,7 +473260,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "backfill_dated": true,
    "site_new": false
   },
@@ -474019,19 +474030,18 @@
    "site": "moppy",
    "deal_id": "145212",
    "title": "3ヶ月後の未来[396円コース]",
-   "points_text": "420P",
-   "yen": 420.0,
+   "points_text": "400P",
+   "yen": 400.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=145212",
    "condition": "月額396円（税込）コース会員登録完了",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-05",
    "backfill_dated": true,
    "site_new": true,
-   "renewed_at": "2026-10-15 01:00",
-   "renewed_from": "400P"
+   "renew_hold": true
   },
   "moppy:145219": {
    "site": "moppy",
@@ -474886,7 +474896,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "backfill_dated": true,
    "site_new": false,
    "renewed_at": "2026-11-18 21:00",
@@ -499920,7 +499930,7 @@
   "moppy:162169": {
    "site": "moppy",
    "deal_id": "162169",
-   "title": "SBI証券 こども口座",
+   "title": "【12/5まで超還元】SBI証券 こども口座",
    "points_text": "9,000P",
    "yen": 9000.0,
    "percent": null,
@@ -499929,7 +499939,7 @@
    "seeded": false,
    "first_seen": "2026-09-09",
    "first_seen_at": "2026-09-09 15:12",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "site_new": true,
    "renewed_at": "2026-12-03 01:00",
    "renewed_from": "8,000P"
@@ -511044,31 +511054,33 @@
    "site": "moppy",
    "deal_id": "157247",
    "title": "宿命と予言[396円コース]",
-   "points_text": "420P",
-   "yen": 420.0,
+   "points_text": "400P",
+   "yen": 400.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=157247",
    "condition": "月額396円（税込）コース会員登録",
    "seeded": false,
    "first_seen": "2026-09-15",
    "first_seen_at": "2026-09-15 01:00",
-   "last_seen": "2026-11-16",
-   "site_new": false
+   "last_seen": "2026-12-05",
+   "site_new": false,
+   "renew_hold": true
   },
   "moppy:157260": {
    "site": "moppy",
    "deal_id": "157260",
    "title": "【過去登録者も可】未来運気学◆宗眩 (396円コース)",
-   "points_text": "420P",
-   "yen": 420.0,
+   "points_text": "400P",
+   "yen": 400.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=157260",
    "condition": "月額396円（税込）コース会員登録完了",
    "seeded": false,
    "first_seen": "2026-09-15",
    "first_seen_at": "2026-09-15 01:00",
-   "last_seen": "2026-11-28",
-   "site_new": false
+   "last_seen": "2026-12-05",
+   "site_new": false,
+   "renew_hold": true
   },
   "moppy:157241": {
    "site": "moppy",
@@ -585696,16 +585708,17 @@
    "site": "point_land",
    "deal_id": "0410521",
    "title": "apollostation THE PLATINUM",
-   "points_text": "220000ポイント",
-   "yen": 22000.0,
+   "points_text": "277200ポイント",
+   "yen": 27720.0,
    "percent": null,
    "url": "https://www.point-land.net/cert.asp?adv=0410521",
    "condition": "カード発行",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-01",
-   "renew_hold": true
+   "last_seen": "2026-12-05",
+   "renewed_at": "2026-12-05 05:00",
+   "renewed_from": "220000ポイント"
   },
   "point_land:11145091": {
    "site": "point_land",
@@ -721423,7 +721436,7 @@
    "seeded": false,
    "first_seen": "2026-10-11",
    "first_seen_at": "2026-10-11 05:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-05",
    "site_new": false
   },
   "getmoney:67105": {
@@ -760861,7 +760874,7 @@
    "seeded": false,
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 05:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-05",
    "site_new": false,
    "renewed_at": "2026-11-09 17:00",
    "renewed_from": "360P"
@@ -810488,7 +810501,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "renewed_at": "2026-12-01 01:00",
    "renewed_from": "最大 13,525 pt"
   },
@@ -810504,7 +810517,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "renewed_at": "2026-12-01 01:00",
    "renewed_from": "最大 6,548 pt"
   },
@@ -812151,9 +812164,9 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 10:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "site_new": false,
-   "renewed_at": "2026-12-02 01:00"
+   "renewed_at": "2026-12-05 05:00"
   },
   "amefri:142961": {
    "site": "amefri",
@@ -812315,9 +812328,9 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 11:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "site_new": false,
-   "renewed_at": "2026-12-02 01:00"
+   "renewed_at": "2026-12-05 05:00"
   },
   "poikatsu_club:22284": {
    "site": "poikatsu_club",
@@ -822895,7 +822908,7 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "renewed_at": "2026-12-01 21:00",
    "renewed_from": "8pt"
   },
@@ -822911,7 +822924,7 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "poikatsu_club:22421": {
    "site": "poikatsu_club",
@@ -829776,7 +829789,7 @@
    "seeded": false,
    "first_seen": "2026-12-04",
    "first_seen_at": "2026-12-04 15:00",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "warau:209969": {
    "site": "warau",
@@ -829790,7 +829803,7 @@
    "seeded": false,
    "first_seen": "2026-12-04",
    "first_seen_at": "2026-12-04 15:00",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "amefri:143210": {
    "site": "amefri",
@@ -830114,7 +830127,7 @@
    "seeded": false,
    "first_seen": "2026-12-04",
    "first_seen_at": "2026-12-04 21:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "site_new": true
   },
   "moppy:162510": {
@@ -830924,6 +830937,104 @@
    "seeded": false,
    "first_seen": "2026-12-05",
    "first_seen_at": "2026-12-05 01:00",
+   "last_seen": "2026-12-05"
+  },
+  "hapitas:104845": {
+   "site": "hapitas",
+   "deal_id": "104845",
+   "title": "ナンプレ - クラシック数字パズル",
+   "points_text": "201pt",
+   "yen": 201.0,
+   "percent": null,
+   "url": "https://hapitas.jp/item/detail/itemid/104845/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05 05:00",
+   "last_seen": "2026-12-05"
+  },
+  "hapitas:104839": {
+   "site": "hapitas",
+   "deal_id": "104839",
+   "title": "WAVEコンタクト",
+   "points_text": "4.5%",
+   "yen": null,
+   "percent": 4.5,
+   "url": "https://hapitas.jp/item/detail/itemid/104839/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05 05:00",
+   "last_seen": "2026-12-05"
+  },
+  "hapitas:104836": {
+   "site": "hapitas",
+   "deal_id": "104836",
+   "title": "【ラグジュアリーカード Titanium Card（チタンカード）＜法人決済用＞",
+   "points_text": "15,000pt",
+   "yen": 15000.0,
+   "percent": null,
+   "url": "https://hapitas.jp/item/detail/itemid/104836/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05 05:00",
+   "last_seen": "2026-12-05"
+  },
+  "hapitas:74803": {
+   "site": "hapitas",
+   "deal_id": "74803",
+   "title": "Insta360（インスタサンロクマル）",
+   "points_text": "4.2%",
+   "yen": null,
+   "percent": 4.2,
+   "url": "https://hapitas.jp/item/detail/itemid/74803/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05 05:00",
+   "last_seen": "2026-12-05"
+  },
+  "hapitas:100526": {
+   "site": "hapitas",
+   "deal_id": "100526",
+   "title": "【預金金利 業界高水準】関西電力(CQ BANK) 口座開設",
+   "points_text": "3,500pt",
+   "yen": 3500.0,
+   "percent": null,
+   "url": "https://hapitas.jp/item/detail/itemid/100526/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05 05:00",
+   "last_seen": "2026-12-05"
+  },
+  "hapitas:104838": {
+   "site": "hapitas",
+   "deal_id": "104838",
+   "title": "いつでも書店【月額2200円（税込）コース】",
+   "points_text": "990pt",
+   "yen": 990.0,
+   "percent": null,
+   "url": "https://hapitas.jp/item/detail/itemid/104838/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05 05:00",
+   "last_seen": "2026-12-05"
+  },
+  "point_land:s26845": {
+   "site": "point_land",
+   "deal_id": "s26845",
+   "title": "GREEN SPOON（グリーンスプーン）",
+   "points_text": "35000ポイント",
+   "yen": 3500.0,
+   "percent": null,
+   "url": "https://www.point-land.net/cert.asp?adv=s26845",
+   "condition": "買い物",
+   "seeded": false,
+   "first_seen": "2026-12-05",
+   "first_seen_at": "2026-12-05 05:00",
    "last_seen": "2026-12-05"
   }
  }

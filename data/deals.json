@@ -1265,7 +1265,7 @@
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=144817",
    "seeded": false,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "condition": "展示場への来場後、相談・見学完了",
    "site_new": true,
    "renew_hold": true
@@ -331961,20 +331961,19 @@
   "moppy:100953": {
    "site": "moppy",
    "deal_id": "100953",
-   "title": "※今日まで20,000P※楽天銀行スーパーローン",
-   "points_text": "20,000P",
-   "yen": 20000.0,
+   "title": "楽天銀行スーパーローン",
+   "points_text": "12,000P",
+   "yen": 12000.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=100953",
    "condition": "新規カード発券",
    "seeded": false,
    "first_seen": "2026-07-17",
    "first_seen_at": "2026-07-17 13:00",
-   "last_seen": "2026-09-28",
+   "last_seen": "2026-12-05",
    "site_new": false,
    "delisted_at": "2026-08-30",
-   "renewed_at": "2026-09-28 15:00",
-   "renewed_from": "19,000P"
+   "renew_hold": true
   },
   "sugutama:41157": {
    "site": "sugutama",
@@ -772024,15 +772023,17 @@
    "site": "mikoshi_mall",
    "deal_id": "4038",
    "title": "みずほ銀行口座開設「10万円以上入金」",
-   "points_text": "12000pt",
-   "yen": 10800.0,
+   "points_text": "20000pt",
+   "yen": 18000.0,
    "percent": null,
    "url": "https://web.mikoshi.jp/shopping/4038",
    "condition": "WEBでの新規口座開設完了＋10万円入金",
    "seeded": false,
    "first_seen": "2026-11-06",
    "first_seen_at": "2026-11-06 13:00",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-05",
+   "renewed_at": "2026-12-05 13:00",
+   "renewed_from": "12000pt"
   },
   "gendama:1594025": {
    "site": "gendama",
@@ -810689,7 +810690,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "renewed_at": "2026-12-01 01:00",
    "renewed_from": "最大 6,717 pt"
   },
@@ -810705,7 +810706,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "renewed_at": "2026-12-01 01:00",
    "renewed_from": "最大 7,415 pt"
   },
@@ -823435,7 +823436,7 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 21:00",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "poikatsu_club:22435": {
    "site": "poikatsu_club",

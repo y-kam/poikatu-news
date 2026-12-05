@@ -55024,16 +55024,16 @@
    "site": "rebates",
    "deal_id": "12083",
    "title": "SHEIN（シーイン）【海外ストア】",
-   "points_text": "最大16.0%",
+   "points_text": "最大18.0%",
    "yen": null,
-   "percent": 16.0,
+   "percent": 18.0,
    "url": "https://www.rebates.jp/sheinside.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-05",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-04 21:00",
+   "renewed_at": "2026-12-05 10:00",
    "renewed_from": "最大10.0%"
   },
   "rebates:14687": {
@@ -61837,16 +61837,16 @@
    "site": "rebates",
    "deal_id": "13971",
    "title": "ビックカメラ.com",
-   "points_text": "3.0%",
+   "points_text": "4.0%",
    "yen": null,
-   "percent": 3.0,
+   "percent": 4.0,
    "url": "https://www.rebates.jp/bic-camera",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-05",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-04 21:00",
+   "renewed_at": "2026-12-05 10:00",
    "renewed_from": "1.0%"
   },
   "rebates:19373": {
@@ -64622,8 +64622,8 @@
    "site": "rebates",
    "deal_id": "21220",
    "title": "生協の宅配 パルシステム",
-   "points_text": "429",
-   "yen": 429.0,
+   "points_text": "1,000",
+   "yen": 1000.0,
    "percent": null,
    "url": "https://www.rebates.jp/pal-system.co.com",
    "seeded": false,
@@ -64631,7 +64631,8 @@
    "last_seen": "2026-12-05",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-05 10:00",
+   "renewed_from": "429"
   },
   "rebates:16674": {
    "site": "rebates",
@@ -65055,16 +65056,16 @@
    "site": "rebates",
    "deal_id": "21944",
    "title": "近畿日本ツーリスト　国内",
-   "points_text": "4.0%",
+   "points_text": "5.0%",
    "yen": null,
-   "percent": 4.0,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/knt.co.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-05",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-04 21:00",
+   "renewed_at": "2026-12-05 10:00",
    "renewed_from": "2.5%"
   },
   "rebates:16338": {
@@ -328746,17 +328747,16 @@
    "site": "rebates",
    "deal_id": "25341",
    "title": "イオンコンパストラベルモール 国内宿泊",
-   "points_text": "1.5%",
+   "points_text": "1.0%",
    "yen": null,
-   "percent": 1.5,
+   "percent": 1.0,
    "url": "https://www.rebates.jp/aeoncompass.com",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-16",
    "first_seen_at": "2026-07-16 10:00",
    "last_seen": "2026-12-05",
-   "renewed_at": "2026-11-16 10:00",
-   "renewed_from": "1.0%"
+   "renew_hold": true
   },
   "powl:36959": {
    "site": "powl",
@@ -376239,7 +376239,7 @@
    "seeded": false,
    "first_seen": "2026-08-13",
    "first_seen_at": "2026-08-13 17:00",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "powl:38776": {
    "site": "powl",
@@ -811946,7 +811946,7 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "renewed_at": "2026-12-02 11:00",
    "renewed_from": "最大 3,400 pt"
   },
@@ -822952,7 +822952,7 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "poikatsu_club:22434": {
    "site": "poikatsu_club",

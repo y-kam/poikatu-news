@@ -293545,7 +293545,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "renew_hold": true,
    "site_new": false
   },
@@ -376232,7 +376232,7 @@
    "seeded": false,
    "first_seen": "2026-08-13",
    "first_seen_at": "2026-08-13 17:00",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   "powl:38776": {
    "site": "powl",
@@ -812181,7 +812181,7 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 10:00",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "site_new": false,
    "renewed_at": "2026-12-05 08:00"
   },
@@ -822956,7 +822956,7 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   "poikatsu_club:22434": {
    "site": "poikatsu_club",
@@ -829122,7 +829122,7 @@
    "seeded": false,
    "first_seen": "2026-12-04",
    "first_seen_at": "2026-12-04 13:00",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   "warau:209971": {
    "site": "warau",
@@ -829241,7 +829241,7 @@
    "seeded": false,
    "first_seen": "2026-12-04",
    "first_seen_at": "2026-12-04 13:00",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   "warau:209964": {
    "site": "warau",
@@ -829828,7 +829828,7 @@
    "seeded": false,
    "first_seen": "2026-12-04",
    "first_seen_at": "2026-12-04 15:00",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   "amefri:143210": {
    "site": "amefri",
@@ -831083,6 +831083,20 @@
    "seeded": false,
    "first_seen": "2026-12-06",
    "first_seen_at": "2026-12-06 01:00",
+   "last_seen": "2026-12-06"
+  },
+  "getmoney:67185": {
+   "site": "getmoney",
+   "deal_id": "67185",
+   "title": "コスモ・ザ・カード・オーパス※給油利用",
+   "points_text": "67,000Pt",
+   "yen": 6700.0,
+   "percent": null,
+   "url": "https://dietnavi.com/pc/ad_detail.php?id=67185",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-06",
+   "first_seen_at": "2026-12-06 08:00",
    "last_seen": "2026-12-06"
   }
  }

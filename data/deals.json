@@ -296446,7 +296446,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-05",
    "renewed_at": "2026-09-04 17:00",
    "renewed_from": "147P"
   },
@@ -359716,7 +359716,7 @@
    "seeded": false,
    "first_seen": "2026-08-03",
    "first_seen_at": "2026-08-03 01:01",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-12-05",
    "site_new": false,
    "delisted_at": "2026-09-02",
    "renew_hold": true
@@ -500131,8 +500131,8 @@
    "site": "kurashiru_reward",
    "deal_id": "18842",
    "title": "くじらファンディング[50万円以上の一括投資]",
-   "points_text": "2,700,000コイン",
-   "yen": 27000.0,
+   "points_text": "4,500,000コイン",
+   "yen": 45000.0,
    "percent": null,
    "url": "https://www.rewards.kurashiru.com/ads/18842",
    "condition": "新規会員登録後、90日以内に50万円以上の一括初回投資 で",
@@ -500141,14 +500141,15 @@
    "first_seen_at": "2026-09-09 15:12",
    "last_seen": "2026-12-05",
    "delisted_at": "2026-09-15",
-   "renew_hold": true
+   "renewed_at": "2026-12-05 17:00",
+   "renewed_from": "2,700,000コイン"
   },
   "kurashiru_reward:18841": {
    "site": "kurashiru_reward",
    "deal_id": "18841",
    "title": "くじらファンディング[100万円以上の一括投資]",
-   "points_text": "4,500,000コイン",
-   "yen": 45000.0,
+   "points_text": "6,600,000コイン",
+   "yen": 66000.0,
    "percent": null,
    "url": "https://www.rewards.kurashiru.com/ads/18841",
    "condition": "新規会員登録後、90日以内に100万円以上の一括初回投資 で",
@@ -500157,7 +500158,8 @@
    "first_seen_at": "2026-09-09 15:12",
    "last_seen": "2026-12-05",
    "delisted_at": "2026-09-26",
-   "renew_hold": true
+   "renewed_at": "2026-12-05 17:00",
+   "renewed_from": "4,500,000コイン"
   },
   "kurashiru_reward:18839": {
    "site": "kurashiru_reward",

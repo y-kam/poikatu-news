@@ -1135,7 +1135,7 @@
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-03",
    "condition": "webから新規回線申込後の開通完了",
-   "site_new": true,
+   "site_new": false,
    "renew_hold": true
   },
   "moppy:101115": {
@@ -1461,9 +1461,8 @@
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-03",
-   "site_new": true,
-   "condition": "3,000円以上で買取成立",
-   "renewed_at": "2026-12-01 13:15"
+   "site_new": false,
+   "condition": "3,000円以上で買取成立"
   },
   "moppy:141303": {
    "site": "moppy",
@@ -78386,8 +78385,7 @@
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-03",
-   "site_new": true,
-   "renewed_at": "2026-12-03 13:16"
+   "site_new": false
   },
   "moppy:6612": {
    "site": "moppy",
@@ -286116,7 +286114,8 @@
    "first_seen": "2026-07-07",
    "first_seen_at": "2026-07-07 10:36",
    "last_seen": "2026-12-06",
-   "site_new": false
+   "site_new": true,
+   "renewed_at": "2026-12-06 13:15"
   },
   "moppy:129569": {
    "site": "moppy",
@@ -339343,8 +339342,7 @@
    "first_seen": "2026-07-23",
    "first_seen_at": "2026-07-23 01:00",
    "last_seen": "2026-12-03",
-   "site_new": true,
-   "renewed_at": "2026-12-01 13:15"
+   "site_new": false
   },
   "moppy:151289": {
    "site": "moppy",
@@ -359530,7 +359528,8 @@
    "first_seen": "2026-08-02",
    "first_seen_at": "2026-08-02 01:00",
    "last_seen": "2026-12-06",
-   "site_new": false
+   "site_new": true,
+   "renewed_at": "2026-12-06 13:15"
   },
   "warau:201305": {
    "site": "warau",
@@ -759609,7 +759608,8 @@
    "first_seen_at": "2026-11-01 01:00",
    "last_seen": "2026-12-06",
    "renewed_at": "2026-12-01 01:00",
-   "renewed_from": "25,600pt"
+   "renewed_from": "25,600pt",
+   "dead_streak": 1
   },
   "powl:43889": {
    "site": "powl",
@@ -790578,7 +790578,8 @@
    "first_seen": "2026-11-13",
    "first_seen_at": "2026-11-13 17:00",
    "last_seen": "2026-12-06",
-   "site_new": false
+   "site_new": true,
+   "renewed_at": "2026-12-06 13:15"
   },
   "warau:209193": {
    "site": "warau",
@@ -810831,7 +810832,7 @@
    "first_seen_at": "2026-11-25 21:00",
    "last_seen": "2026-12-04",
    "site_new": false,
-   "dead_streak": 2
+   "delisted_at": "2026-12-06"
   },
   "warau:209607": {
    "site": "warau",
@@ -811633,7 +811634,7 @@
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 01:00",
    "last_seen": "2026-12-03",
-   "site_new": true,
+   "site_new": false,
    "renew_hold": true
   },
   "warau:209605": {
@@ -819364,7 +819365,7 @@
    "first_seen_at": "2026-12-01 01:00",
    "last_seen": "2026-12-01",
    "site_new": false,
-   "dead_streak": 2
+   "delisted_at": "2026-12-06"
   },
   "moppy:162374": {
    "site": "moppy",
@@ -819649,7 +819650,8 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-01",
+   "dead_streak": 1
   },
   "warau:209743": {
    "site": "warau",
@@ -824011,7 +824013,7 @@
    "first_seen_at": "2026-12-02 13:00",
    "last_seen": "2026-12-03",
    "site_new": true,
-   "dead_streak": 2
+   "delisted_at": "2026-12-06"
   },
   "warau:209870": {
    "site": "warau",

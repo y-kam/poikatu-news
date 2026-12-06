@@ -316182,7 +316182,7 @@
    "seeded": false,
    "first_seen": "2026-07-10",
    "first_seen_at": "2026-07-10 13:00",
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-12-06"
   },
   "poikatsu_club:6130": {
    "site": "poikatsu_club",
@@ -790853,8 +790853,8 @@
    "site": "mikoshi_mall",
    "deal_id": "4055",
    "title": "イオンビジネスカード",
-   "points_text": "11000pt",
-   "yen": 9900.0,
+   "points_text": "9444pt",
+   "yen": 8499.6,
    "percent": null,
    "url": "https://web.mikoshi.jp/shopping/4055",
    "condition": "イオンビジネスカード発行完了",
@@ -790862,8 +790862,7 @@
    "first_seen": "2026-11-13",
    "first_seen_at": "2026-11-13 17:00",
    "last_seen": "2026-12-06",
-   "renewed_at": "2026-12-04 13:00",
-   "renewed_from": "9444pt"
+   "renew_hold": true
   },
   "pointincome:156398": {
    "site": "pointincome",
@@ -810702,7 +810701,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "renewed_at": "2026-12-01 01:00",
    "renewed_from": "最大 7,415 pt"
   },

@@ -229517,17 +229517,16 @@
    "site": "point_island",
    "deal_id": "0410521",
    "title": "apollostation THE PLATINUM",
-   "points_text": "277200ポイント",
-   "yen": 27720.0,
+   "points_text": "220000ポイント",
+   "yen": 22000.0,
    "percent": null,
    "url": "https://www.point-island.com/ct.asp?adv=0410521",
    "condition": "カード発行",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-06",
-   "renewed_at": "2026-12-05 05:00",
-   "renewed_from": "220000ポイント"
+   "last_seen": "2026-12-07",
+   "renew_hold": true
   },
   "point_island:mSMRI11": {
    "site": "point_island",
@@ -294881,7 +294880,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-07",
+   "last_seen": "2026-12-07",
    "site_new": false
   },
   "moppy:161337": {
@@ -295005,7 +295004,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "site_new": false
   },
   "moppy:160670": {
@@ -296418,16 +296417,18 @@
    "site": "moppy",
    "deal_id": "158131",
    "title": "異世界派遣の係長（ワールド9-3クリア）",
-   "points_text": "91P",
-   "yen": 91.0,
+   "points_text": "180P",
+   "yen": 180.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=158131",
    "condition": "【▼ポイント獲得条件】記載の条件を達成",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-07-09",
-   "site_new": false
+   "last_seen": "2026-12-07",
+   "site_new": false,
+   "renewed_at": "2026-12-07 05:00",
+   "renewed_from": "91P"
   },
   "moppy:157636": {
    "site": "moppy",
@@ -325622,16 +325623,17 @@
    "site": "moppy",
    "deal_id": "157259",
    "title": "洗心・比叡山の母 (396円コース)",
-   "points_text": "420P",
-   "yen": 420.0,
+   "points_text": "400P",
+   "yen": 400.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=157259",
    "condition": "月額396円（税込）コース会員登録完了",
    "seeded": false,
    "first_seen": "2026-07-15",
    "first_seen_at": "2026-07-15 01:00",
-   "last_seen": "2026-11-29",
-   "site_new": false
+   "last_seen": "2026-12-07",
+   "site_new": false,
+   "renew_hold": true
   },
   "moppy:157264": {
    "site": "moppy",
@@ -325676,7 +325678,7 @@
    "seeded": false,
    "first_seen": "2026-07-15",
    "first_seen_at": "2026-07-15 01:00",
-   "last_seen": "2026-09-14",
+   "last_seen": "2026-12-07",
    "site_new": false,
    "renew_hold": true
   },
@@ -325762,16 +325764,17 @@
    "site": "moppy",
    "deal_id": "157276",
    "title": "予言の帝王J・フローリー[396円コース]",
-   "points_text": "420P",
-   "yen": 420.0,
+   "points_text": "400P",
+   "yen": 400.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=157276",
    "condition": "月額396円（税込）コース会員登録",
    "seeded": false,
    "first_seen": "2026-07-15",
    "first_seen_at": "2026-07-15 01:00",
-   "last_seen": "2026-11-26",
-   "site_new": false
+   "last_seen": "2026-12-07",
+   "site_new": false,
+   "renew_hold": true
   },
   "moppy:157274": {
    "site": "moppy",
@@ -325792,16 +325795,17 @@
    "site": "moppy",
    "deal_id": "157273",
    "title": "男子脳×女子脳[396円コース]",
-   "points_text": "420P",
-   "yen": 420.0,
+   "points_text": "400P",
+   "yen": 400.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=157273",
    "condition": "月額396円（税込）コース会員登録",
    "seeded": false,
    "first_seen": "2026-07-15",
    "first_seen_at": "2026-07-15 01:00",
-   "last_seen": "2026-11-27",
-   "site_new": false
+   "last_seen": "2026-12-07",
+   "site_new": false,
+   "renew_hold": true
   },
   "warau:204623": {
    "site": "warau",
@@ -472833,7 +472837,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "backfill_dated": true,
    "site_new": false
   },
@@ -472865,7 +472869,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-07",
    "backfill_dated": true,
    "site_new": false
   },
@@ -501948,7 +501952,7 @@
    "seeded": false,
    "first_seen": "2026-09-10",
    "first_seen_at": "2026-09-10 01:00",
-   "last_seen": "2026-09-10",
+   "last_seen": "2026-12-07",
    "site_new": false
   },
   "moppy:157285": {
@@ -510996,7 +511000,7 @@
    "seeded": false,
    "first_seen": "2026-09-15",
    "first_seen_at": "2026-09-15 01:00",
-   "last_seen": "2026-09-27",
+   "last_seen": "2026-12-07",
    "site_new": false
   },
   "moppy:157270": {
@@ -585672,17 +585676,16 @@
    "site": "point_land",
    "deal_id": "0410521",
    "title": "apollostation THE PLATINUM",
-   "points_text": "277200ポイント",
-   "yen": 27720.0,
+   "points_text": "220000ポイント",
+   "yen": 22000.0,
    "percent": null,
    "url": "https://www.point-land.net/cert.asp?adv=0410521",
    "condition": "カード発行",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-06",
-   "renewed_at": "2026-12-05 05:00",
-   "renewed_from": "220000ポイント"
+   "last_seen": "2026-12-07",
+   "renew_hold": true
   },
   "point_land:11145091": {
    "site": "point_land",
@@ -798754,7 +798757,7 @@
    "seeded": false,
    "first_seen": "2026-11-18",
    "first_seen_at": "2026-11-18 21:00",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-07",
    "site_new": false
   },
   "moppy:162441": {
@@ -810453,7 +810456,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "renewed_at": "2026-12-01 01:00",
    "renewed_from": "最大 13,525 pt"
   },
@@ -812120,7 +812123,7 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 10:00",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "site_new": false,
    "renewed_at": "2026-12-05 05:00"
   },
@@ -812284,7 +812287,7 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 11:00",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "site_new": false,
    "renewed_at": "2026-12-05 05:00"
   },
@@ -822866,7 +822869,7 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "renewed_at": "2026-12-01 21:00",
    "renewed_from": "8pt"
   },
@@ -822882,7 +822885,7 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 17:00",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   "poikatsu_club:22421": {
    "site": "poikatsu_club",
@@ -829782,7 +829785,7 @@
    "seeded": false,
    "first_seen": "2026-12-04",
    "first_seen_at": "2026-12-04 15:00",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   "warau:209969": {
    "site": "warau",
@@ -829796,7 +829799,7 @@
    "seeded": false,
    "first_seen": "2026-12-04",
    "first_seen_at": "2026-12-04 15:00",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   "amefri:143210": {
    "site": "amefri",
@@ -831087,6 +831090,20 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 01:00",
+   "last_seen": "2026-12-07"
+  },
+  "moppy:157248": {
+   "site": "moppy",
+   "deal_id": "157248",
+   "title": "C・アドリエンヌ未来予言[396円コース]",
+   "points_text": "400P",
+   "yen": 400.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=157248",
+   "condition": "月額396円（税込）コース会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-07",
+   "first_seen_at": "2026-12-07 05:00",
    "last_seen": "2026-12-07"
   }
  }

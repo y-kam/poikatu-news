@@ -50772,15 +50772,17 @@
    "site": "rebates",
    "deal_id": "24665",
    "title": "Admiral",
-   "points_text": "5.0%",
+   "points_text": "10.0%",
    "yen": null,
-   "percent": 5.0,
+   "percent": 10.0,
    "url": "https://www.rebates.jp/admiral-gb.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-08",
    "condition": "",
-   "seed_filled": true
+   "seed_filled": true,
+   "renewed_at": "2026-12-08 10:00",
+   "renewed_from": "5.0%"
   },
   "rebates:10644": {
    "site": "rebates",
@@ -52486,16 +52488,16 @@
    "site": "rebates",
    "deal_id": "14744",
    "title": "Gap",
-   "points_text": "15.0%",
+   "points_text": "18.0%",
    "yen": null,
-   "percent": 15.0,
+   "percent": 18.0,
    "url": "https://www.rebates.jp/gap-jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-08",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-04 21:00",
+   "renewed_at": "2026-12-08 10:00",
    "renewed_from": "7.0%"
   },
   "rebates:22397": {
@@ -53931,16 +53933,16 @@
    "site": "rebates",
    "deal_id": "22123",
    "title": "MUSINSA",
-   "points_text": "15.0%",
+   "points_text": "17.0%",
    "yen": null,
-   "percent": 15.0,
+   "percent": 17.0,
    "url": "https://www.rebates.jp/global.musinsa.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-08",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-04 21:00",
+   "renewed_at": "2026-12-08 10:00",
    "renewed_from": "10.0%"
   },
   "rebates:25039": {
@@ -55801,32 +55803,32 @@
    "site": "rebates",
    "deal_id": "16097",
    "title": "Trip.com（ホテル）",
-   "points_text": "8.0%",
+   "points_text": "13.0%",
    "yen": null,
-   "percent": 8.0,
+   "percent": 13.0,
    "url": "https://www.rebates.jp/jp.trip.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-08",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-04 21:00",
+   "renewed_at": "2026-12-08 10:00",
    "renewed_from": "3.0%"
   },
   "rebates:18289": {
    "site": "rebates",
    "deal_id": "18289",
    "title": "Trip.com（航空券）",
-   "points_text": "4.0%",
+   "points_text": "9.0%",
    "yen": null,
-   "percent": 4.0,
+   "percent": 9.0,
    "url": "https://www.rebates.jp/jp_trip_com_flights",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-08",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-04 21:00",
+   "renewed_at": "2026-12-08 10:00",
    "renewed_from": "1.0%"
   },
   "rebates:24065": {
@@ -57225,16 +57227,16 @@
    "site": "rebates",
    "deal_id": "20552",
    "title": "【DEPACO】大丸松坂屋コスメオンラインストア",
-   "points_text": "8.0%",
+   "points_text": "10.0%",
    "yen": null,
-   "percent": 8.0,
+   "percent": 10.0,
    "url": "https://www.rebates.jp/depaco.daimaru-matsuzakaya.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-08",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-04 21:00",
+   "renewed_at": "2026-12-08 10:00",
    "renewed_from": "4.0%"
   },
   "rebates:16896": {
@@ -60334,16 +60336,17 @@
    "site": "rebates",
    "deal_id": "14640",
    "title": "ショップジャパン",
-   "points_text": "4.0%",
+   "points_text": "7.5%",
    "yen": null,
-   "percent": 4.0,
+   "percent": 7.5,
    "url": "https://www.rebates.jp/shopjapan",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-08",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-08 10:00",
+   "renewed_from": "4.0%"
   },
   "rebates:16122": {
    "site": "rebates",
@@ -61886,16 +61889,17 @@
    "site": "rebates",
    "deal_id": "14645",
    "title": "ピザハット",
-   "points_text": "8.0%",
+   "points_text": "20.0%",
    "yen": null,
-   "percent": 8.0,
+   "percent": 20.0,
    "url": "https://www.rebates.jp/pizzahut",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-08",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-08 10:00",
+   "renewed_from": "8.0%"
   },
   "rebates:14823": {
    "site": "rebates",
@@ -90683,15 +90687,17 @@
    "site": "powl",
    "deal_id": "35196",
    "title": "TSON FUNDING 100万円以上投資完了",
-   "points_text": "800,000pt",
-   "yen": 80000.0,
+   "points_text": "896,000pt",
+   "yen": 89600.0,
    "percent": null,
    "url": "https://web.powl.jp/reward/35196",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-08",
-   "seed_filled": true
+   "seed_filled": true,
+   "renewed_at": "2026-12-08 10:00",
+   "renewed_from": "800,000pt"
   },
   "powl:35221": {
    "site": "powl",
@@ -111792,7 +111798,7 @@
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-17",
+   "last_seen": "2026-12-08",
    "seed_filled": true,
    "renew_hold": true
   },
@@ -665633,7 +665639,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-09-17"
+   "last_seen": "2026-12-08"
   },
   "gendama:32589": {
    "site": "gendama",
@@ -810497,7 +810503,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "renewed_at": "2026-12-01 01:00",
    "renewed_from": "最大 6,548 pt"
   },
@@ -810513,7 +810519,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 17:00",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "renewed_at": "2026-12-01 01:00",
    "renewed_from": "最大 4,278 pt"
   },
@@ -813108,7 +813114,7 @@
    "seeded": false,
    "first_seen": "2026-11-26",
    "first_seen_at": "2026-11-26 17:00",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "site_new": false,
    "renewed_at": "2026-12-07 01:00"
   },
@@ -824966,7 +824972,7 @@
    "seeded": false,
    "first_seen": "2026-12-02",
    "first_seen_at": "2026-12-02 15:00",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
   },
   "poikatsu_club:22444": {
    "site": "poikatsu_club",
@@ -833175,6 +833181,20 @@
    "seeded": false,
    "first_seen": "2026-12-08",
    "first_seen_at": "2026-12-08 07:29",
+   "last_seen": "2026-12-08"
+  },
+  "warau:210045": {
+   "site": "warau",
+   "deal_id": "210045",
+   "title": "バス クレイズ - 渋滞パズル（StepUp）",
+   "points_text": "2,500pt",
+   "yen": 2500.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210045",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-08",
+   "first_seen_at": "2026-12-08 10:00",
    "last_seen": "2026-12-08"
   }
  }

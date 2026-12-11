@@ -229680,16 +229680,17 @@
    "site": "point_island",
    "deal_id": "0410521",
    "title": "apollostation THE PLATINUM",
-   "points_text": "220000ポイント",
-   "yen": 22000.0,
+   "points_text": "277200ポイント",
+   "yen": 27720.0,
    "percent": null,
    "url": "https://www.point-island.com/ct.asp?adv=0410521",
    "condition": "カード発行",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-11",
-   "renew_hold": true
+   "last_seen": "2026-12-12",
+   "renewed_at": "2026-12-12 05:00",
+   "renewed_from": "220000ポイント"
   },
   "point_island:mSMRI11": {
    "site": "point_island",
@@ -293244,7 +293245,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "renew_hold": true
   },
   "moppy:149863": {
@@ -294027,7 +294028,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "site_new": false
   },
   "moppy:161650": {
@@ -294296,7 +294297,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "moppy:159218": {
    "site": "moppy",
@@ -473033,7 +473034,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
    "backfill_dated": true,
    "site_new": false
   },
@@ -473065,7 +473066,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "backfill_dated": true,
    "site_new": false
   },
@@ -473679,7 +473680,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "backfill_dated": true,
    "site_new": false
   },
@@ -473972,7 +473973,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-12",
    "backfill_dated": true,
    "site_new": true,
    "renew_hold": true
@@ -511458,16 +511459,17 @@
    "site": "moppy",
    "deal_id": "145210",
    "title": "エジプト占星術[396円コース]",
-   "points_text": "420P",
-   "yen": 420.0,
+   "points_text": "400P",
+   "yen": 400.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=145210",
    "condition": "月額396円（税込）コース会員登録完了",
    "seeded": false,
    "first_seen": "2026-09-15",
    "first_seen_at": "2026-09-15 01:00",
-   "last_seen": "2026-11-12",
-   "site_new": false
+   "last_seen": "2026-12-12",
+   "site_new": false,
+   "renew_hold": true
   },
   "moppy:145209": {
    "site": "moppy",
@@ -585934,16 +585936,17 @@
    "site": "point_land",
    "deal_id": "0410521",
    "title": "apollostation THE PLATINUM",
-   "points_text": "220000ポイント",
-   "yen": 22000.0,
+   "points_text": "277200ポイント",
+   "yen": 27720.0,
    "percent": null,
    "url": "https://www.point-land.net/cert.asp?adv=0410521",
    "condition": "カード発行",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-11",
-   "renew_hold": true
+   "last_seen": "2026-12-12",
+   "renewed_at": "2026-12-12 05:00",
+   "renewed_from": "220000ポイント"
   },
   "point_land:11145091": {
    "site": "point_land",
@@ -669127,7 +669130,7 @@
    "seeded": false,
    "first_seen": "2026-09-18",
    "first_seen_at": "2026-09-18 08:00",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-12",
    "site_new": false,
    "renew_hold": true
   },
@@ -684281,7 +684284,7 @@
    "seeded": false,
    "first_seen": "2026-09-29",
    "first_seen_at": "2026-09-29 05:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-12",
    "site_new": false,
    "renew_hold": true
   },
@@ -757899,17 +757902,18 @@
   "pointtown:2360": {
    "site": "pointtown",
    "deal_id": "2360",
-   "title": "【先着ボーナス実施中！】三井住友カード（NL）",
-   "points_text": "16,000pt",
-   "yen": 16000.0,
+   "title": "三井住友カード（NL）",
+   "points_text": "17,000pt",
+   "yen": 17000.0,
    "percent": null,
    "url": "https://www.pointtown.com/item/2360",
    "condition": "カード発行で",
    "seeded": false,
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
-   "last_seen": "2026-12-11",
-   "renew_hold": true
+   "last_seen": "2026-12-12",
+   "renewed_at": "2026-12-12 05:00",
+   "renewed_from": "16,000pt"
   },
   "pointtown:6929": {
    "site": "pointtown",
@@ -836798,8 +836802,9 @@
    "seeded": false,
    "first_seen": "2026-12-09",
    "first_seen_at": "2026-12-09 15:00",
-   "last_seen": "2026-12-11",
-   "site_new": true
+   "last_seen": "2026-12-12",
+   "site_new": true,
+   "renewed_at": "2026-12-12 05:00"
   },
   "amefri:143303": {
    "site": "amefri",
@@ -837157,8 +837162,9 @@
    "seeded": false,
    "first_seen": "2026-12-09",
    "first_seen_at": "2026-12-09 17:00",
-   "last_seen": "2026-12-11",
-   "site_new": true
+   "last_seen": "2026-12-12",
+   "site_new": true,
+   "renewed_at": "2026-12-12 05:00"
   },
   "point_island:s27728": {
    "site": "point_island",
@@ -838798,7 +838804,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 11:00",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "poikatsu_club:22597": {
    "site": "poikatsu_club",
@@ -839190,7 +839196,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 13:00",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "poikatsu_club:22601": {
    "site": "poikatsu_club",
@@ -839204,7 +839210,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 13:00",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "warau:210159": {
    "site": "warau",
@@ -840048,7 +840054,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 17:00",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "renewed_at": "2026-12-11 10:00",
    "renewed_from": "8500pt"
   },
@@ -840830,7 +840836,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 21:00",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "mikoshi_mall:4145": {
    "site": "mikoshi_mall",
@@ -841993,7 +841999,7 @@
    "seeded": false,
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11 13:00",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "site_new": true
   },
   "pointtown:9271": {
@@ -842097,7 +842103,7 @@
    "seeded": false,
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11 13:00",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "delisted_at": "2026-12-11"
   },
   "warau:210206": {
@@ -844752,6 +844758,132 @@
    "seeded": false,
    "first_seen": "2026-12-12",
    "first_seen_at": "2026-12-12 01:00",
+   "last_seen": "2026-12-12"
+  },
+  "moppy:155312": {
+   "site": "moppy",
+   "deal_id": "155312",
+   "title": "ドゥームズデイ：ラストサバイバー",
+   "points_text": "48P",
+   "yen": 48.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=155312",
+   "condition": "初回起動完了",
+   "seeded": false,
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12 05:00",
+   "last_seen": "2026-12-12"
+  },
+  "moppy:162547": {
+   "site": "moppy",
+   "deal_id": "162547",
+   "title": "Snake Away: Casual Puzzle（レベル240クリア）",
+   "points_text": "350P",
+   "yen": 350.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162547",
+   "condition": "【▼ポイント獲得条件】記載の条件を達成",
+   "seeded": false,
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12 05:00",
+   "last_seen": "2026-12-12"
+  },
+  "moppy:162540": {
+   "site": "moppy",
+   "deal_id": "162540",
+   "title": "IRIAM - Vライブコミュニケーションアプリ",
+   "points_text": "1,966P",
+   "yen": 1966.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162540",
+   "condition": "チュートリアルミッション全突破",
+   "seeded": false,
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12 05:00",
+   "last_seen": "2026-12-12"
+  },
+  "hapitas:105016": {
+   "site": "hapitas",
+   "deal_id": "105016",
+   "title": "Amaze Escape- Tap Logic Puzzle（レベル500クリア）（Android）",
+   "points_text": "385pt",
+   "yen": 385.0,
+   "percent": null,
+   "url": "https://hapitas.jp/item/detail/itemid/105016/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12 05:00",
+   "last_seen": "2026-12-12"
+  },
+  "hapitas:104997": {
+   "site": "hapitas",
+   "deal_id": "104997",
+   "title": "スネーク出撃：ひらめき防衛戦！（レベル240クリア）（Android）",
+   "points_text": "245pt",
+   "yen": 245.0,
+   "percent": null,
+   "url": "https://hapitas.jp/item/detail/itemid/104997/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12 05:00",
+   "last_seen": "2026-12-12"
+  },
+  "hapitas:104998": {
+   "site": "hapitas",
+   "deal_id": "104998",
+   "title": "Snake Away: Casual Puzzle（レベル240クリア）（iOS）",
+   "points_text": "245pt",
+   "yen": 245.0,
+   "percent": null,
+   "url": "https://hapitas.jp/item/detail/itemid/104998/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12 05:00",
+   "last_seen": "2026-12-12"
+  },
+  "mikoshi_mall:4152": {
+   "site": "mikoshi_mall",
+   "deal_id": "4152",
+   "title": "TOMOTAQU（初回10万円以上投資完了）",
+   "points_text": "10000pt",
+   "yen": 9000.0,
+   "percent": null,
+   "url": "https://web.mikoshi.jp/shopping/4152",
+   "condition": "初回会員登録後、トモタクCF136号へ一括10万円以上の投資完了",
+   "seeded": false,
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12 05:00",
+   "last_seen": "2026-12-12"
+  },
+  "mikoshi_mall:4154": {
+   "site": "mikoshi_mall",
+   "deal_id": "4154",
+   "title": "TOMOTAQU（初回100万円以上投資完了）",
+   "points_text": "35000pt",
+   "yen": 31500.0,
+   "percent": null,
+   "url": "https://web.mikoshi.jp/shopping/4154",
+   "condition": "初回会員登録後、トモタクCF136号へ一括100万円以上の投資完了",
+   "seeded": false,
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12 05:00",
+   "last_seen": "2026-12-12"
+  },
+  "mikoshi_mall:4153": {
+   "site": "mikoshi_mall",
+   "deal_id": "4153",
+   "title": "TOMOTAQU（初回50万円以上投資完了）",
+   "points_text": "21000pt",
+   "yen": 18900.0,
+   "percent": null,
+   "url": "https://web.mikoshi.jp/shopping/4153",
+   "condition": "初回会員登録後、トモタクCF136号へ一括50万円以上の投資完了",
+   "seeded": false,
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12 05:00",
    "last_seen": "2026-12-12"
   }
  }

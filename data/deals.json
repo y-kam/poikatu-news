@@ -82269,7 +82269,7 @@
    "condition": "無料登録後投稿で",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "delisted_at": "2026-10-16"
   },
   "point_stadium:k4477": {
@@ -327005,16 +327005,18 @@
    "site": "moppy",
    "deal_id": "161883",
    "title": "家族で使えるオンライン英会話　クラウティ",
-   "points_text": "3,500P",
-   "yen": 3500.0,
+   "points_text": "4,800P",
+   "yen": 4800.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=161883",
    "condition": "新規無料体験後、スタンダード月額 6,500 円(税込7,150円)以上の対象プランに加入",
    "seeded": false,
    "first_seen": "2026-07-15",
    "first_seen_at": "2026-07-15 15:00",
-   "last_seen": "2026-10-28",
-   "site_new": false
+   "last_seen": "2026-12-12",
+   "site_new": false,
+   "renewed_at": "2026-12-12 13:00",
+   "renewed_from": "3,500P"
   },
   "moppy:161881": {
    "site": "moppy",
@@ -824785,7 +824787,7 @@
    "seeded": false,
    "first_seen": "2026-12-02",
    "first_seen_at": "2026-12-02 13:00",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "nyandaful:s27838": {
    "site": "nyandaful",
@@ -830648,16 +830650,17 @@
    "site": "moppy",
    "deal_id": "162474",
    "title": "【12月超高還元】コスモ・ザ・カード・オーパス（Mastercard限定）",
-   "points_text": "9,000P",
-   "yen": 9000.0,
+   "points_text": "7,500P",
+   "yen": 7500.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=162474",
    "condition": "新規カード発行後、2027年1月31日までにコスモ石油SSで15L以上給油",
    "seeded": false,
    "first_seen": "2026-12-04",
    "first_seen_at": "2026-12-04 21:00",
-   "last_seen": "2026-12-04",
-   "site_new": false
+   "last_seen": "2026-12-12",
+   "site_new": false,
+   "renew_hold": true
   },
   "moppy:162513": {
    "site": "moppy",
@@ -836818,8 +836821,9 @@
    "seeded": false,
    "first_seen": "2026-12-09",
    "first_seen_at": "2026-12-09 15:00",
-   "last_seen": "2026-12-11",
-   "site_new": true
+   "last_seen": "2026-12-12",
+   "site_new": true,
+   "renewed_at": "2026-12-12 13:00"
   },
   "amefri:143298": {
    "site": "amefri",
@@ -840026,7 +840030,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 17:00",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "poikatsu_club:22621": {
    "site": "poikatsu_club",
@@ -840040,7 +840044,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 17:00",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "poikatsu_club:22622": {
    "site": "poikatsu_club",
@@ -843471,7 +843475,7 @@
    "seeded": false,
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11 17:00",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "pointchips:1585": {
    "site": "pointchips",
@@ -844889,7 +844893,7 @@
   "warau:210281": {
    "site": "warau",
    "deal_id": "210281",
-   "title": "【myChips】Cutie Sort（StepUp）",
+   "title": "【myChips】Cutie Sort: 猫 ソートパズル（StepUp）",
    "points_text": "1,182pt",
    "yen": 1182.0,
    "percent": null,
@@ -844898,6 +844902,20 @@
    "seeded": false,
    "first_seen": "2026-12-12",
    "first_seen_at": "2026-12-12 10:00",
+   "last_seen": "2026-12-12"
+  },
+  "mikoshi_mall:4155": {
+   "site": "mikoshi_mall",
+   "deal_id": "4155",
+   "title": "BASE BREAD（ベースブレッド）初回定期購入",
+   "points_text": "500pt",
+   "yen": 450.0,
+   "percent": null,
+   "url": "https://web.mikoshi.jp/shopping/4155",
+   "condition": "初回定期購入後、商品受け取り",
+   "seeded": false,
+   "first_seen": "2026-12-12",
+   "first_seen_at": "2026-12-12 13:00",
    "last_seen": "2026-12-12"
   }
  }

@@ -348977,8 +348977,7 @@
    "first_seen": "2026-07-28",
    "first_seen_at": "2026-07-28 21:00",
    "last_seen": "2026-12-11",
-   "site_new": true,
-   "renewed_at": "2026-12-10 21:16"
+   "site_new": false
   },
   "warau:204995": {
    "site": "warau",
@@ -832552,7 +832551,7 @@
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 13:00",
    "last_seen": "2026-12-08",
-   "dead_streak": 1
+   "delisted_at": "2026-12-13"
   },
   "amefri:143229": {
    "site": "amefri",
@@ -833220,7 +833219,7 @@
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 21:00",
    "last_seen": "2026-12-12",
-   "dead_streak": 1
+   "delisted_at": "2026-12-13"
   },
   "amefri:143247": {
    "site": "amefri",
@@ -833679,7 +833678,8 @@
    "first_seen": "2026-12-08",
    "first_seen_at": "2026-12-08 05:00",
    "last_seen": "2026-12-13",
-   "site_new": false
+   "site_new": false,
+   "dead_streak": 1
   },
   "hapitas:104854": {
    "site": "hapitas",
@@ -838029,7 +838029,7 @@
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 01:00",
    "last_seen": "2026-12-10",
-   "dead_streak": 1
+   "delisted_at": "2026-12-13"
   },
   "warau:209873": {
    "site": "warau",
@@ -838044,7 +838044,7 @@
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 01:00",
    "last_seen": "2026-12-10",
-   "dead_streak": 1
+   "delisted_at": "2026-12-13"
   },
   "warau:208499": {
    "site": "warau",
@@ -839530,7 +839530,7 @@
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 15:00",
    "last_seen": "2026-12-10",
-   "dead_streak": 1
+   "delisted_at": "2026-12-13"
   },
   "amefri:143359": {
    "site": "amefri",
@@ -840082,7 +840082,7 @@
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 17:00",
    "last_seen": "2026-12-12",
-   "dead_streak": 1
+   "delisted_at": "2026-12-13"
   },
   "powl:46142": {
    "site": "powl",
@@ -844663,7 +844663,7 @@
    "first_seen_at": "2026-12-12 01:00",
    "last_seen": "2026-12-13",
    "site_new": true,
-   "dead_streak": 1
+   "dead_streak": 2
   },
   "warau:210280": {
    "site": "warau",

@@ -177902,7 +177902,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "site_new": false,
    "renewed_at": "2026-09-18 01:00",
    "renewed_from": "10,000P"
@@ -647225,9 +647225,9 @@
    "site": "gendama",
    "deal_id": "1400848",
    "title": "[高還元]野菜をMOTTO｜カップのままレンジで1分｜簡単贅沢な野菜スープ",
-   "points_text": "購入金額の2.5％分のポイント",
+   "points_text": "購入金額の 12%分のポイント",
    "yen": null,
-   "percent": 2.5,
+   "percent": 12.0,
    "url": "https://www.gendama.jp/service/item/1400848",
    "condition": "WEB注文後、15日以内の入金確認",
    "seeded": false,
@@ -647235,7 +647235,9 @@
    "first_seen_at": "2026-09-17 15:00",
    "last_seen": "2026-12-16",
    "backfill": true,
-   "backfill_dated": true
+   "backfill_dated": true,
+   "renewed_at": "2026-12-16 08:00",
+   "renewed_from": "購入金額の2.5％分のポイント"
   },
   "gendama:1402377": {
    "site": "gendama",
@@ -848690,7 +848692,7 @@
    "seeded": false,
    "first_seen": "2026-12-15",
    "first_seen_at": "2026-12-15 17:00",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   "amefri:143570": {
    "site": "amefri",

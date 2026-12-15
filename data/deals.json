@@ -54566,15 +54566,17 @@
    "site": "rebates",
    "deal_id": "18878",
    "title": "Panasonic Store Plus",
-   "points_text": "1.5%",
+   "points_text": "2.5%",
    "yen": null,
-   "percent": 1.5,
+   "percent": 2.5,
    "url": "https://www.rebates.jp/ec-club.panasonic.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-15",
    "condition": "",
-   "seed_filled": true
+   "seed_filled": true,
+   "renewed_at": "2026-12-15 10:00",
+   "renewed_from": "1.5%"
   },
   "rebates:9675": {
    "site": "rebates",
@@ -57919,16 +57921,17 @@
    "site": "rebates",
    "deal_id": "9213",
    "title": "アイロボット公式",
-   "points_text": "4.5%",
+   "points_text": "5.0%",
    "yen": null,
-   "percent": 4.5,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/irobot",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-15",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-15 10:00",
+   "renewed_from": "4.5%"
   },
   "rebates:15151": {
    "site": "rebates",
@@ -60813,16 +60816,17 @@
    "site": "rebates",
    "deal_id": "23825",
    "title": "セルヴォーク",
-   "points_text": "3.5%",
+   "points_text": "4.5%",
    "yen": null,
-   "percent": 3.5,
+   "percent": 4.5,
    "url": "https://www.rebates.jp/celvoke.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-15",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-15 10:00",
+   "renewed_from": "3.5%"
   },
   "rebates:18157": {
    "site": "rebates",
@@ -62228,16 +62232,17 @@
    "site": "rebates",
    "deal_id": "14751",
    "title": "プーマ公式ストア",
-   "points_text": "4.5%",
+   "points_text": "5.0%",
    "yen": null,
-   "percent": 4.5,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/puma-jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-15",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-15 10:00",
+   "renewed_from": "4.5%"
   },
   "rebates:24896": {
    "site": "rebates",
@@ -62475,16 +62480,17 @@
    "site": "rebates",
    "deal_id": "24820",
    "title": "ポーラ公式オンラインストア",
-   "points_text": "最大5.0%",
+   "points_text": "最大10.0%",
    "yen": null,
-   "percent": 5.0,
+   "percent": 10.0,
    "url": "https://www.rebates.jp/pola.co.jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-15",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-15 10:00",
+   "renewed_from": "最大5.0%"
   },
   "rebates:20538": {
    "site": "rebates",
@@ -62518,17 +62524,16 @@
    "site": "rebates",
    "deal_id": "13287",
    "title": "マイプロテイン",
-   "points_text": "最大14.0%",
+   "points_text": "最大8.0%",
    "yen": null,
-   "percent": 14.0,
+   "percent": 8.0,
    "url": "https://www.rebates.jp/myprotein.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-15",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-11 13:00",
-   "renewed_from": "最大8.0%"
+   "renew_hold": true
   },
   "rebates:14659": {
    "site": "rebates",
@@ -825584,7 +825589,7 @@
    "seeded": false,
    "first_seen": "2026-12-02",
    "first_seen_at": "2026-12-02 15:00",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   "pointchips:1531": {
    "site": "pointchips",
@@ -838666,7 +838671,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 11:00",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "site_new": false,
    "renewed_at": "2026-12-13 15:00"
   },
@@ -847327,8 +847332,8 @@
    "site": "amefri",
    "deal_id": "143542",
    "title": "賃貸物件検索なら「ニフティ不動産」- 賃貸・物件探し・家探し",
-   "points_text": "2,560pt",
-   "yen": 256.0,
+   "points_text": "3,050pt",
+   "yen": 305.0,
    "percent": null,
    "url": "https://www.amefri.net/detail/id/143542",
    "condition": "新規アプリインストール後、5日以内に【5日間連続起動】で条件達成となります。",
@@ -847336,7 +847341,9 @@
    "first_seen": "2026-12-14",
    "first_seen_at": "2026-12-14 21:00",
    "last_seen": "2026-12-15",
-   "site_new": true
+   "site_new": true,
+   "renewed_at": "2026-12-15 10:00",
+   "renewed_from": "2,560pt"
   },
   "amefri:143540": {
    "site": "amefri",
@@ -847973,6 +847980,20 @@
    "seeded": false,
    "first_seen": "2026-12-15",
    "first_seen_at": "2026-12-15 05:00",
+   "last_seen": "2026-12-15"
+  },
+  "powl:49362": {
+   "site": "powl",
+   "deal_id": "49362",
+   "title": "【PR】おうちでんき",
+   "points_text": "174,000pt",
+   "yen": 17400.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/49362",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-15",
+   "first_seen_at": "2026-12-15 10:00",
    "last_seen": "2026-12-15"
   }
  }

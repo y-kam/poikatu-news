@@ -172072,15 +172072,16 @@
    "site": "mikoshi_mall",
    "deal_id": "699",
    "title": "九州に眠る、まぼろしのグルメ産直サイト。全品送料無料【九州お取り寄せ本舗】",
-   "points_text": "15%",
+   "points_text": "11.13%",
    "yen": null,
-   "percent": 15.0,
+   "percent": 11.13,
    "url": "https://web.mikoshi.jp/shopping/699",
    "condition": "商品購入",
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-16",
-   "seed_filled": true
+   "seed_filled": true,
+   "renew_hold": true
   },
   "mikoshi_mall:1242": {
    "site": "mikoshi_mall",
@@ -173757,15 +173758,16 @@
    "site": "mikoshi_mall",
    "deal_id": "95",
    "title": "かまぼこのある暮らし鈴廣オンラインショップ",
-   "points_text": "8.8%",
+   "points_text": "6.24%",
    "yen": null,
-   "percent": 8.8,
+   "percent": 6.24,
    "url": "https://web.mikoshi.jp/shopping/95",
    "condition": "商品購入",
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-16",
-   "seed_filled": true
+   "seed_filled": true,
+   "renew_hold": true
   },
   "mikoshi_mall:2119": {
    "site": "mikoshi_mall",
@@ -328283,18 +328285,17 @@
    "site": "moppy",
    "deal_id": "1066",
    "title": "ビックカメラ.com",
-   "points_text": "4.0%",
+   "points_text": "1.5%",
    "yen": null,
-   "percent": 4.0,
+   "percent": 1.5,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=1066",
    "condition": "商品購入",
    "seeded": false,
    "first_seen": "2026-07-16",
    "first_seen_at": "2026-07-16 01:00",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "delisted_at": "2026-07-16",
-   "renewed_at": "2026-12-13 01:00",
-   "renewed_from": "3.0%"
+   "renew_hold": true
   },
   "warau:204657": {
    "site": "warau",
@@ -647227,9 +647228,9 @@
    "site": "gendama",
    "deal_id": "1400848",
    "title": "[高還元]野菜をMOTTO｜カップのままレンジで1分｜簡単贅沢な野菜スープ",
-   "points_text": "購入金額の 12%分のポイント",
+   "points_text": "購入金額の2.5％分のポイント",
    "yen": null,
-   "percent": 12.0,
+   "percent": 2.5,
    "url": "https://www.gendama.jp/service/item/1400848",
    "condition": "WEB注文後、15日以内の入金確認",
    "seeded": false,
@@ -647238,8 +647239,7 @@
    "last_seen": "2026-12-16",
    "backfill": true,
    "backfill_dated": true,
-   "renewed_at": "2026-12-16 08:00",
-   "renewed_from": "購入金額の2.5％分のポイント"
+   "renew_hold": true
   },
   "gendama:1402377": {
    "site": "gendama",
@@ -838671,9 +838671,9 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 11:00",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "site_new": false,
-   "renewed_at": "2026-12-13 15:00"
+   "renewed_at": "2026-12-16 11:00"
   },
   "amefri:143329": {
    "site": "amefri",
@@ -839972,7 +839972,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 17:00",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "delisted_at": "2026-12-13"
   },
   "powl:46142": {
@@ -841892,7 +841892,7 @@
    "seeded": false,
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11 11:00",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "site_new": false,
    "renewed_at": "2026-12-15 01:00"
   },
@@ -842435,7 +842435,7 @@
    "seeded": false,
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11 13:00",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   "poikatsu_club:22653": {
    "site": "poikatsu_club",
@@ -842449,7 +842449,7 @@
    "seeded": false,
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11 13:00",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   "poikatsu_club:22652": {
    "site": "poikatsu_club",
@@ -849494,7 +849494,7 @@
   "warau:210384": {
    "site": "warau",
    "deal_id": "210384",
-   "title": "【myChips】Merge Camp - Cute Animal Fun（StepUp）",
+   "title": "【myChips】マージキャンプ(Merge Camp)（StepUp）",
    "points_text": "18pt",
    "yen": 18.0,
    "percent": null,
@@ -850203,6 +850203,34 @@
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 10:00",
+   "last_seen": "2026-12-16"
+  },
+  "warau:185502": {
+   "site": "warau",
+   "deal_id": "185502",
+   "title": "FaNeMa",
+   "points_text": "1.4%還元",
+   "yen": null,
+   "percent": 1.4,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=185502",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-16",
+   "first_seen_at": "2026-12-16 11:00",
+   "last_seen": "2026-12-16"
+  },
+  "warau:210387": {
+   "site": "warau",
+   "deal_id": "210387",
+   "title": "桃源暗鬼 Crimson Inferno（チュートリアルクリア）",
+   "points_text": "91pt",
+   "yen": 91.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210387",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-16",
+   "first_seen_at": "2026-12-16 11:00",
    "last_seen": "2026-12-16"
   }
  }

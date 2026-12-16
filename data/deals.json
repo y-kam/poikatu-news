@@ -55249,16 +55249,17 @@
    "site": "rebates",
    "deal_id": "12109",
    "title": "Samsungオンラインショップ",
-   "points_text": "2.5%",
+   "points_text": "4.0%",
    "yen": null,
-   "percent": 2.5,
+   "percent": 4.0,
    "url": "https://www.rebates.jp/samsung",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-16",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-16 10:00",
+   "renewed_from": "2.5%"
   },
   "rebates:16778": {
    "site": "rebates",
@@ -58792,16 +58793,17 @@
    "site": "rebates",
    "deal_id": "14712",
    "title": "インナーショップ白鳩",
-   "points_text": "3.5%",
+   "points_text": "5.0%",
    "yen": null,
-   "percent": 3.5,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/shirohato",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-16",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-16 10:00",
+   "renewed_from": "3.5%"
   },
   "rebates:10580": {
    "site": "rebates",
@@ -842333,7 +842335,7 @@
    "seeded": false,
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11 13:00",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "site_new": false,
    "renewed_at": "2026-12-15 01:00"
   },
@@ -842419,7 +842421,7 @@
    "seeded": false,
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11 13:00",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   "poikatsu_club:22654": {
    "site": "poikatsu_club",
@@ -850173,6 +850175,34 @@
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 07:31",
+   "last_seen": "2026-12-16"
+  },
+  "warau:210386": {
+   "site": "warau",
+   "deal_id": "210386",
+   "title": "【myChips】Piggy GO - Clash of Coin（StepUp）",
+   "points_text": "5,833pt",
+   "yen": 5833.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210386",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-16",
+   "first_seen_at": "2026-12-16 10:00",
+   "last_seen": "2026-12-16"
+  },
+  "warau:210385": {
+   "site": "warau",
+   "deal_id": "210385",
+   "title": "【myChips】Resident Evil Survival Unit（StepUp）",
+   "points_text": "12,800pt",
+   "yen": 12800.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210385",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-16",
+   "first_seen_at": "2026-12-16 10:00",
    "last_seen": "2026-12-16"
   }
  }

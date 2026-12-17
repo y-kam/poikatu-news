@@ -57923,17 +57923,16 @@
    "site": "rebates",
    "deal_id": "9213",
    "title": "アイロボット公式",
-   "points_text": "5.0%",
+   "points_text": "4.5%",
    "yen": null,
-   "percent": 5.0,
+   "percent": 4.5,
    "url": "https://www.rebates.jp/irobot",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-17",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-15 10:00",
-   "renewed_from": "4.5%"
+   "renew_hold": true
   },
   "rebates:15151": {
    "site": "rebates",
@@ -345967,7 +345966,7 @@
    "seeded": false,
    "first_seen": "2026-07-27",
    "first_seen_at": "2026-07-27 13:00",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "renew_hold": true
   },
   "au_point:8:1267": {
@@ -346274,16 +346273,17 @@
    "site": "powl",
    "deal_id": "37459",
    "title": "CoinTrade（コイントレード）",
-   "points_text": "50,000pt",
-   "yen": 5000.0,
+   "points_text": "49,000pt",
+   "yen": 4900.0,
    "percent": null,
    "url": "https://web.powl.jp/reward/37459",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-27",
    "first_seen_at": "2026-07-27 15:00",
-   "last_seen": "2026-10-09",
-   "delisted_at": "2026-10-09"
+   "last_seen": "2026-12-17",
+   "delisted_at": "2026-10-09",
+   "renew_hold": true
   },
   "powl:37495": {
    "site": "powl",
@@ -771322,7 +771322,7 @@
   "powl:44538": {
    "site": "powl",
    "deal_id": "44538",
-   "title": "つみネコ for dバリューパス(550円コース)",
+   "title": "【還元UP中】つみネコ for dバリューパス(550円コース)",
    "points_text": "9,600pt",
    "yen": 960.0,
    "percent": null,
@@ -843685,7 +843685,7 @@
    "seeded": false,
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11 17:00",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "poikatsu_club:22668": {
    "site": "poikatsu_club",
@@ -850455,23 +850455,25 @@
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 10:00",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "delisted_at": "2026-12-16"
   },
   "warau:210385": {
    "site": "warau",
    "deal_id": "210385",
-   "title": "【myChips】Resident Evil Survival Unit（StepUp）",
-   "points_text": "12,800pt",
-   "yen": 12800.0,
+   "title": "【myChips】バイオハザード サバイバルユニット（StepUp）",
+   "points_text": "16,228pt",
+   "yen": 16228.0,
    "percent": null,
    "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210385",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 10:00",
-   "last_seen": "2026-12-16",
-   "delisted_at": "2026-12-16"
+   "last_seen": "2026-12-17",
+   "delisted_at": "2026-12-16",
+   "renewed_at": "2026-12-17 10:00",
+   "renewed_from": "12,800pt"
   },
   "warau:185502": {
    "site": "warau",
@@ -852105,6 +852107,20 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 07:30",
+   "last_seen": "2026-12-17"
+  },
+  "rebates:25621": {
+   "site": "rebates",
+   "deal_id": "25621",
+   "title": "Anker Japan",
+   "points_text": "1.5%",
+   "yen": null,
+   "percent": 1.5,
+   "url": "https://www.rebates.jp/ankerjapan.com",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 10:00",
    "last_seen": "2026-12-17"
   }
  }

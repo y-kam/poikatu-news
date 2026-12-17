@@ -421354,7 +421354,7 @@
    "seeded": false,
    "first_seen": "2026-09-02",
    "first_seen_at": "2026-09-02 21:00",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "site_new": false,
    "delisted_at": "2026-10-06",
    "renewed_at": "2026-10-17 01:00",
@@ -825774,7 +825774,7 @@
    "seeded": false,
    "first_seen": "2026-12-02",
    "first_seen_at": "2026-12-02 15:00",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "pointchips:1532": {
    "site": "pointchips",
@@ -826140,8 +826140,8 @@
    "site": "pointtown",
    "deal_id": "11215",
    "title": "nanacoクレジットカード",
-   "points_text": "8,000pt",
-   "yen": 8000.0,
+   "points_text": "9,600pt",
+   "yen": 9600.0,
    "percent": null,
    "url": "https://www.pointtown.com/item/11215",
    "condition": "カード発行で",
@@ -826149,7 +826149,8 @@
    "first_seen": "2026-12-02",
    "first_seen_at": "2026-12-02 21:00",
    "last_seen": "2026-12-17",
-   "renew_hold": true
+   "renewed_at": "2026-12-17 15:00",
+   "renewed_from": "8,000pt"
   },
   "pointtown:11216": {
    "site": "pointtown",
@@ -847476,7 +847477,7 @@
    "seeded": false,
    "first_seen": "2026-12-14",
    "first_seen_at": "2026-12-14 21:00",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "delisted_at": "2026-12-15"
   },
   "warau:210322": {
@@ -849679,7 +849680,7 @@
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 01:00",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "warau:210367": {
    "site": "warau",
@@ -849735,7 +849736,7 @@
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 01:00",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "warau:210208": {
    "site": "warau",
@@ -852660,6 +852661,104 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 13:00",
+   "last_seen": "2026-12-17"
+  },
+  "warau:210469": {
+   "site": "warau",
+   "deal_id": "210469",
+   "title": "donggubat - ドングバット",
+   "points_text": "7%還元",
+   "yen": null,
+   "percent": 7.0,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210469",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 15:00",
+   "last_seen": "2026-12-17"
+  },
+  "warau:210466": {
+   "site": "warau",
+   "deal_id": "210466",
+   "title": "三井住友カード（NL）オーロラデザイン",
+   "points_text": "9,000pt",
+   "yen": 9000.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210466",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 15:00",
+   "last_seen": "2026-12-17"
+  },
+  "warau:210462": {
+   "site": "warau",
+   "deal_id": "210462",
+   "title": "引越しポルタ",
+   "points_text": "1,600pt",
+   "yen": 1600.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210462",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 15:00",
+   "last_seen": "2026-12-17"
+  },
+  "warau:210454": {
+   "site": "warau",
+   "deal_id": "210454",
+   "title": "AMAZINGCRE - アメージングクリー",
+   "points_text": "5.1%還元",
+   "yen": null,
+   "percent": 5.1,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210454",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 15:00",
+   "last_seen": "2026-12-17"
+  },
+  "warau:210444": {
+   "site": "warau",
+   "deal_id": "210444",
+   "title": "SBI FXTRADE（SBI FXトレード）",
+   "points_text": "7,500pt",
+   "yen": 7500.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210444",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 15:00",
+   "last_seen": "2026-12-17"
+  },
+  "powl:49724": {
+   "site": "powl",
+   "deal_id": "49724",
+   "title": "※合計26,000円相当※三菱ＵＦＪカード【家族カード追加発行限定】",
+   "points_text": "160,000pt",
+   "yen": 16000.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/49724",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 15:00",
+   "last_seen": "2026-12-17"
+  },
+  "powl:49721": {
+   "site": "powl",
+   "deal_id": "49721",
+   "title": "iOS_6B_ストア事前登録完了",
+   "points_text": "420pt",
+   "yen": 42.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/49721",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 15:00",
    "last_seen": "2026-12-17"
   }
  }

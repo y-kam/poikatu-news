@@ -329291,7 +329291,7 @@
    "seeded": false,
    "first_seen": "2026-07-16",
    "first_seen_at": "2026-07-16 15:00",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-12-17"
   },
   "pointtown:9547": {
    "site": "pointtown",
@@ -329319,7 +329319,7 @@
    "seeded": false,
    "first_seen": "2026-07-16",
    "first_seen_at": "2026-07-16 15:00",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-12-17"
   },
   "pointtown:10758": {
    "site": "pointtown",
@@ -696397,7 +696397,7 @@
    "seeded": false,
    "first_seen": "2026-10-01",
    "first_seen_at": "2026-10-01 11:00",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "warau:207389": {
    "site": "warau",
@@ -774817,7 +774817,7 @@
    "seeded": false,
    "first_seen": "2026-11-07",
    "first_seen_at": "2026-11-07 01:00",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-17"
   },
   "warau:208752": {
    "site": "warau",
@@ -849881,7 +849881,7 @@
   "point_hiroba:5774": {
    "site": "point_hiroba",
    "deal_id": "5774",
-   "title": "【コスモ・ザ・カード・オーパス】",
+   "title": "コスモ・ザ・カード・オーパス（Mastercard限定）",
    "points_text": "3,000 P",
    "yen": 3000.0,
    "percent": null,
@@ -851452,7 +851452,7 @@
   "warau:210423": {
    "site": "warau",
    "deal_id": "210423",
-   "title": "【myChips】Cutie Sort - Cat Color Fever（StepUp）",
+   "title": "【myChips】Cutie Sort - ねこソート かわいい色分けゲーム（StepUp）",
    "points_text": "2,815pt",
    "yen": 2815.0,
    "percent": null,
@@ -852121,6 +852121,188 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 10:00",
+   "last_seen": "2026-12-17"
+  },
+  "warau:210430": {
+   "site": "warau",
+   "deal_id": "210430",
+   "title": "【SKYFLAG】6B（ストア事前登録完了）",
+   "points_text": "43pt",
+   "yen": 43.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210430",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "warau:210431": {
+   "site": "warau",
+   "deal_id": "210431",
+   "title": "【SmaAD】Merge Fruits Gravity（Score10000点到達）",
+   "points_text": "81pt",
+   "yen": 81.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210431",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "rebates:25625": {
+   "site": "rebates",
+   "deal_id": "25625",
+   "title": "ANTONIA",
+   "points_text": "5.0%",
+   "yen": null,
+   "percent": 5.0,
+   "url": "https://www.rebates.jp/antonia.it",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "rebates:11582": {
+   "site": "rebates",
+   "deal_id": "11582",
+   "title": "BOARDRIDERS",
+   "points_text": "4.5%",
+   "yen": null,
+   "percent": 4.5,
+   "url": "https://www.rebates.jp/boardriders.co.jp",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "rebates:25626": {
+   "site": "rebates",
+   "deal_id": "25626",
+   "title": "Creality",
+   "points_text": "4.5%",
+   "yen": null,
+   "percent": 4.5,
+   "url": "https://www.rebates.jp/store.creality.com",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "rebates:25627": {
+   "site": "rebates",
+   "deal_id": "25627",
+   "title": "Vans公式オンラインストア",
+   "points_text": "2.5%",
+   "yen": null,
+   "percent": 2.5,
+   "url": "https://www.rebates.jp/vans.co.jp",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "rebates:25603": {
+   "site": "rebates",
+   "deal_id": "25603",
+   "title": "アドビ",
+   "points_text": "最大7,920",
+   "yen": 7920.0,
+   "percent": null,
+   "url": "https://www.rebates.jp/adobe.com",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "rebates:14747": {
+   "site": "rebates",
+   "deal_id": "14747",
+   "title": "ティンバーランド公式オンラインショップ",
+   "points_text": "3.5%",
+   "yen": null,
+   "percent": 3.5,
+   "url": "https://www.rebates.jp/timberland-jp",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "rebates:25624": {
+   "site": "rebates",
+   "deal_id": "25624",
+   "title": "山善ビズコム",
+   "points_text": "3.0%",
+   "yen": null,
+   "percent": 3.0,
+   "url": "https://www.rebates.jp/yamazenbizcom.jp",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "amefri:143608": {
+   "site": "amefri",
+   "deal_id": "143608",
+   "title": "6B（ストア事前登録完了）【iOS】",
+   "points_text": "420pt",
+   "yen": 42.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143608",
+   "condition": "ストア事前登録完了",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "amefri:143607": {
+   "site": "amefri",
+   "deal_id": "143607",
+   "title": "Merge Fruits Gravity（Score10000点到達）（Android）",
+   "points_text": "820pt",
+   "yen": 82.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143607",
+   "condition": "Score10000点到達",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "poikatsu_club:22772": {
+   "site": "poikatsu_club",
+   "deal_id": "22772",
+   "title": "6B（iOS）",
+   "points_text": "47pt",
+   "yen": 47.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/22772",
+   "condition": "【ストア事前登録完了】で報酬獲得となります\n※App Storeで予約注文またはGoogle playでの事前登録が獲得対象となります※\n※事前登録完了後、配信開始前に事前登録を解除した場合は獲得対象外となる場合がございます※\n※本案件はお問い合わせ受付対象外となっておりますので報酬獲得できない場合は対応不可となります、何卒ご了承くださいませ※\n※本キャンペーンに参加された場合、同一アプリの別キャンペーンには参加できません※\n\n獲得条件達成期限はご登録日から起算して当日までとなります。\n\n■注意事項\n・本案件は日本国内でのみ挑戦可能です。\n・広告クリックから条件達成まで、必ず同一の標準ブラウザで遷移してください。同一の標準ブラウザで遷移されていない場合、報酬が獲得できない可能性があります。\n・広告クリックから条件達成までに通信環境を変更した場合、獲得対象外となることがあります。\n・キャンペーンは予告なく変更・終了する可能性があります。\n・URLを他のユーザーに対し共有したり、コピーしたURLを用いたキャンペーン紹介はお控えください。\n\n■獲得対象外条件\n以下のいずれかに当てはまる場合は、報酬対象外となります。\n・同一ユーザーによる2回目以降のお申し込みの場合。\n（過去に他ポイントサイトや異なる端末から挑戦した場合も獲得対象外となります）\n・公共Wi-Fiを利用して条件到達した場合。\n・他端末で同一IPを利用した条件到達をした場合（家族・友人の利用を含む）。\n　※1端末目のみ有効になります\n・不備・不正・虚偽・重複・いたずら申請、画像改ざんが確認された場合。\n・本キャンペーンページ以外からお申し込みされた場合。\n（個人のブログやSNS等に記載されたリンクや、他者に共有・コピーされたURLからのお申し込みも含みます。）\n・広告クリック後に、異なるブラウザで条件到達した場合。\n・アドブロック（広告ブロック）を利用している場合。\n・プライベートモードまたはシークレットモードを使用していた場合。\n・VPNやプライベートリレーなどの利用により、ご自身のIPアドレスが確認できない場合。\n・日本国外からのアクセス、または国外IPを使用してのアクセスが確認された場合。\n・広告主に正常な申込でないと判断された場合。\n\n■お問い合わせに関して\n・本案件につきましては、調査および報酬加算対応の対象外となります\n※広告主へ直接お問い合わせする事を固く禁じます。",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
+   "last_seen": "2026-12-17"
+  },
+  "poikatsu_club:22771": {
+   "site": "poikatsu_club",
+   "deal_id": "22771",
+   "title": "Merge Fruits Gravity（Score10000点到達）（Android）",
+   "points_text": "90pt",
+   "yen": 90.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/22771",
+   "condition": "▼承認条件\r\n新規インストール後、Score10000点到達\r\n※成果到達目安：新規インストール後、1日程度\r\n※広告クリックから（当日を1日目とし）7日以内での達成が条件となります。\r\n※Androidのみ成果対象となります。\r\n\r\n▼成果までの流れ\r\n1.インストール後、起動\r\n2.Score10000点到達\r\n\r\n▼却下条件\r\n・過去にインストール済の場合は、「新規アプリインストール」に該当しないためポイント付与対象外になります。\r\n※広告クリックから（当日を1日目とし）8日以上経過して到達した場合は成果対象外となります。\r\n・公共WiFiを使用してインストールした場合\r\n・同じIPアドレスから他の端末でインストールまたは成果地点に到達した場合\r\n・インストール時に回線が不安定な場合\r\n・インストール中に他の操作をした場合\r\n・広告ブロックを使用している場合\r\n・オフラインでアプリを使用した場合\r\n・エミュレータでご参加された場合\r\n・過去に同じアプリをインストールしたことがある場合、または成果地点到達をしたことがある場合\r\n・新しい端末にデータを引き継いで成果条件に到達した場合、または新しい端末とは別の端末にデータを引き継いで成果条件に到達した場合\r\n・不備や不正、虚偽、重複、いたずらの申請を行った場合\r\n・本広告以外からのインストールを行った場合\r\n・お問い合わせ時に該当アプリをアンインストールしている場合、または成果条件達成までにアプリをアンインストールしている場合\r\n・広告主が正常な成果でないと判断した場合\r\n・日本国外からのアクセスまたは日本国外のIPアドレスからクリックした場合\r\n・端末の「広告のパーソナライゼーションを無効にする」設定がONの場合\r\n・端末メーカーのプライバシー設定で、アプリのトラッキングを制限している場合\r\n・端末の「追跡型広告を制限」設定がONになっている場合、または「Do \nNot \nTrack」設定がONになっている場合\r\n\r\n▼注意事項\r\n・広告をクリックしてから1時間以内に初回起動が完了しない場合、広告成果とはみなされない場合がございます。\r\n※初回起動が1時間以上かかる場合は、もう一度広告をクリックしてください。\r\n・同じアプリでの広告利用は1人1回までとなります。(OSが異なっても1回のみ参加可能)\r\n※異なる成果地点で広告参加をされたことがある場合も成果となりません。\r\n・過去に同じアプリで広告参加をしたことがある場合は別の端末で初回インストールをしても成果になりません。\r\n・成果達成後、ポイントの獲得がされるまでに最大24時間かかる場合がございます。\r\n・アプリ内のキャンペーン（イベント）は予告なく変更または終了する場合がございます。\r\n・URLを他のユーザーと共有したり、コピーしたURLのご使用はお控えください。コピーしたURLからのインストールは成果対象外となります。\r\n・意図的に広告IDを削除またはリセットすると、不正利用とみなされる場合がございますので、削除やリセットはお控えください。\r\n・アプリ内バグなどのお問合せを頂く際に広告IDをご提供頂く場合がございます。\r\n※ご提供頂けない場合は調査不可となる恐れがございます。\r\n\r\n【配信終了後の成果受付期間】終了日を含め7日間\r\n※上記成果受付期間内に成果条件達成をしない場合は後日否認処理をいたします。\r\n\r\n▼成果調査に関して\r\n・この案件は、アプリインストールで判定待ちとして反映します。\r\n　判定待ちが反映されない場合の成果調査は受け付けておりません。\r\n　またその場合、その後アプリを進めて成果条件達成をしてもポイント対象外となります。\r\n・成果条件達成後にポイントが未付与の場合、本サイトのお問合せフォームよりご連絡ください。\r\n・直接スポンサーサイトへ問い合わせることはお控えください。\r\n・クリック発生から60日以上経過したものは調査不可となります。\r\n・成果調査完了までにアプリをアンインストールされた場合は成果調査対象外となりますのでご了承ください。\r\n・ポイント未付与に関する調査の際は下記が必要になりますのでご準備ください。\r\n①クリック日時\r\n②広告をクリックしてから成果地点到達まで掛かった日数\r\n③成果到達日時\r\n④Score10000点到達が確認できるキャプチャ\r\n⑤デバイスID（テキスト）\r\n⑥デバイスID（キャプチャ）\r\n\r\n※デバイス（広告）IDの確認方法\r\n▼Android【GAID（Google \nadvertising \nId）】\r\n　下記アプリをインストールし、広告IDのご確認をお願いいたします。\r\n　https://play.google.com/store/apps/details?id=com.adjust.insights",
+   "seeded": false,
+   "first_seen": "2026-12-17",
+   "first_seen_at": "2026-12-17 11:00",
    "last_seen": "2026-12-17"
   }
  }

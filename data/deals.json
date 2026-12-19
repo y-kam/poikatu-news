@@ -52237,16 +52237,17 @@
    "site": "rebates",
    "deal_id": "14742",
    "title": "FMV Store",
-   "points_text": "2.5%",
+   "points_text": "5.0%",
    "yen": null,
-   "percent": 2.5,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/fujitsu-jp",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-19",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-19 10:00",
+   "renewed_from": "2.5%"
   },
   "rebates:13771": {
    "site": "rebates",
@@ -60705,16 +60706,17 @@
    "site": "rebates",
    "deal_id": "23827",
    "title": "スナイデルビューティ",
-   "points_text": "3.5%",
+   "points_text": "4.0%",
    "yen": null,
-   "percent": 3.5,
+   "percent": 4.0,
    "url": "https://www.rebates.jp/snidelbeauty.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-19",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-19 10:00",
+   "renewed_from": "3.5%"
   },
   "rebates:21050": {
    "site": "rebates",
@@ -295461,7 +295463,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "site_new": false
   },
   "moppy:160670": {
@@ -295950,17 +295952,17 @@
    "site": "moppy",
    "deal_id": "158232",
    "title": "※還元UP※TikTok Lite（StepUp）_iOS",
-   "points_text": "4,627P",
-   "yen": 4627.0,
+   "points_text": "6,631P",
+   "yen": 6631.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=158232",
    "condition": "新規アプリインストール後、各ミッションクリア",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-19",
    "site_new": false,
-   "renewed_at": "2026-12-04 21:00",
+   "renewed_at": "2026-12-19 10:00",
    "renewed_from": "4,193P"
   },
   "moppy:155099": {
@@ -848997,7 +848999,7 @@
    "seeded": false,
    "first_seen": "2026-12-15",
    "first_seen_at": "2026-12-15 13:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "poikatsu_club:22735": {
    "site": "poikatsu_club",
@@ -849011,7 +849013,7 @@
    "seeded": false,
    "first_seen": "2026-12-15",
    "first_seen_at": "2026-12-15 13:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "poikatsu_club:22734": {
    "site": "poikatsu_club",
@@ -849555,16 +849557,18 @@
    "site": "amefri",
    "deal_id": "143571",
    "title": "Arrow Out（多段階）【Android】",
-   "points_text": "6,510pt",
-   "yen": 651.0,
+   "points_text": "7,800pt",
+   "yen": 780.0,
    "percent": null,
    "url": "https://www.amefri.net/detail/id/143571",
    "condition": "条件達成",
    "seeded": false,
    "first_seen": "2026-12-15",
    "first_seen_at": "2026-12-15 17:00",
-   "last_seen": "2026-12-18",
-   "site_new": false
+   "last_seen": "2026-12-19",
+   "site_new": false,
+   "renewed_at": "2026-12-19 10:00",
+   "renewed_from": "6,510pt"
   },
   "amefri:143569": {
    "site": "amefri",
@@ -854465,7 +854469,7 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 21:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "pointchips:1587": {
    "site": "pointchips",
@@ -854479,7 +854483,7 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 21:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "moppy:162521": {
    "site": "moppy",
@@ -856525,7 +856529,7 @@
    "seeded": false,
    "first_seen": "2026-12-18",
    "first_seen_at": "2026-12-18 21:00",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "dead_streak": 1
   },
   "warau:210586": {
@@ -857941,6 +857945,20 @@
    "seeded": false,
    "first_seen": "2026-12-19",
    "first_seen_at": "2026-12-19 08:00",
+   "last_seen": "2026-12-19"
+  },
+  "warau:210612": {
+   "site": "warau",
+   "deal_id": "210612",
+   "title": "【myChips】三國志 戦棋版（StepUp）",
+   "points_text": "1,401pt",
+   "yen": 1401.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210612",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-19",
+   "first_seen_at": "2026-12-19 10:00",
    "last_seen": "2026-12-19"
   }
  }

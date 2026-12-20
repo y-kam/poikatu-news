@@ -48284,16 +48284,15 @@
    "site": "pointincome",
    "deal_id": "152160",
    "title": "【独占還元】Money Farm（マネーファーム）",
-   "points_text": "138,000pt",
-   "yen": 13800.0,
+   "points_text": "135,000pt",
+   "yen": 13500.0,
    "percent": null,
    "url": "https://pointi.jp/ad/152160/",
    "seeded": false,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-21",
    "condition": "",
-   "renewed_at": "2026-12-15 07:31",
-   "renewed_from": "135,000pt"
+   "renew_hold": true
   },
   "pointincome:152587": {
    "site": "pointincome",
@@ -48321,7 +48320,7 @@
    "url": "https://pointi.jp/ad/155682/",
    "seeded": false,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-10-21",
+   "last_seen": "2026-12-21",
    "condition": ""
   },
   "pointincome:150803": {
@@ -48392,14 +48391,14 @@
   "pointincome:152222": {
    "site": "pointincome",
    "deal_id": "152222",
-   "title": "【三井住友銀行】Olive口座開設〈みんなでチャレンジ達成で合計160,000pt!!〉",
+   "title": "【三井住友銀行】Olive口座開設〈みんなでチャレンジ達成で合計180,000pt!!〉",
    "points_text": "44,000pt",
    "yen": 4400.0,
    "percent": null,
    "url": "https://pointi.jp/ad/152222/",
    "seeded": false,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-21",
    "condition": "",
    "delisted_at": "2026-12-11"
   },
@@ -178690,17 +178689,18 @@
    "site": "pointincome",
    "deal_id": "153697",
    "title": "ABEMAプレミアム | Disney+",
-   "points_text": "28,000pt",
-   "yen": 2800.0,
+   "points_text": "31,000pt",
+   "yen": 3100.0,
    "percent": null,
    "url": "https://pointi.jp/ad/153697/",
    "condition": "",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-21",
    "backfill_dated": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "28,000pt"
   },
   "pointincome:154247": {
    "site": "pointincome",
@@ -287629,7 +287629,7 @@
    "seeded": false,
    "first_seen": "2026-07-07",
    "first_seen_at": "2026-07-07 13:28",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-11-06 20:29",
    "renewed_from": "130,000pt",
    "delisted_at": "2026-10-01"
@@ -288525,7 +288525,7 @@
    "seeded": false,
    "first_seen": "2026-07-07",
    "first_seen_at": "2026-07-07 21:00",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-21"
   },
   "pointincome:146955": {
    "site": "pointincome",
@@ -290178,7 +290178,7 @@
    "seeded": false,
    "first_seen": "2026-07-08",
    "first_seen_at": "2026-07-08 17:00",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-10-23 18:56",
    "renewed_from": "145,000pt"
   },
@@ -292386,7 +292386,7 @@
    "seeded": false,
    "first_seen": "2026-07-09",
    "first_seen_at": "2026-07-09 11:00",
-   "last_seen": "2026-10-29",
+   "last_seen": "2026-12-21",
    "dead_streak": 1
   },
   "warau:204437": {
@@ -292599,17 +292599,18 @@
   "pointincome:155420": {
    "site": "pointincome",
    "deal_id": "155420",
-   "title": "GREEN SPOON（グリーンスプーン）",
-   "points_text": "15,000pt",
-   "yen": 1500.0,
+   "title": "【12/31まで独占還元中！】GREEN SPOON（グリーンスプーン）",
+   "points_text": "52,000pt",
+   "yen": 5200.0,
    "percent": null,
    "url": "https://pointi.jp/ad/155420/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-09",
    "first_seen_at": "2026-07-09 13:00",
-   "last_seen": "2026-10-30",
-   "renew_hold": true
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "15,000pt"
   },
   "pointincome:155645": {
    "site": "pointincome",
@@ -319802,17 +319803,18 @@
   "pointincome:144213": {
    "site": "pointincome",
    "deal_id": "144213",
-   "title": "三菱UFJ eスマート証券（初回100円以上取引）",
-   "points_text": "80,000pt",
-   "yen": 8000.0,
+   "title": "【12/27までの高還元！】三菱UFJ eスマート証券（初回100円以上取引）",
+   "points_text": "120,000pt",
+   "yen": 12000.0,
    "percent": null,
    "url": "https://pointi.jp/ad/144213/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-12",
    "first_seen_at": "2026-07-12 05:00",
-   "last_seen": "2026-12-14",
-   "renew_hold": true
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "80,000pt"
   },
   "pointincome:115661": {
    "site": "pointincome",
@@ -320245,17 +320247,16 @@
    "site": "pointincome",
    "deal_id": "575",
    "title": "楽天カード（最短10日付与）",
-   "points_text": "70,000pt",
-   "yen": 7000.0,
+   "points_text": "60,000pt",
+   "yen": 6000.0,
    "percent": null,
    "url": "https://pointi.jp/ad/575/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-13",
    "first_seen_at": "2026-07-13 12:37",
-   "last_seen": "2026-11-16",
-   "renewed_at": "2026-11-16 07:30",
-   "renewed_from": "40,000pt"
+   "last_seen": "2026-12-21",
+   "renew_hold": true
   },
   "pointincome:147236": {
    "site": "pointincome",
@@ -345957,16 +345958,16 @@
    "site": "pointincome",
    "deal_id": "155889",
    "title": "みずほ銀行 法人口座",
-   "points_text": "420,000pt",
-   "yen": 42000.0,
+   "points_text": "430,000pt",
+   "yen": 43000.0,
    "percent": null,
    "url": "https://pointi.jp/ad/155889/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-26",
    "first_seen_at": "2026-07-26 05:00",
-   "last_seen": "2026-11-26",
-   "renewed_at": "2026-11-25 07:38",
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
    "renewed_from": "100,000pt"
   },
   "moppy:149901": {
@@ -354863,18 +354864,17 @@
   "pointincome:155980": {
    "site": "pointincome",
    "deal_id": "155980",
-   "title": "【即pt】DMM TV（無料トライアル）※110％還元※",
-   "points_text": "6,050pt",
-   "yen": 605.0,
+   "title": "【即pt】DMM TV（無料トライアル）",
+   "points_text": "5,500pt",
+   "yen": 550.0,
    "percent": null,
    "url": "https://pointi.jp/ad/155980/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-31",
    "first_seen_at": "2026-07-31 08:00",
-   "last_seen": "2026-12-08",
-   "renewed_at": "2026-11-25 23:12",
-   "renewed_from": "5,500pt"
+   "last_seen": "2026-12-21",
+   "renew_hold": true
   },
   "point_land:220989": {
    "site": "point_land",
@@ -366796,7 +366796,7 @@
    "site": "chobirich",
    "deal_id": "1872331",
    "title": "信長の野望　真戦（部将lv7）",
-   "points_text": "4800pt",
+   "points_text": "4,800pt",
    "yen": 2400.0,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1872331/",
@@ -366804,7 +366804,7 @@
    "seeded": false,
    "first_seen": "2026-08-08",
    "first_seen_at": "2026-08-08 08:07",
-   "last_seen": "2026-09-25"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1854079": {
    "site": "chobirich",
@@ -370901,7 +370901,7 @@
    "seeded": false,
    "first_seen": "2026-08-10",
    "first_seen_at": "2026-08-10 10:00",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-09-24 05:07",
    "renewed_from": "80,000pt"
   },
@@ -380128,7 +380128,7 @@
    "seeded": false,
    "first_seen": "2026-08-16",
    "first_seen_at": "2026-08-16 10:00",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-11 07:29",
    "renewed_from": "130,000pt"
   },
@@ -388958,16 +388958,16 @@
    "site": "chobirich",
    "deal_id": "1897403",
    "title": "Screw Out 3D: Nut Sort Jam（アプリランド）",
-   "points_text": "最大1,902pt",
-   "yen": 951.0,
+   "points_text": "最大2,397pt",
+   "yen": 1198.5,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1897403/",
    "condition": "遷移先の「アプリランド」ページをご確認ください",
    "seeded": false,
    "first_seen": "2026-08-20",
    "first_seen_at": "2026-08-20 19:28",
-   "last_seen": "2026-11-20",
-   "renewed_at": "2026-11-20 07:33",
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
    "renewed_from": "最大1684pt"
   },
   "chobirich:1897408": {
@@ -410983,16 +410983,17 @@
    "site": "chobirich",
    "deal_id": "1898067",
    "title": "ヒーローウォーズアライアンス — 放置系ロールプレイング（アプリランド）",
-   "points_text": "最大23985pt",
-   "yen": 11992.5,
+   "points_text": "最大36,594pt",
+   "yen": 18297.0,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1898067/",
    "condition": "遷移先の「アプリランド」ページをご確認ください",
    "seeded": false,
    "first_seen": "2026-08-29",
    "first_seen_at": "2026-08-29 07:30",
-   "last_seen": "2026-09-28",
-   "renew_hold": true
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "最大23985pt"
   },
   "pointincome:141536": {
    "site": "pointincome",
@@ -420494,7 +420495,7 @@
    "seeded": false,
    "first_seen": "2026-09-02",
    "first_seen_at": "2026-09-02 06:36",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-11-17 07:28",
    "renewed_from": "25,000pt"
   },
@@ -510077,33 +510078,31 @@
    "site": "pointincome",
    "deal_id": "154280",
    "title": "みずほ銀行 口座開設",
-   "points_text": "135,000pt",
-   "yen": 13500.0,
+   "points_text": "80,000pt",
+   "yen": 8000.0,
    "percent": null,
    "url": "https://pointi.jp/ad/154280/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-09-14",
    "first_seen_at": "2026-09-14 07:22",
-   "last_seen": "2026-12-17",
-   "renewed_at": "2026-12-10 07:30",
-   "renewed_from": "80,000pt"
+   "last_seen": "2026-12-21",
+   "renew_hold": true
   },
   "pointincome:155263": {
    "site": "pointincome",
    "deal_id": "155263",
    "title": "みずほ銀行【お子様向け口座開設】",
-   "points_text": "135,000pt",
-   "yen": 13500.0,
+   "points_text": "80,000pt",
+   "yen": 8000.0,
    "percent": null,
    "url": "https://pointi.jp/ad/155263/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-09-14",
    "first_seen_at": "2026-09-14 07:22",
-   "last_seen": "2026-12-17",
-   "renewed_at": "2026-12-10 07:30",
-   "renewed_from": "80,000pt"
+   "last_seen": "2026-12-21",
+   "renew_hold": true
   },
   "pointincome:150408": {
    "site": "pointincome",
@@ -510117,7 +510116,7 @@
    "seeded": false,
    "first_seen": "2026-09-14",
    "first_seen_at": "2026-09-14 07:22",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-21",
    "renew_hold": true
   },
   "pointincome:146498": {
@@ -698293,15 +698292,17 @@
    "site": "pointincome",
    "deal_id": "155754",
    "title": "洋服の青山公式オンラインストア",
-   "points_text": "購入金額の15%",
+   "points_text": "購入金額の16%",
    "yen": null,
-   "percent": 15.0,
+   "percent": 16.0,
    "url": "https://pointi.jp/ad/155754/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-10-01",
    "first_seen_at": "2026-10-01 21:17",
-   "last_seen": "2026-10-08"
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "購入金額の15%"
   },
   "pointincome:154161": {
    "site": "pointincome",
@@ -720401,16 +720402,17 @@
    "site": "chobirich",
    "deal_id": "1901122",
    "title": "AEON Pay(イオンペイ)",
-   "points_text": "115pt",
-   "yen": 57.5,
+   "points_text": "192pt",
+   "yen": 96.0,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1901122/",
    "condition": "新規アプリインストール後、広告クリックから7日以内に新規会員登録",
    "seeded": false,
    "first_seen": "2026-10-09",
    "first_seen_at": "2026-10-09 19:22",
-   "last_seen": "2026-11-30",
-   "renew_hold": true
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "115pt"
   },
   "chobirich:1901120": {
    "site": "chobirich",
@@ -722333,16 +722335,17 @@
    "site": "pointincome",
    "deal_id": "153960",
    "title": "JAL普通カード （Visa限定）",
-   "points_text": "90,000pt",
-   "yen": 9000.0,
+   "points_text": "102,000pt",
+   "yen": 10200.0,
    "percent": null,
    "url": "https://pointi.jp/ad/153960/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-10-12",
    "first_seen_at": "2026-10-12 08:41",
-   "last_seen": "2026-11-06",
-   "renew_hold": true
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "90,000pt"
   },
   "pointincome:147792": {
    "site": "pointincome",
@@ -729270,17 +729273,16 @@
    "site": "chobirich",
    "deal_id": "1900983",
    "title": "SBI FXトレード（90日以内に初回入金30万円+新規90万通貨以上の取引完了）",
-   "points_text": "→29,000pt",
-   "yen": 14500.0,
+   "points_text": "25,000pt",
+   "yen": 12500.0,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1900983/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-10-16",
    "first_seen_at": "2026-10-16 14:03",
-   "last_seen": "2026-12-17",
-   "renewed_at": "2026-12-07 07:26",
-   "renewed_from": "25,000pt"
+   "last_seen": "2026-12-21",
+   "renew_hold": true
   },
   "chobirich:1901368": {
    "site": "chobirich",
@@ -773063,7 +773065,7 @@
    "seeded": false,
    "first_seen": "2026-11-06",
    "first_seen_at": "2026-11-06 14:31",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-21",
    "delisted_at": "2026-12-11"
   },
   "warau:208842": {
@@ -774346,17 +774348,16 @@
    "site": "pointincome",
    "deal_id": "156437",
    "title": "みずほ楽天カード",
-   "points_text": "140,000pt",
-   "yen": 14000.0,
+   "points_text": "100,000pt",
+   "yen": 10000.0,
    "percent": null,
    "url": "https://pointi.jp/ad/156437/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-11-06",
    "first_seen_at": "2026-11-06 20:29",
-   "last_seen": "2026-12-15",
-   "renewed_at": "2026-12-10 07:30",
-   "renewed_from": "50,000pt"
+   "last_seen": "2026-12-21",
+   "renew_hold": true
   },
   "pointincome:156389": {
    "site": "pointincome",
@@ -776564,7 +776565,7 @@
    "seeded": false,
    "first_seen": "2026-11-09",
    "first_seen_at": "2026-11-09 07:31",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "warau:208879": {
    "site": "warau",
@@ -791819,7 +791820,7 @@
    "seeded": false,
    "first_seen": "2026-11-13",
    "first_seen_at": "2026-11-13 18:40",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-21",
    "delisted_at": "2026-11-23"
   },
   "pointincome:141757": {
@@ -803308,7 +803309,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1903201": {
    "site": "chobirich",
@@ -803322,7 +803323,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1903158": {
    "site": "chobirich",
@@ -803336,7 +803337,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1903157": {
    "site": "chobirich",
@@ -803350,12 +803351,12 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1902952": {
    "site": "chobirich",
    "deal_id": "1902952",
-   "title": "利回りくん[50万円以上出資完了]",
+   "title": "利回りくん［50万円以上出資完了］",
    "points_text": "12,000pt",
    "yen": 6000.0,
    "percent": null,
@@ -803364,13 +803365,13 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renew_hold": true
   },
   "chobirich:1902951": {
    "site": "chobirich",
    "deal_id": "1902951",
-   "title": "利回りくん[200万円以上出資完了]",
+   "title": "利回りくん［200万円以上出資完了］",
    "points_text": "56,000pt",
    "yen": 28000.0,
    "percent": null,
@@ -803379,13 +803380,13 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renew_hold": true
   },
   "chobirich:1902950": {
    "site": "chobirich",
    "deal_id": "1902950",
-   "title": "利回りくん[100万円以上出資完了]",
+   "title": "利回りくん［100万円以上出資完了］",
    "points_text": "24,500pt",
    "yen": 12250.0,
    "percent": null,
@@ -803394,7 +803395,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renew_hold": true
   },
   "chobirich:1890879": {
@@ -803409,7 +803410,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1902885": {
    "site": "chobirich",
@@ -803423,7 +803424,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-03 07:34",
    "renewed_from": "3,200pt"
   },
@@ -803453,22 +803454,22 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1903368": {
    "site": "chobirich",
    "deal_id": "1903368",
    "title": "メガネストアー公式オンラインショップ",
-   "points_text": "4％",
+   "points_text": "5％",
    "yen": null,
-   "percent": 4.0,
+   "percent": 5.0,
    "url": "https://www.chobirich.com/ad_details/1903368/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17",
-   "renewed_at": "2026-11-23 08:46"
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30"
   },
   "chobirich:1903204": {
    "site": "chobirich",
@@ -803482,7 +803483,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-01 07:29",
    "renewed_from": "1.5％"
   },
@@ -803498,7 +803499,7 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1786447": {
    "site": "chobirich",
@@ -807595,7 +807596,7 @@
    "seeded": false,
    "first_seen": "2026-11-23",
    "first_seen_at": "2026-11-23 08:46",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-11-26 07:34"
   },
   "chobirich:1903370": {
@@ -807610,7 +807611,7 @@
    "seeded": false,
    "first_seen": "2026-11-23",
    "first_seen_at": "2026-11-23 08:46",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1903369": {
    "site": "chobirich",
@@ -807624,37 +807625,37 @@
    "seeded": false,
    "first_seen": "2026-11-23",
    "first_seen_at": "2026-11-23 08:46",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1903643": {
    "site": "chobirich",
    "deal_id": "1903643",
    "title": "TRANSIC LADIES",
-   "points_text": "10％",
+   "points_text": "5％",
    "yen": null,
-   "percent": 10.0,
+   "percent": 5.0,
    "url": "https://www.chobirich.com/ad_details/1903643/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-11-23",
    "first_seen_at": "2026-11-23 08:46",
-   "last_seen": "2026-12-17",
-   "renewed_at": "2026-11-26 07:34"
+   "last_seen": "2026-12-21",
+   "renew_hold": true
   },
   "chobirich:1903642": {
    "site": "chobirich",
    "deal_id": "1903642",
    "title": "TRANSIC",
-   "points_text": "10％",
+   "points_text": "8％",
    "yen": null,
-   "percent": 10.0,
+   "percent": 8.0,
    "url": "https://www.chobirich.com/ad_details/1903642/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-11-23",
    "first_seen_at": "2026-11-23 08:46",
-   "last_seen": "2026-12-17",
-   "renewed_at": "2026-11-26 07:34"
+   "last_seen": "2026-12-21",
+   "renew_hold": true
   },
   "chobirich:1903366": {
    "site": "chobirich",
@@ -807668,7 +807669,7 @@
    "seeded": false,
    "first_seen": "2026-11-23",
    "first_seen_at": "2026-11-23 08:46",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1890397": {
    "site": "chobirich",
@@ -810138,7 +810139,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 07:38",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "warau:209556": {
    "site": "warau",
@@ -812380,7 +812381,7 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 23:12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-11-30 07:27"
   },
   "chobirich:1903704": {
@@ -812395,21 +812396,23 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 23:12",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1903860": {
    "site": "chobirich",
    "deal_id": "1903860",
    "title": "McAfee（マカフィー）",
-   "points_text": "12％",
+   "points_text": "20％",
    "yen": null,
-   "percent": 12.0,
+   "percent": 20.0,
    "url": "https://www.chobirich.com/ad_details/1903860/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 23:12",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "12％"
   },
   "chobirich:1904118": {
    "site": "chobirich",
@@ -815257,7 +815260,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 07:33",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-11-30 07:27"
   },
   "chobirich:1904125": {
@@ -815272,7 +815275,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 07:33",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-11-30 07:27"
   },
   "chobirich:1903859": {
@@ -815287,7 +815290,7 @@
    "seeded": false,
    "first_seen": "2026-11-27",
    "first_seen_at": "2026-11-27 07:33",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-11-30 07:27"
   },
   "chobirich:1904227": {
@@ -818567,7 +818570,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 07:27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-07 07:26"
   },
   "chobirich:1904262": {
@@ -818582,7 +818585,7 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 07:27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-07 07:26"
   },
   "chobirich:1904338": {
@@ -821976,7 +821979,7 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 07:29",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1903527": {
    "site": "chobirich",
@@ -827748,7 +827751,7 @@
    "seeded": false,
    "first_seen": "2026-12-03",
    "first_seen_at": "2026-12-03 07:34",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-07 07:26"
   },
   "chobirich:1904124": {
@@ -827778,7 +827781,7 @@
    "seeded": false,
    "first_seen": "2026-12-03",
    "first_seen_at": "2026-12-03 07:34",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-07 07:26"
   },
   "chobirich:1904256": {
@@ -827793,7 +827796,7 @@
    "seeded": false,
    "first_seen": "2026-12-03",
    "first_seen_at": "2026-12-03 07:34",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-07 07:26"
   },
   "chobirich:1903858": {
@@ -827808,7 +827811,7 @@
    "seeded": false,
    "first_seen": "2026-12-03",
    "first_seen_at": "2026-12-03 07:34",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-07 07:26"
   },
   "chobirich:1903703": {
@@ -827823,7 +827826,7 @@
    "seeded": false,
    "first_seen": "2026-12-03",
    "first_seen_at": "2026-12-03 07:34",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-07 07:26"
   },
   "chobirich:1904857": {
@@ -832357,7 +832360,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904826": {
@@ -832372,7 +832375,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904825": {
@@ -832387,7 +832390,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904824": {
@@ -832402,7 +832405,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904781": {
@@ -832417,7 +832420,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 20:01",
    "renewed_from": "1,530pt"
   },
@@ -832447,7 +832450,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904981": {
@@ -832462,7 +832465,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904980": {
@@ -832477,7 +832480,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904979": {
@@ -832492,7 +832495,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904978": {
@@ -832507,7 +832510,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904977": {
@@ -832522,7 +832525,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904973": {
@@ -832537,7 +832540,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904934": {
@@ -832552,7 +832555,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-10 07:30"
   },
   "chobirich:1904889": {
@@ -832567,7 +832570,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1904313": {
    "site": "chobirich",
@@ -832581,7 +832584,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1904261": {
    "site": "chobirich",
@@ -832595,7 +832598,7 @@
    "seeded": false,
    "first_seen": "2026-12-07",
    "first_seen_at": "2026-12-07 07:26",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1905039": {
    "site": "chobirich",
@@ -834335,7 +834338,7 @@
    "seeded": false,
    "first_seen": "2026-12-08",
    "first_seen_at": "2026-12-08 07:29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-14 07:29"
   },
   "chobirich:1905102": {
@@ -836867,16 +836870,18 @@
   "chobirich:1905278": {
    "site": "chobirich",
    "deal_id": "1905278",
-   "title": "AEON Pay",
-   "points_text": "115pt",
-   "yen": 57.5,
+   "title": "AEON Pay（イオンペイ）",
+   "points_text": "192pt",
+   "yen": 96.0,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1905278/",
    "condition": "7日以内に会員登録完了(インストール後、条件達成)",
    "seeded": false,
    "first_seen": "2026-12-09",
    "first_seen_at": "2026-12-09 07:27",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "115pt"
   },
   "chobirich:1905191": {
    "site": "chobirich",
@@ -838947,7 +838952,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 07:30",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-14 07:29"
   },
   "chobirich:1904768": {
@@ -838962,7 +838967,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 07:30",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1890413": {
    "site": "chobirich",
@@ -838996,16 +839001,16 @@
    "site": "chobirich",
    "deal_id": "1905375",
    "title": "ラグナロク：アドベンチャーズ",
-   "points_text": "58pt",
-   "yen": 29.0,
+   "points_text": "126pt",
+   "yen": 63.0,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1905375/",
    "condition": "初回起動完了",
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 07:30",
-   "last_seen": "2026-12-14",
-   "renewed_at": "2026-12-14 07:29",
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
    "renewed_from": "57pt"
   },
   "chobirich:1905358": {
@@ -839081,7 +839086,7 @@
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 07:30",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-21"
   },
   "pointincome:156442": {
    "site": "pointincome",
@@ -840906,15 +840911,17 @@
    "site": "chobirich",
    "deal_id": "1905414",
    "title": "ラグナロク：アドベンチャーズ",
-   "points_text": "38pt",
-   "yen": 19.0,
+   "points_text": "84pt",
+   "yen": 42.0,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1905414/",
    "condition": "新規アプリインストール後、初回起動",
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 20:01",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "38pt"
   },
   "chobirich:1905411": {
    "site": "chobirich",
@@ -846053,7 +846060,7 @@
    "seeded": false,
    "first_seen": "2026-12-14",
    "first_seen_at": "2026-12-14 07:29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "renewed_at": "2026-12-17 07:30"
   },
   "chobirich:1905587": {
@@ -850895,15 +850902,17 @@
    "site": "chobirich",
    "deal_id": "1905911",
    "title": "桃源暗鬼",
-   "points_text": "72pt",
-   "yen": 36.0,
+   "points_text": "83pt",
+   "yen": 41.5,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1905911/",
    "condition": "1日以内にチュートリアルクリア(インストール後、条件達成)",
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 07:31",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "72pt"
   },
   "chobirich:1905907": {
    "site": "chobirich",
@@ -851982,7 +851991,8 @@
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 18:18",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30"
   },
   "chobirich:1905931": {
    "site": "chobirich",
@@ -851996,7 +852006,8 @@
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 18:18",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30"
   },
   "chobirich:1905930": {
    "site": "chobirich",
@@ -852010,7 +852021,8 @@
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 18:18",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30"
   },
   "chobirich:1905979": {
    "site": "chobirich",
@@ -852049,15 +852061,17 @@
    "site": "chobirich",
    "deal_id": "1905943",
    "title": "ペタペタペンギン団（多段階）（iOS）（アプリdeちょ～リッチ）",
-   "points_text": "最大32,200pt",
-   "yen": 16100.0,
+   "points_text": "最大33,396pt",
+   "yen": 16698.0,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1905943/",
    "condition": "遷移先の「アプリdeちょ～リッチ」ページをご確認ください",
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 18:18",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-21",
+   "renewed_at": "2026-12-21 07:30",
+   "renewed_from": "最大32,200pt"
   },
   "chobirich:1905937": {
    "site": "chobirich",
@@ -852085,7 +852099,7 @@
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 18:18",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "pointtown:11241": {
    "site": "pointtown",
@@ -852781,7 +852795,7 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 07:30",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "rebates:25621": {
    "site": "rebates",
@@ -853603,7 +853617,7 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 18:12",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1906028": {
    "site": "chobirich",
@@ -853645,7 +853659,7 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 18:12",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1906027": {
    "site": "chobirich",
@@ -853673,7 +853687,7 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 18:12",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1906017": {
    "site": "chobirich",
@@ -853687,7 +853701,7 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 18:12",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   "chobirich:1906015": {
    "site": "chobirich",
@@ -858926,6 +858940,300 @@
    "seeded": false,
    "first_seen": "2026-12-21",
    "first_seen_at": "2026-12-21 05:00",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1905427": {
+   "site": "chobirich",
+   "deal_id": "1905427",
+   "title": "まるなげコネクト（資料請求）",
+   "points_text": "750pt",
+   "yen": 375.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1905427/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906206": {
+   "site": "chobirich",
+   "deal_id": "1906206",
+   "title": "ラグナロク：アドベンチャーズ",
+   "points_text": "96pt",
+   "yen": 48.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906206/",
+   "condition": "ステージ 1-10(プロンテラ南門)突破(インストール後、条件達成)",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906195": {
+   "site": "chobirich",
+   "deal_id": "1906195",
+   "title": "三國志 真戦（アプリランド）",
+   "points_text": "最大4,928pt",
+   "yen": 2464.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906195/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906193": {
+   "site": "chobirich",
+   "deal_id": "1906193",
+   "title": "三國志 真戦",
+   "points_text": "最大3,120pt",
+   "yen": 1560.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906193/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906170": {
+   "site": "chobirich",
+   "deal_id": "1906170",
+   "title": "AEON Pay(イオンペイ)",
+   "points_text": "288pt",
+   "yen": 144.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906170/",
+   "condition": "AEON_Pay新規会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906172": {
+   "site": "chobirich",
+   "deal_id": "1906172",
+   "title": "誰ガ為のアルケミスト ポートマスターズ",
+   "points_text": "最大5,733pt",
+   "yen": 2866.5,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906172/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906167": {
+   "site": "chobirich",
+   "deal_id": "1906167",
+   "title": "Magic Pieces Rush（アプリランド）",
+   "points_text": "最大10,502pt",
+   "yen": 5251.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906167/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906164": {
+   "site": "chobirich",
+   "deal_id": "1906164",
+   "title": "Angry Smash - Physics Puzzle（多段階）（iOS）（アプリdeちょ～リッチ）",
+   "points_text": "最大27,866pt",
+   "yen": 13933.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906164/",
+   "condition": "遷移先の「アプリdeちょ～リッチ」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906161": {
+   "site": "chobirich",
+   "deal_id": "1906161",
+   "title": "メメントモリ（アプリランド）",
+   "points_text": "最大14,598pt",
+   "yen": 7299.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906161/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906158": {
+   "site": "chobirich",
+   "deal_id": "1906158",
+   "title": "ミスターカワウソシェフ（多段階）（iOS）（アプリdeちょ～リッチ）",
+   "points_text": "最大488pt",
+   "yen": 244.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906158/",
+   "condition": "遷移先の「アプリdeちょ～リッチ」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906155": {
+   "site": "chobirich",
+   "deal_id": "1906155",
+   "title": "Car Sort!",
+   "points_text": "最大2,306pt",
+   "yen": 1153.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906155/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906148": {
+   "site": "chobirich",
+   "deal_id": "1906148",
+   "title": "ブラックジャック21：Blackjackist（アプリランド）",
+   "points_text": "最大14,641pt",
+   "yen": 7320.5,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906148/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906147": {
+   "site": "chobirich",
+   "deal_id": "1906147",
+   "title": "三國志 戦棋版（アプリランド）",
+   "points_text": "最大3,696pt",
+   "yen": 1848.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906147/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906143": {
+   "site": "chobirich",
+   "deal_id": "1906143",
+   "title": "三國志 真戦_マルチ2",
+   "points_text": "最大4,160pt",
+   "yen": 2080.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906143/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906140": {
+   "site": "chobirich",
+   "deal_id": "1906140",
+   "title": "Songdio - AI音楽生成・作曲・カバー・AI MV",
+   "points_text": "最大2,963pt",
+   "yen": 1481.5,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906140/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906131": {
+   "site": "chobirich",
+   "deal_id": "1906131",
+   "title": "プランツ・オン・ファイア（アプリランド）",
+   "points_text": "最大1,862pt",
+   "yen": 931.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906131/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906116": {
+   "site": "chobirich",
+   "deal_id": "1906116",
+   "title": "協力TD：ふたりディフェンス",
+   "points_text": "最大2,574pt",
+   "yen": 1287.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906116/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "chobirich:1906145": {
+   "site": "chobirich",
+   "deal_id": "1906145",
+   "title": "三國志 戦棋版",
+   "points_text": "4,000pt",
+   "yen": 2000.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906145/",
+   "condition": "新規アプリインストール後、30日以内に「シーズン１」でメイン目標の第27章クリア",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "pointincome:153645": {
+   "site": "pointincome",
+   "deal_id": "153645",
+   "title": "【PR】creal PB(年収500万円以上)【不動産投資個別面談/クリアルPB】",
+   "points_text": "400,000pt",
+   "yen": 40000.0,
+   "percent": null,
+   "url": "https://pointi.jp/ad/153645/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "pointincome:156679": {
+   "site": "pointincome",
+   "deal_id": "156679",
+   "title": "moflog by Rakuten",
+   "points_text": "2,800pt",
+   "yen": 280.0,
+   "percent": null,
+   "url": "https://pointi.jp/ad/156679/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-21"
+  },
+  "pointincome:156432": {
+   "site": "pointincome",
+   "deal_id": "156432",
+   "title": "コクーンシティカードセゾン",
+   "points_text": "50,000pt",
+   "yen": 5000.0,
+   "percent": null,
+   "url": "https://pointi.jp/ad/156432/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 07:30",
    "last_seen": "2026-12-21"
   }
  }

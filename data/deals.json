@@ -644309,8 +644309,8 @@
    "site": "gendama",
    "deal_id": "1553316",
    "title": "[高還元]みずほ銀行子ども口座開設",
-   "points_text": "140,000pt",
-   "yen": 14000.0,
+   "points_text": "50,000pt",
+   "yen": 5000.0,
    "percent": null,
    "url": "https://www.gendama.jp/service/item/1553316",
    "condition": "親権者様によるお子様用口座新規開設完了＋インターネットバンキング（みずほダイレクト）初回登録完了",
@@ -777644,7 +777644,7 @@
    "yen": 8100.0,
    "percent": null,
    "url": "https://web.mikoshi.jp/shopping/4051",
-   "condition": "新規口座開設＋カード新規発行（カード利用・口座登録・みずほダイレクト登録必須）",
+   "condition": "新規口座開設＋カード新規発行＋1回以上利用（口座登録・みずほダイレクト登録必須）",
    "seeded": false,
    "first_seen": "2026-11-09",
    "first_seen_at": "2026-11-09 15:00",
@@ -859209,6 +859209,20 @@
    "seeded": false,
    "first_seen": "2026-12-21",
    "first_seen_at": "2026-12-21 10:42",
+   "last_seen": "2026-12-21"
+  },
+  "powl:49886": {
+   "site": "powl",
+   "deal_id": "49886",
+   "title": "みずほ楽天カード",
+   "points_text": "74,000pt",
+   "yen": 7400.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/49886",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-21",
+   "first_seen_at": "2026-12-21 11:00",
    "last_seen": "2026-12-21"
   }
  }

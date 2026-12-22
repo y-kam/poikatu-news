@@ -288389,7 +288389,7 @@
   "pointincome:155152": {
    "site": "pointincome",
    "deal_id": "155152",
-   "title": "【合計4,000円分】YouTube Premium （ドコモ/爆アゲ セレクション）",
+   "title": "YouTube Premium （ドコモ/爆アゲ セレクション）",
    "points_text": "7,000pt",
    "yen": 700.0,
    "percent": null,
@@ -288398,7 +288398,7 @@
    "seeded": false,
    "first_seen": "2026-07-07",
    "first_seen_at": "2026-07-07 21:00",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-22",
    "delisted_at": "2026-10-23",
    "renew_hold": true
   },
@@ -290127,7 +290127,7 @@
    "seeded": false,
    "first_seen": "2026-07-08",
    "first_seen_at": "2026-07-08 17:00",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-22",
    "renew_hold": true
   },
   "pointincome:13355": {
@@ -292518,18 +292518,17 @@
   "pointincome:155420": {
    "site": "pointincome",
    "deal_id": "155420",
-   "title": "【12/31まで独占還元中！】GREEN SPOON（グリーンスプーン）",
-   "points_text": "52,000pt",
-   "yen": 5200.0,
+   "title": "GREEN SPOON（グリーンスプーン）",
+   "points_text": "35,000pt",
+   "yen": 3500.0,
    "percent": null,
    "url": "https://pointi.jp/ad/155420/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-09",
    "first_seen_at": "2026-07-09 13:00",
-   "last_seen": "2026-12-21",
-   "renewed_at": "2026-12-21 07:30",
-   "renewed_from": "15,000pt"
+   "last_seen": "2026-12-22",
+   "renew_hold": true
   },
   "pointincome:155645": {
    "site": "pointincome",
@@ -317033,18 +317032,17 @@
   "pointincome:154319": {
    "site": "pointincome",
    "deal_id": "154319",
-   "title": "【超還元中！】アイフル",
-   "points_text": "170,000pt",
-   "yen": 17000.0,
+   "title": "【高還元中！】アイフル",
+   "points_text": "150,000pt",
+   "yen": 15000.0,
    "percent": null,
    "url": "https://pointi.jp/ad/154319/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-10",
    "first_seen_at": "2026-07-10 17:00",
-   "last_seen": "2026-12-17",
-   "renewed_at": "2026-12-17 18:12",
-   "renewed_from": "150,000pt"
+   "last_seen": "2026-12-22",
+   "renew_hold": true
   },
   "pointincome:155801": {
    "site": "pointincome",
@@ -335369,7 +335367,7 @@
    "seeded": false,
    "first_seen": "2026-07-21",
    "first_seen_at": "2026-07-21 01:00",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-22"
   },
   "warau:204774": {
    "site": "warau",
@@ -750722,7 +750720,7 @@
    "seeded": false,
    "first_seen": "2026-10-27",
    "first_seen_at": "2026-10-27 22:06",
-   "last_seen": "2026-10-30"
+   "last_seen": "2026-12-22"
   },
   "moppy:160884": {
    "site": "moppy",
@@ -827871,7 +827869,7 @@
    "seeded": false,
    "first_seen": "2026-12-03",
    "first_seen_at": "2026-12-03 07:34",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-22"
   },
   "chobirich:1904837": {
    "site": "chobirich",
@@ -861491,6 +861489,20 @@
    "seeded": false,
    "first_seen": "2026-12-22",
    "first_seen_at": "2026-12-22 11:00",
+   "last_seen": "2026-12-22"
+  },
+  "chobirich:1906302": {
+   "site": "chobirich",
+   "deal_id": "1906302",
+   "title": "Travel Town - Merge Adventure（アプリランド）",
+   "points_text": "最大6,808pt",
+   "yen": 3404.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906302/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-22",
+   "first_seen_at": "2026-12-22 12:55",
    "last_seen": "2026-12-22"
   }
  }

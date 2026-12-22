@@ -55022,16 +55022,17 @@
    "site": "rebates",
    "deal_id": "12083",
    "title": "SHEIN（シーイン）【海外ストア】",
-   "points_text": "最大10.0%",
+   "points_text": "最大20.0%",
    "yen": null,
-   "percent": 10.0,
+   "percent": 20.0,
    "url": "https://www.rebates.jp/sheinside.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-22",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-22 10:00",
+   "renewed_from": "最大10.0%"
   },
   "rebates:14687": {
    "site": "rebates",
@@ -56712,16 +56713,17 @@
    "site": "rebates",
    "deal_id": "11973",
    "title": "iHerb(アイハーブ)【海外ストア】",
-   "points_text": "最大10.0%",
+   "points_text": "最大15.0%",
    "yen": null,
-   "percent": 10.0,
+   "percent": 15.0,
    "url": "https://www.rebates.jp/iherb",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-22",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-22 10:00",
+   "renewed_from": "最大10.0%"
   },
   "rebates:15349": {
    "site": "rebates",
@@ -57931,16 +57933,17 @@
    "site": "rebates",
    "deal_id": "9213",
    "title": "アイロボット公式",
-   "points_text": "4.5%",
+   "points_text": "5.0%",
    "yen": null,
-   "percent": 4.5,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/irobot",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-22",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-22 10:00",
+   "renewed_from": "4.5%"
   },
   "rebates:15151": {
    "site": "rebates",
@@ -62533,16 +62536,17 @@
    "site": "rebates",
    "deal_id": "13287",
    "title": "マイプロテイン",
-   "points_text": "最大8.0%",
+   "points_text": "最大14.0%",
    "yen": null,
-   "percent": 8.0,
+   "percent": 14.0,
    "url": "https://www.rebates.jp/myprotein.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-22",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-22 10:00",
+   "renewed_from": "最大8.0%"
   },
   "rebates:14659": {
    "site": "rebates",
@@ -65035,15 +65039,17 @@
    "site": "rebates",
    "deal_id": "16338",
    "title": "野菜をMOTTO",
-   "points_text": "2.5%",
+   "points_text": "7.5%",
    "yen": null,
-   "percent": 2.5,
+   "percent": 7.5,
    "url": "https://www.rebates.jp/yasaiwomotto.com",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-22",
    "condition": "",
-   "seed_filled": true
+   "seed_filled": true,
+   "renewed_at": "2026-12-22 10:00",
+   "renewed_from": "2.5%"
   },
   "rebates:21802": {
    "site": "rebates",
@@ -323313,17 +323319,16 @@
    "site": "rebates",
    "deal_id": "25044",
    "title": "SABON (サボン）",
-   "points_text": "5.0%",
+   "points_text": "2.5%",
    "yen": null,
-   "percent": 5.0,
+   "percent": 2.5,
    "url": "https://www.rebates.jp/sabon.co.jp",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-14",
    "first_seen_at": "2026-07-14 11:00",
    "last_seen": "2026-12-22",
-   "renewed_at": "2026-12-01 10:00",
-   "renewed_from": "2.5%"
+   "renew_hold": true
   },
   "ponta_bonuspark:4629": {
    "site": "ponta_bonuspark",
@@ -396539,7 +396544,7 @@
    "seeded": false,
    "first_seen": "2026-08-21",
    "first_seen_at": "2026-08-21 13:00",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "delisted_at": "2026-09-01"
   },
   "warau:205791": {
@@ -669144,7 +669149,7 @@
    "seeded": false,
    "first_seen": "2026-09-18",
    "first_seen_at": "2026-09-18 01:00",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "delisted_at": "2026-12-01"
   },
   "warau:206898": {
@@ -705294,8 +705299,8 @@
    "site": "mikoshi_mall",
    "deal_id": "2932",
    "title": "Amazon Prime Video",
-   "points_text": "580pt",
-   "yen": 522.0,
+   "points_text": "600pt",
+   "yen": 540.0,
    "percent": null,
    "url": "https://web.mikoshi.jp/shopping/2932",
    "condition": "新規会員登録後、7日以内にプライムビデオ初回視聴完了（最低1つの動画を10分以上）",
@@ -705304,7 +705309,8 @@
    "first_seen_at": "2026-10-06 13:00",
    "last_seen": "2026-12-22",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-22 10:00",
+   "renewed_from": "580pt"
   },
   "mikoshi_mall:2931": {
    "site": "mikoshi_mall",
@@ -767374,8 +767380,8 @@
    "site": "kurashiru_reward",
    "deal_id": "19956",
    "title": "みずほ銀行口座開設「10万円以上入金」",
-   "points_text": "1,800,000コイン",
-   "yen": 18000.0,
+   "points_text": "700,000コイン",
+   "yen": 7000.0,
    "percent": null,
    "url": "https://www.rewards.kurashiru.com/ads/19956",
    "condition": "口座開設完了＋10万円以上の入金で成果 で",
@@ -767383,8 +767389,7 @@
    "first_seen": "2026-11-04",
    "first_seen_at": "2026-11-04 13:00",
    "last_seen": "2026-12-22",
-   "renewed_at": "2026-12-19 01:00",
-   "renewed_from": "1,500,000コイン"
+   "renew_hold": true
   },
   "powl:44317": {
    "site": "powl",
@@ -772834,15 +772839,15 @@
    "site": "mikoshi_mall",
    "deal_id": "4038",
    "title": "みずほ銀行口座開設「10万円以上入金」",
-   "points_text": "12000pt",
-   "yen": 10800.0,
+   "points_text": "9000pt",
+   "yen": 8100.0,
    "percent": null,
    "url": "https://web.mikoshi.jp/shopping/4038",
-   "condition": "WEBでの新規口座開設完了＋10万円入金",
+   "condition": "WEB新規口座開設＋10万円入金（残高判定・みずほダイレクト登録必須）",
    "seeded": false,
    "first_seen": "2026-11-06",
    "first_seen_at": "2026-11-06 13:00",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "renew_hold": true
   },
   "gendama:1594025": {
@@ -859518,7 +859523,7 @@
    "seeded": false,
    "first_seen": "2026-12-21",
    "first_seen_at": "2026-12-21 13:00",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "amefri:143705": {
    "site": "amefri",
@@ -861270,6 +861275,104 @@
    "seeded": false,
    "first_seen": "2026-12-22",
    "first_seen_at": "2026-12-22 07:31",
+   "last_seen": "2026-12-22"
+  },
+  "powl:50117": {
+   "site": "powl",
+   "deal_id": "50117",
+   "title": "more Read!(8800円コース)",
+   "points_text": "50,400pt",
+   "yen": 5040.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/50117",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-22",
+   "first_seen_at": "2026-12-22 10:00",
+   "last_seen": "2026-12-22"
+  },
+  "powl:50123": {
+   "site": "powl",
+   "deal_id": "50123",
+   "title": "電子COMICグリード(8800円コース)",
+   "points_text": "50,400pt",
+   "yen": 5040.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/50123",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-22",
+   "first_seen_at": "2026-12-22 10:00",
+   "last_seen": "2026-12-22"
+  },
+  "powl:50124": {
+   "site": "powl",
+   "deal_id": "50124",
+   "title": "Loading books(5500円コース)",
+   "points_text": "32,000pt",
+   "yen": 3200.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/50124",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-22",
+   "first_seen_at": "2026-12-22 10:00",
+   "last_seen": "2026-12-22"
+  },
+  "powl:50125": {
+   "site": "powl",
+   "deal_id": "50125",
+   "title": "COMICAGE(5500円コース)",
+   "points_text": "32,000pt",
+   "yen": 3200.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/50125",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-22",
+   "first_seen_at": "2026-12-22 10:00",
+   "last_seen": "2026-12-22"
+  },
+  "powl:50126": {
+   "site": "powl",
+   "deal_id": "50126",
+   "title": "好きです漫画(5500円コース)",
+   "points_text": "32,000pt",
+   "yen": 3200.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/50126",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-22",
+   "first_seen_at": "2026-12-22 10:00",
+   "last_seen": "2026-12-22"
+  },
+  "powl:47311": {
+   "site": "powl",
+   "deal_id": "47311",
+   "title": "And_War of Towers_SUR_30日以内にVIPを購入",
+   "points_text": "160,020pt",
+   "yen": 16002.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/47311",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-22",
+   "first_seen_at": "2026-12-22 10:00",
+   "last_seen": "2026-12-22"
+  },
+  "poikatsu_club:22779": {
+   "site": "poikatsu_club",
+   "deal_id": "22779",
+   "title": "週刊文春 電子版",
+   "points_text": "324pt",
+   "yen": 324.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/22779",
+   "condition": "【月額99円(税込)または年額9999円(税込)のコース登録完了】で報酬獲得となります\nアプリのインストールは必要ございません\n※下記注意事項を読んだ上でご挑戦ください。ご挑戦された方は本注意事項に同意の上、ご利用するものとします※\n\n獲得条件達成期限はご登録日から起算して翌日まで、\nお問い合わせ受付期限はご登録日から起算して30日以内までとなります。\n\n■注意事項\n・本案件は日本国内でのみ挑戦可能です。\n・広告クリックから条件達成まで、必ず同一の標準ブラウザで遷移してください。同一の標準ブラウザで遷移されていない場合、報酬が獲得できない可能性があります。\n・広告クリックから条件達成までに通信環境を変更した場合、獲得対象外となることがあります。\n・キャンペーンは予告なく変更・終了する可能性があります。\n・URLを他のユーザーに対し共有したり、コピーしたURLを用いたキャンペーン紹介はお控えください。\n\n■獲得対象外条件\n以下のいずれかに当てはまる場合は、報酬対象外となります。\n・同一ユーザーによる2回目以降のお申し込みの場合。\n（過去に同一サービスへ登録・参加した場合や、他ポイントサイトや異なる端末から挑戦した場合も獲得対象外となります）\n・公共Wi-Fiを利用して条件到達した場合。\n・他端末で同一IPを利用した条件到達をした場合（家族・友人の利用を含む）。\n　※1端末目のみ有効になります\n・不備･不正･虚偽･いたずら･未入金･キャンセルに該当する場合。\n・本キャンペーンページ以外からお申し込みされた場合。\n（個人のブログやSNS等に記載されたリンクや、他者に共有・コピーされたURLからのお申し込みも含みます。）\n・広告クリック後に、異なるブラウザで条件到達した場合。\n・アドブロック（広告ブロック）を利用している場合。\n・プライベートモードまたはシークレットモードを使用していた場合。\n・VPNやプライベートリレーなどの利用により、ご自身のIPアドレスが確認できない場合。\n・日本国外からのアクセス、または国外IPを使用してのアクセスが確認された場合。\n・広告主に正常な申込でないと判断された場合。\n\n■お問い合わせに関して\n獲得条件達成後に報酬が未獲得の場合、本サイトのお問い合わせフォームよりご連絡ください。\n※広告主へ直接お問い合わせする事を固く禁じます。お問い合わせされた場合、いかなる理由があろうと報酬獲得対象外と致します。\n報酬未獲得に関する調査の際は下記が必要になりますのでご準備ください。\n登録または申込みが完了した日時をご連絡ください。\n・登録メールアドレス\n\n※報酬未獲得につきまして、広告主側で調査が必要なため、1ヶ月以上お待たせする場合がございます",
+   "seeded": false,
+   "first_seen": "2026-12-22",
+   "first_seen_at": "2026-12-22 10:00",
    "last_seen": "2026-12-22"
   }
  }

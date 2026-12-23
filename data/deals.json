@@ -178676,7 +178676,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-23",
    "renew_hold": true
   },
   "pointincome:137706": {
@@ -287488,7 +287488,7 @@
    "seeded": false,
    "first_seen": "2026-07-07",
    "first_seen_at": "2026-07-07 13:28",
-   "last_seen": "2026-10-01",
+   "last_seen": "2026-12-23",
    "renew_hold": true,
    "delisted_at": "2026-10-16"
   },
@@ -288963,7 +288963,7 @@
    "seeded": false,
    "first_seen": "2026-07-08",
    "first_seen_at": "2026-07-08 01:00",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-23",
    "renew_hold": true
   },
   "pointincome:149874": {
@@ -288993,7 +288993,7 @@
    "seeded": false,
    "first_seen": "2026-07-08",
    "first_seen_at": "2026-07-08 01:00",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-23",
    "renewed_at": "2026-09-24 05:07",
    "renewed_from": "70,000pt"
   },
@@ -290035,19 +290035,18 @@
   "pointincome:155740": {
    "site": "pointincome",
    "deal_id": "155740",
-   "title": "【高還元!!】ライフカード（年会費無料）",
-   "points_text": "112,000pt",
-   "yen": 11200.0,
+   "title": "ライフカード（年会費無料）",
+   "points_text": "100,000pt",
+   "yen": 10000.0,
    "percent": null,
    "url": "https://pointi.jp/ad/155740/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-08",
    "first_seen_at": "2026-07-08 17:00",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-23",
    "delisted_at": "2026-07-09",
-   "renewed_at": "2026-11-10 08:40",
-   "renewed_from": "90,000pt"
+   "renew_hold": true
   },
   "pointincome:135569": {
    "site": "pointincome",
@@ -292170,7 +292169,7 @@
   "pointincome:154440": {
    "site": "pointincome",
    "deal_id": "154440",
-   "title": "【最大14,000円相当】三菱ＵＦＪ銀行 口座開設",
+   "title": "【最大20,000円相当】三菱ＵＦＪ銀行 口座開設",
    "points_text": "40,000pt",
    "yen": 4000.0,
    "percent": null,
@@ -292179,7 +292178,7 @@
    "seeded": false,
    "first_seen": "2026-07-09",
    "first_seen_at": "2026-07-09 10:00",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "delisted_at": "2026-10-12"
   },
   "pointincome:149915": {
@@ -317072,9 +317071,9 @@
   "pointincome:154319": {
    "site": "pointincome",
    "deal_id": "154319",
-   "title": "【高還元中！】アイフル",
-   "points_text": "150,000pt",
-   "yen": 15000.0,
+   "title": "【12月限定超還元！】アイフル",
+   "points_text": "180,000pt",
+   "yen": 18000.0,
    "percent": null,
    "url": "https://pointi.jp/ad/154319/",
    "condition": "",
@@ -317082,7 +317081,8 @@
    "first_seen": "2026-07-10",
    "first_seen_at": "2026-07-10 17:00",
    "last_seen": "2026-12-23",
-   "renew_hold": true
+   "renewed_at": "2026-12-23 19:35",
+   "renewed_from": "150,000pt"
   },
   "pointincome:155801": {
    "site": "pointincome",
@@ -317805,7 +317805,7 @@
    "seeded": false,
    "first_seen": "2026-07-10",
    "first_seen_at": "2026-07-10 21:00",
-   "last_seen": "2026-09-25"
+   "last_seen": "2026-12-23"
   },
   "pointincome:144659": {
    "site": "pointincome",
@@ -319466,7 +319466,7 @@
    "seeded": false,
    "first_seen": "2026-07-11",
    "first_seen_at": "2026-07-11 08:00",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "renew_hold": true
   },
   "pointincome:155776": {
@@ -320279,7 +320279,7 @@
   "pointincome:155151": {
    "site": "pointincome",
    "deal_id": "155151",
-   "title": "Google One （ドコモ/爆アゲ セレクション）",
+   "title": "【合計2,500円】Google One （ドコモ/爆アゲ セレクション）",
    "points_text": "5,000pt",
    "yen": 500.0,
    "percent": null,
@@ -320288,7 +320288,7 @@
    "seeded": false,
    "first_seen": "2026-07-13",
    "first_seen_at": "2026-07-13 12:37",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-23",
    "delisted_at": "2026-10-23"
   },
   "pointincome:150342": {
@@ -324589,7 +324589,7 @@
    "seeded": false,
    "first_seen": "2026-07-14",
    "first_seen_at": "2026-07-14 21:00",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-23",
    "renew_hold": true
   },
   "pointincome:150674": {
@@ -324706,7 +324706,7 @@
    "seeded": false,
    "first_seen": "2026-07-14",
    "first_seen_at": "2026-07-14 21:00",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-23",
    "renew_hold": true
   },
   "pointincome:154396": {
@@ -327830,7 +327830,7 @@
    "seeded": false,
    "first_seen": "2026-07-15",
    "first_seen_at": "2026-07-15 21:00",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "renew_hold": true
   },
   "pointincome:112914": {
@@ -327850,18 +327850,19 @@
   "pointincome:154907": {
    "site": "pointincome",
    "deal_id": "154907",
-   "title": "【ポイントアップ中！】SBI FXトレード",
-   "points_text": "70,000pt",
-   "yen": 7000.0,
+   "title": "【過去最高還元中！】SBI FXトレード",
+   "points_text": "85,000pt",
+   "yen": 8500.0,
    "percent": null,
    "url": "https://pointi.jp/ad/154907/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-15",
    "first_seen_at": "2026-07-15 21:00",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-23",
    "delisted_at": "2026-08-30",
-   "renew_hold": true
+   "renewed_at": "2026-12-23 19:35",
+   "renewed_from": "70,000pt"
   },
   "pointincome:151987": {
    "site": "pointincome",
@@ -329476,7 +329477,7 @@
    "seeded": false,
    "first_seen": "2026-07-16",
    "first_seen_at": "2026-07-16 15:00",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "delisted_at": "2026-08-26",
    "renew_hold": true
   },
@@ -329514,7 +329515,7 @@
   "pointincome:154181": {
    "site": "pointincome",
    "deal_id": "154181",
-   "title": "【合計6,400円分】セゾンカードデジタル（SAISON CARD Digital）",
+   "title": "セゾンカードデジタル（SAISON CARD Digital）",
    "points_text": "54,000pt",
    "yen": 5400.0,
    "percent": null,
@@ -329523,7 +329524,7 @@
    "seeded": false,
    "first_seen": "2026-07-16",
    "first_seen_at": "2026-07-16 15:00",
-   "last_seen": "2026-08-27"
+   "last_seen": "2026-12-23"
   },
   "pointincome:141951": {
    "site": "pointincome",
@@ -334532,17 +334533,16 @@
    "site": "pointincome",
    "deal_id": "18378",
    "title": "神戸レタス（Koube　Lettuce）",
-   "points_text": "購入金額の4%",
+   "points_text": "購入金額の3%",
    "yen": null,
-   "percent": 4.0,
+   "percent": 3.0,
    "url": "https://pointi.jp/ad/18378/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-18",
    "first_seen_at": "2026-07-18 15:00",
-   "last_seen": "2026-11-26",
-   "renewed_at": "2026-11-25 23:12",
-   "renewed_from": "購入金額の3%"
+   "last_seen": "2026-12-23",
+   "renew_hold": true
   },
   "pointincome:153114": {
    "site": "pointincome",
@@ -335100,7 +335100,7 @@
    "seeded": false,
    "first_seen": "2026-07-19",
    "first_seen_at": "2026-07-19 15:00",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "renewed_at": "2026-12-16 07:31",
    "renewed_from": "120,000pt"
   },
@@ -345915,17 +345915,17 @@
   "pointincome:155889": {
    "site": "pointincome",
    "deal_id": "155889",
-   "title": "みずほ銀行 法人口座",
-   "points_text": "430,000pt",
-   "yen": 43000.0,
+   "title": "【高還元！】みずほ銀行 法人口座",
+   "points_text": "500,000pt",
+   "yen": 50000.0,
    "percent": null,
    "url": "https://pointi.jp/ad/155889/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-26",
    "first_seen_at": "2026-07-26 05:00",
-   "last_seen": "2026-12-21",
-   "renewed_at": "2026-12-21 07:30",
+   "last_seen": "2026-12-23",
+   "renewed_at": "2026-12-23 19:35",
    "renewed_from": "100,000pt"
   },
   "moppy:149901": {
@@ -398089,16 +398089,16 @@
    "site": "chobirich",
    "deal_id": "1897467",
    "title": "Cup Heroes（アプリランド）",
-   "points_text": "最大9856pt",
-   "yen": 4928.0,
+   "points_text": "最大12,645pt",
+   "yen": 6322.5,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1897467/",
    "condition": "遷移先の「アプリランド」ページをご確認ください",
    "seeded": false,
    "first_seen": "2026-08-21",
    "first_seen_at": "2026-08-21 19:23",
-   "last_seen": "2026-09-24",
-   "renewed_at": "2026-09-19 07:21",
+   "last_seen": "2026-12-23",
+   "renewed_at": "2026-12-23 19:35",
    "renewed_from": "最大9811pt"
   },
   "chobirich:1897465": {
@@ -416544,7 +416544,7 @@
    "seeded": false,
    "first_seen": "2026-09-01",
    "first_seen_at": "2026-09-01 07:28",
-   "last_seen": "2026-09-01",
+   "last_seen": "2026-12-23",
    "delisted_at": "2026-09-07"
   },
   "pointincome:153515": {
@@ -510963,15 +510963,17 @@
    "site": "pointincome",
    "deal_id": "154370",
    "title": "dカード",
-   "points_text": "24,000pt",
-   "yen": 2400.0,
+   "points_text": "40,000pt",
+   "yen": 4000.0,
    "percent": null,
    "url": "https://pointi.jp/ad/154370/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-09-14",
    "first_seen_at": "2026-09-14 19:14",
-   "last_seen": "2026-10-30"
+   "last_seen": "2026-12-23",
+   "renewed_at": "2026-12-23 19:35",
+   "renewed_from": "24,000pt"
   },
   "pointincome:155324": {
    "site": "pointincome",
@@ -514816,17 +514818,17 @@
    "site": "chobirich",
    "deal_id": "1899417",
    "title": "家計簿マネーフォワード ME（プレミアム会員登録完了）（iOS）",
-   "points_text": "480pt",
-   "yen": 240.0,
+   "points_text": "504pt",
+   "yen": 252.0,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1899417/",
    "condition": "新規インストール後、24時間以内にプレミアム会員登録完了",
    "seeded": false,
    "first_seen": "2026-09-16",
    "first_seen_at": "2026-09-16 01:54",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-23",
    "delisted_at": "2026-09-24",
-   "renewed_at": "2026-11-30 07:27",
+   "renewed_at": "2026-12-23 19:35",
    "renewed_from": "280pt"
   },
   "chobirich:1899415": {
@@ -771699,9 +771701,9 @@
   "chobirich:1902802": {
    "site": "chobirich",
    "deal_id": "1902802",
-   "title": "みずほ銀行「口座開設」【10万円以上入金】",
-   "points_text": "7,000pt",
-   "yen": 3500.0,
+   "title": "【最大21,000円相当】みずほ銀行「口座開設」【10万円以上入金】",
+   "points_text": "11,000pt",
+   "yen": 5500.0,
    "percent": null,
    "url": "https://www.chobirich.com/ad_details/1902802/",
    "condition": "",
@@ -771709,8 +771711,9 @@
    "first_seen": "2026-11-06",
    "first_seen_at": "2026-11-06 07:37",
    "last_seen": "2026-12-23",
-   "renew_hold": true,
-   "delisted_at": "2026-12-02"
+   "delisted_at": "2026-12-02",
+   "renewed_at": "2026-12-23 19:35",
+   "renewed_from": "7,000pt"
   },
   "chobirich:1902292": {
    "site": "chobirich",
@@ -852216,7 +852219,7 @@
    "seeded": false,
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 18:18",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-23"
   },
   "pointtown:11241": {
    "site": "pointtown",
@@ -853898,7 +853901,7 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 18:12",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-23"
   },
   "moppy:162597": {
    "site": "moppy",
@@ -859378,7 +859381,7 @@
    "seeded": false,
    "first_seen": "2026-12-21",
    "first_seen_at": "2026-12-21 07:30",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pointincome:156432": {
    "site": "pointincome",
@@ -862758,7 +862761,7 @@
   "pointincome:156692": {
    "site": "pointincome",
    "deal_id": "156692",
-   "title": "サウナタイムパス",
+   "title": "12/28で終了！サウナタイムパス",
    "points_text": "12,000pt",
    "yen": 1200.0,
    "percent": null,
@@ -865691,6 +865694,244 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 17:00",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906359": {
+   "site": "chobirich",
+   "deal_id": "1906359",
+   "title": "【リピートOK】海外旅行者向けeSIM【Airalo】",
+   "points_text": "10％",
+   "yen": null,
+   "percent": 10.0,
+   "url": "https://www.chobirich.com/ad_details/1906359/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906118": {
+   "site": "chobirich",
+   "deal_id": "1906118",
+   "title": "天然植物由来でケアする、大人女性の新習慣【WOOCA】",
+   "points_text": "5％",
+   "yen": null,
+   "percent": 5.0,
+   "url": "https://www.chobirich.com/ad_details/1906118/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906444": {
+   "site": "chobirich",
+   "deal_id": "1906444",
+   "title": "本物の戦争：フェイクじゃない（Real War: Not Fake）",
+   "points_text": "最大4,219pt",
+   "yen": 2109.5,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906444/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906440": {
+   "site": "chobirich",
+   "deal_id": "1906440",
+   "title": "Phase 10：ワールドツアー",
+   "points_text": "最大3,982pt",
+   "yen": 1991.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906440/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906438": {
+   "site": "chobirich",
+   "deal_id": "1906438",
+   "title": "杖と剣の伝説",
+   "points_text": "最大7,158pt",
+   "yen": 3579.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906438/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906435": {
+   "site": "chobirich",
+   "deal_id": "1906435",
+   "title": "ブレードウォー（多段階）（iOS）（アプリdeちょ～リッチ）",
+   "points_text": "最大2,977pt",
+   "yen": 1488.5,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906435/",
+   "condition": "遷移先の「アプリdeちょ～リッチ」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906414": {
+   "site": "chobirich",
+   "deal_id": "1906414",
+   "title": "Tidy Room Buster: お片づけパズル",
+   "points_text": "最大1,821pt",
+   "yen": 910.5,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906414/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906413": {
+   "site": "chobirich",
+   "deal_id": "1906413",
+   "title": "キャンディークラッシュ（アプリランド）",
+   "points_text": "最大9,246pt",
+   "yen": 4623.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906413/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906395": {
+   "site": "chobirich",
+   "deal_id": "1906395",
+   "title": "ラストアサイラム：プレイグ（アプリランド）",
+   "points_text": "最大11,872pt",
+   "yen": 5936.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906395/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906393": {
+   "site": "chobirich",
+   "deal_id": "1906393",
+   "title": "ブレードウォー三国（アプリランド）",
+   "points_text": "最大2,696pt",
+   "yen": 1348.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906393/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906390": {
+   "site": "chobirich",
+   "deal_id": "1906390",
+   "title": "Mystic Hook: Magic Roguelite",
+   "points_text": "最大380pt",
+   "yen": 190.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906390/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906379": {
+   "site": "chobirich",
+   "deal_id": "1906379",
+   "title": "Color Bus Trip（アプリランド）",
+   "points_text": "最大8,582pt",
+   "yen": 4291.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906379/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906370": {
+   "site": "chobirich",
+   "deal_id": "1906370",
+   "title": "Sweet Impact - Match 3 Game（アプリランド）",
+   "points_text": "最大5,868pt",
+   "yen": 2934.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906370/",
+   "condition": "遷移先の「アプリランド」ページをご確認ください",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1829656": {
+   "site": "chobirich",
+   "deal_id": "1829656",
+   "title": "ブロックパズル：マッチコンボ（クラシックモードの点数10,000点以上で成果）（iOS）",
+   "points_text": "160pt",
+   "yen": 80.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1829656/",
+   "condition": "新規インストール後、クラシックモードの点数10,000点以上で成果",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "chobirich:1906422": {
+   "site": "chobirich",
+   "deal_id": "1906422",
+   "title": "ドゥームズデイ × デューン 砂の惑星PART3_マルチ",
+   "points_text": "最大234,856pt",
+   "yen": 117428.0,
+   "percent": null,
+   "url": "https://www.chobirich.com/ad_details/1906422/",
+   "condition": "新規アプリインストール後、各ステップクリア",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "pointincome:146706": {
+   "site": "pointincome",
+   "deal_id": "146706",
+   "title": "SUSTEN(サステン)NISA口座開設",
+   "points_text": "140,000pt",
+   "yen": 14000.0,
+   "percent": null,
+   "url": "https://pointi.jp/ad/146706/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
+   "last_seen": "2026-12-23"
+  },
+  "pointincome:156696": {
+   "site": "pointincome",
+   "deal_id": "156696",
+   "title": "エン転職（新規会員登録）",
+   "points_text": "2,500pt",
+   "yen": 250.0,
+   "percent": null,
+   "url": "https://pointi.jp/ad/156696/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-23",
+   "first_seen_at": "2026-12-23 19:35",
    "last_seen": "2026-12-23"
   }
  }

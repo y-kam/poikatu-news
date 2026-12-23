@@ -145583,16 +145583,17 @@
    "site": "point_hiroba",
    "deal_id": "4979",
    "title": "【初回利用】Green Beans(グリーンビーンズ)",
-   "points_text": "5%",
+   "points_text": "12.5%",
    "yen": null,
-   "percent": 5.0,
+   "percent": 12.5,
    "url": "https://hiroba.dpoint.docomo.ne.jp/item/4979",
    "condition": "お買い物",
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-23",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-23 11:00",
+   "renewed_from": "5%"
   },
   "point_hiroba:5628": {
    "site": "point_hiroba",
@@ -515737,7 +515738,7 @@
    "seeded": false,
    "first_seen": "2026-09-16",
    "first_seen_at": "2026-09-16 13:00",
-   "last_seen": "2026-09-30",
+   "last_seen": "2026-12-23",
    "delisted_at": "2026-10-01"
   },
   "powl:40595": {
@@ -855343,7 +855344,7 @@
    "seeded": false,
    "first_seen": "2026-12-18",
    "first_seen_at": "2026-12-18 11:00",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "site_new": false,
    "renewed_at": "2026-12-22 01:00"
   },
@@ -862540,7 +862541,7 @@
    "seeded": false,
    "first_seen": "2026-12-22",
    "first_seen_at": "2026-12-22 17:00",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "poikatsu_club:22877": {
    "site": "poikatsu_club",

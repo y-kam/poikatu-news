@@ -290177,7 +290177,7 @@
    "last_seen": "2026-12-21",
    "renewed_at": "2026-10-23 18:56",
    "renewed_from": "145,000pt",
-   "dead_streak": 1
+   "delisted_at": "2026-12-25"
   },
   "pointincome:153682": {
    "site": "pointincome",
@@ -324636,7 +324636,7 @@
    "last_seen": "2026-11-17",
    "renewed_at": "2026-11-17 07:28",
    "renewed_from": "150,000pt",
-   "dead_streak": 1
+   "delisted_at": "2026-12-25"
   },
   "pointincome:151311": {
    "site": "pointincome",
@@ -349100,7 +349100,7 @@
    "last_seen": "2026-11-20",
    "renewed_at": "2026-10-23 18:56",
    "renewed_from": "145,000pt",
-   "dead_streak": 1
+   "delisted_at": "2026-12-25"
   },
   "pointincome:136387": {
    "site": "pointincome",
@@ -359483,7 +359483,8 @@
    "seeded": false,
    "first_seen": "2026-08-01",
    "first_seen_at": "2026-08-01 05:00",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-24",
+   "dead_streak": 1
   },
   "pointincome:152149": {
    "site": "pointincome",
@@ -365938,7 +365939,8 @@
    "first_seen": "2026-08-05",
    "first_seen_at": "2026-08-05 18:28",
    "last_seen": "2026-08-27",
-   "renewed_at": "2026-08-08 08:07"
+   "renewed_at": "2026-08-08 08:07",
+   "dead_streak": 1
   },
   "chobirich:1895795": {
    "site": "chobirich",
@@ -510224,7 +510226,7 @@
    "first_seen": "2026-09-14",
    "first_seen_at": "2026-09-14 07:22",
    "last_seen": "2026-09-14",
-   "dead_streak": 1
+   "delisted_at": "2026-12-25"
   },
   "pointincome:153481": {
    "site": "pointincome",
@@ -674320,7 +674322,7 @@
    "first_seen": "2026-09-19",
    "first_seen_at": "2026-09-19 07:21",
    "last_seen": "2026-09-24",
-   "dead_streak": 1
+   "delisted_at": "2026-12-25"
   },
   "chobirich:1899566": {
    "site": "chobirich",
@@ -680713,7 +680715,8 @@
    "seeded": false,
    "first_seen": "2026-09-25",
    "first_seen_at": "2026-09-25 19:17",
-   "last_seen": "2026-11-20"
+   "last_seen": "2026-11-20",
+   "dead_streak": 1
   },
   "pointincome:151715": {
    "site": "pointincome",
@@ -738183,7 +738186,8 @@
    "first_seen": "2026-10-21",
    "first_seen_at": "2026-10-21 15:03",
    "last_seen": "2026-10-30",
-   "renewed_at": "2026-10-26 10:17"
+   "renewed_at": "2026-10-26 10:17",
+   "dead_streak": 1
   },
   "chobirich:1901679": {
    "site": "chobirich",
@@ -803902,7 +803906,8 @@
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 07:33",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-11-24",
+   "dead_streak": 1
   },
   "chobirich:1903803": {
    "site": "chobirich",
@@ -812808,7 +812813,8 @@
    "seeded": false,
    "first_seen": "2026-11-25",
    "first_seen_at": "2026-11-25 23:12",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-11-27",
+   "dead_streak": 1
   },
   "chobirich:1904115": {
    "site": "chobirich",
@@ -822597,7 +822603,8 @@
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 07:29",
    "last_seen": "2026-12-23",
-   "renew_hold": true
+   "renew_hold": true,
+   "dead_streak": 1
   },
   "pointincome:156395": {
    "site": "pointincome",
@@ -839481,8 +839488,7 @@
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 07:30",
    "last_seen": "2026-12-17",
-   "renew_hold": true,
-   "dead_streak": 1
+   "renew_hold": true
   },
   "chobirich:1905340": {
    "site": "chobirich",
@@ -852488,7 +852494,7 @@
    "first_seen_at": "2026-12-16 18:18",
    "last_seen": "2026-12-24",
    "renewed_at": "2026-12-21 07:30",
-   "dead_streak": 1
+   "delisted_at": "2026-12-25"
   },
   "chobirich:1905931": {
    "site": "chobirich",
@@ -852595,7 +852601,7 @@
    "first_seen": "2026-12-16",
    "first_seen_at": "2026-12-16 18:18",
    "last_seen": "2026-12-24",
-   "dead_streak": 1
+   "delisted_at": "2026-12-25"
   },
   "pointtown:11241": {
    "site": "pointtown",
@@ -854195,7 +854201,8 @@
    "seeded": false,
    "first_seen": "2026-12-17",
    "first_seen_at": "2026-12-17 18:12",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-21",
+   "dead_streak": 1
   },
   "chobirich:1906017": {
    "site": "chobirich",
@@ -859605,7 +859612,8 @@
    "seeded": false,
    "first_seen": "2026-12-21",
    "first_seen_at": "2026-12-21 07:30",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-21",
+   "dead_streak": 1
   },
   "chobirich:1906161": {
    "site": "chobirich",
@@ -863187,7 +863195,7 @@
    "first_seen": "2026-12-22",
    "first_seen_at": "2026-12-22 18:40",
    "last_seen": "2026-12-24",
-   "dead_streak": 1
+   "delisted_at": "2026-12-25"
   },
   "moppy:162623": {
    "site": "moppy",
@@ -866241,7 +866249,8 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 19:35",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-24",
+   "dead_streak": 1
   },
   "chobirich:1906414": {
    "site": "chobirich",
@@ -866269,8 +866278,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 19:35",
-   "last_seen": "2026-12-25",
-   "dead_streak": 1
+   "last_seen": "2026-12-25"
   },
   "chobirich:1906395": {
    "site": "chobirich",

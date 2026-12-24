@@ -1295,7 +1295,7 @@
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=142718",
    "seeded": false,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "condition": "ポイント対象者の条件を満たしたうえで、新規個別面談への申込後、 90日以内の個別面談実施",
    "site_new": true,
    "renewed_at": "2026-12-23 01:00",
@@ -69123,17 +69123,16 @@
    "site": "line_catalog",
    "deal_id": "daimaru-matsuzakaya",
    "title": "大丸松坂屋オンラインストア",
-   "points_text": "3.5%還元",
+   "points_text": "2.5%還元",
    "yen": null,
-   "percent": 3.5,
+   "percent": 2.5,
    "url": "https://ec.line.me/shop/daimaru-matsuzakaya/",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-24",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-10 01:00",
-   "renewed_from": "2.5%還元"
+   "renew_hold": true
   },
   "line_catalog:lenovoshopping": {
    "site": "line_catalog",
@@ -86627,8 +86626,8 @@
    "site": "powl",
    "deal_id": "31759",
    "title": "三井住友カード（NL）オーロラデザイン",
-   "points_text": "88,000pt",
-   "yen": 8800.0,
+   "points_text": "176,000pt",
+   "yen": 17600.0,
    "percent": null,
    "url": "https://web.powl.jp/reward/31759",
    "condition": "",
@@ -86636,7 +86635,7 @@
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-24",
    "seed_filled": true,
-   "renewed_at": "2026-12-01 01:00",
+   "renewed_at": "2026-12-24 11:00",
    "renewed_from": "58,000pt"
   },
   "powl:31761": {
@@ -143779,8 +143778,8 @@
    "site": "point_hiroba",
    "deal_id": "3494",
    "title": "U-NEXT 31日間無料トライアル",
-   "points_text": "1,080",
-   "yen": 1080.0,
+   "points_text": "1,260",
+   "yen": 1260.0,
    "percent": null,
    "url": "https://hiroba.dpoint.docomo.ne.jp/item/3494",
    "condition": "無料会員登録",
@@ -143788,7 +143787,8 @@
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-24",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-24 11:00",
+   "renewed_from": "1,080"
   },
   "point_hiroba:5676": {
    "site": "point_hiroba",
@@ -215284,17 +215284,17 @@
    "site": "amefri",
    "deal_id": "135713",
    "title": "ご当地キャラコレクション for dバリューパス",
-   "points_text": "10,000pt",
-   "yen": 1000.0,
+   "points_text": "10,500pt",
+   "yen": 1050.0,
    "percent": null,
    "url": "https://www.amefri.net/detail/id/135713",
    "condition": "新規入会",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-10-02",
+   "last_seen": "2026-12-24",
    "site_new": true,
-   "renewed_at": "2026-10-01 01:00",
+   "renewed_at": "2026-12-24 11:00",
    "renewed_from": "5,000pt"
   },
   "amefri:135672": {
@@ -470995,17 +470995,19 @@
    "site": "amefri",
    "deal_id": "139066",
    "title": "kingopinion(会員登録後のアンケート回答完了（プロフィール完成））",
-   "points_text": "1,880pt",
-   "yen": 188.0,
+   "points_text": "2,100pt",
+   "yen": 210.0,
    "percent": null,
    "url": "https://www.amefri.net/detail/id/139066",
    "condition": "会員登録後のアンケート回答完了（プロフィール完成）",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-09-09",
+   "last_seen": "2026-12-24",
    "backfill_dated": true,
-   "site_new": false
+   "site_new": false,
+   "renewed_at": "2026-12-24 11:00",
+   "renewed_from": "1,880pt"
   },
   "amefri:139072": {
    "site": "amefri",
@@ -506483,18 +506485,18 @@
   "amefri:140665": {
    "site": "amefri",
    "deal_id": "140665",
-   "title": "おふろパス【初月無料！】",
-   "points_text": "3,800pt",
-   "yen": 380.0,
+   "title": "サウナ・温泉好き必見！おふろパス【初月無料！】",
+   "points_text": "6,800pt",
+   "yen": 680.0,
    "percent": null,
    "url": "https://www.amefri.net/detail/id/140665",
    "condition": "新規会員登録",
    "seeded": false,
    "first_seen": "2026-09-11",
    "first_seen_at": "2026-09-11 11:00",
-   "last_seen": "2026-09-15",
+   "last_seen": "2026-12-24",
    "site_new": false,
-   "renewed_at": "2026-09-14 21:00"
+   "renewed_at": "2026-12-24 11:00"
   },
   "amefri:140664": {
    "site": "amefri",
@@ -650923,7 +650925,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   "gendama:1505464": {
    "site": "gendama",
@@ -794331,17 +794333,19 @@
   "amefri:142649": {
    "site": "amefri",
    "deal_id": "142649",
-   "title": "ふるさと納税で選べるエアウィーヴ【エアウィーヴふるさと納税】",
-   "points_text": "1,350pt",
-   "yen": 135.0,
+   "title": "【無料会員登録で成果！】エアウィーヴふるさと納税",
+   "points_text": "1,600pt",
+   "yen": 160.0,
    "percent": null,
    "url": "https://www.amefri.net/detail/id/142649",
    "condition": "新規会員登録完了",
    "seeded": false,
    "first_seen": "2026-11-16",
    "first_seen_at": "2026-11-16 13:00",
-   "last_seen": "2026-11-19",
-   "site_new": false
+   "last_seen": "2026-12-24",
+   "site_new": false,
+   "renewed_at": "2026-12-24 11:00",
+   "renewed_from": "1,350pt"
   },
   "amefri:142647": {
    "site": "amefri",
@@ -839694,15 +839698,17 @@
    "site": "rebates",
    "deal_id": "25025",
    "title": "Insta360",
-   "points_text": "2.5%",
+   "points_text": "3.5%",
    "yen": null,
-   "percent": 2.5,
+   "percent": 3.5,
    "url": "https://www.rebates.jp/insta360",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 11:00",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-24",
+   "renewed_at": "2026-12-24 11:00",
+   "renewed_from": "2.5%"
   },
   "rebates:25600": {
    "site": "rebates",
@@ -859398,7 +859404,7 @@
    "seeded": false,
    "first_seen": "2026-12-21",
    "first_seen_at": "2026-12-21 01:00",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   "hapitas:105160": {
    "site": "hapitas",
@@ -860195,7 +860201,7 @@
    "seeded": false,
    "first_seen": "2026-12-21",
    "first_seen_at": "2026-12-21 13:00",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   "poikatsu_club:22838": {
    "site": "poikatsu_club",
@@ -860209,7 +860215,7 @@
    "seeded": false,
    "first_seen": "2026-12-21",
    "first_seen_at": "2026-12-21 13:00",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   "poikatsu_club:22842": {
    "site": "poikatsu_club",
@@ -866976,7 +866982,7 @@
   "warau:210841": {
    "site": "warau",
    "deal_id": "210841",
-   "title": "【myChips】Merge Dragons!（StepUp）",
+   "title": "【myChips】マージドラゴン (Merge Dragons!)（StepUp）",
    "points_text": "8,617pt",
    "yen": 8617.0,
    "percent": null,
@@ -866985,6 +866991,146 @@
    "seeded": false,
    "first_seen": "2026-12-24",
    "first_seen_at": "2026-12-24 10:00",
+   "last_seen": "2026-12-24"
+  },
+  "amefri:143843": {
+   "site": "amefri",
+   "deal_id": "143843",
+   "title": "ワタミの宅食（まごころシリーズ）",
+   "points_text": "45,000pt",
+   "yen": 4500.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143843",
+   "condition": "新規web購入完了",
+   "seeded": false,
+   "first_seen": "2026-12-24",
+   "first_seen_at": "2026-12-24 11:00",
+   "last_seen": "2026-12-24"
+  },
+  "amefri:143842": {
+   "site": "amefri",
+   "deal_id": "143842",
+   "title": "ワタミの宅食（好い日の御膳）",
+   "points_text": "45,000pt",
+   "yen": 4500.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143842",
+   "condition": "新規web購入完了",
+   "seeded": false,
+   "first_seen": "2026-12-24",
+   "first_seen_at": "2026-12-24 11:00",
+   "last_seen": "2026-12-24"
+  },
+  "kurashiru_reward:21065": {
+   "site": "kurashiru_reward",
+   "deal_id": "21065",
+   "title": "ワタミの宅食 まごころシリーズ（新規購入）",
+   "points_text": "360,000コイン",
+   "yen": 3600.0,
+   "percent": null,
+   "url": "https://www.rewards.kurashiru.com/ads/21065",
+   "condition": "新規Web購入完了 で",
+   "seeded": false,
+   "first_seen": "2026-12-24",
+   "first_seen_at": "2026-12-24 11:00",
+   "last_seen": "2026-12-24"
+  },
+  "kurashiru_reward:21064": {
+   "site": "kurashiru_reward",
+   "deal_id": "21064",
+   "title": "ワタミの宅食 好い日の御膳（新規購入）",
+   "points_text": "360,000コイン",
+   "yen": 3600.0,
+   "percent": null,
+   "url": "https://www.rewards.kurashiru.com/ads/21064",
+   "condition": "新規Web購入完了（受取確認必須） で",
+   "seeded": false,
+   "first_seen": "2026-12-24",
+   "first_seen_at": "2026-12-24 11:00",
+   "last_seen": "2026-12-24"
+  },
+  "powl:50566": {
+   "site": "powl",
+   "deal_id": "50566",
+   "title": "みずほ銀行「口座開設」【最大17,500円相当還元】",
+   "points_text": "75,000pt",
+   "yen": 7500.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/50566",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-24",
+   "first_seen_at": "2026-12-24 11:00",
+   "last_seen": "2026-12-24"
+  },
+  "powl:50568": {
+   "site": "powl",
+   "deal_id": "50568",
+   "title": "【リピートOK】みずほ銀行「子ども口座開設」【最大17,500円相当還元】",
+   "points_text": "75,000pt",
+   "yen": 7500.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/50568",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-24",
+   "first_seen_at": "2026-12-24 11:00",
+   "last_seen": "2026-12-24"
+  },
+  "powl:49848": {
+   "site": "powl",
+   "deal_id": "49848",
+   "title": "OSMIC FIRST｜フルーツトマトジュースの通販",
+   "points_text": "4%還元",
+   "yen": null,
+   "percent": 4.0,
+   "url": "https://web.powl.jp/reward/49848",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-24",
+   "first_seen_at": "2026-12-24 11:00",
+   "last_seen": "2026-12-24"
+  },
+  "powl:50564": {
+   "site": "powl",
+   "deal_id": "50564",
+   "title": "ミネルヴァスリープ",
+   "points_text": "6.4%還元",
+   "yen": null,
+   "percent": 6.4,
+   "url": "https://web.powl.jp/reward/50564",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-24",
+   "first_seen_at": "2026-12-24 11:00",
+   "last_seen": "2026-12-24"
+  },
+  "powl:50565": {
+   "site": "powl",
+   "deal_id": "50565",
+   "title": "ARISANFIT（アリサンフィット）",
+   "points_text": "320,000pt",
+   "yen": 32000.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/50565",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-24",
+   "first_seen_at": "2026-12-24 11:00",
+   "last_seen": "2026-12-24"
+  },
+  "point_hiroba:5779": {
+   "site": "point_hiroba",
+   "deal_id": "5779",
+   "title": "ahamo光",
+   "points_text": "7,500 P",
+   "yen": 7500.0,
+   "percent": null,
+   "url": "https://hiroba.dpoint.docomo.ne.jp/item/5779",
+   "condition": "サービス契約・取引",
+   "seeded": false,
+   "first_seen": "2026-12-24",
+   "first_seen_at": "2026-12-24 11:00",
    "last_seen": "2026-12-24"
   }
  }

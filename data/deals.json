@@ -68696,17 +68696,16 @@
    "site": "line_catalog",
    "deal_id": "isetan_beauty_online",
    "title": "ISETAN BEAUTY online",
-   "points_text": "3.0%還元",
+   "points_text": "1.0%還元",
    "yen": null,
-   "percent": 3.0,
+   "percent": 1.0,
    "url": "https://ec.line.me/shop/isetan_beauty_online/",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-25",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-10 13:00",
-   "renewed_from": "1.0%還元"
+   "renew_hold": true
   },
   "line_catalog:rakuten_travel_bus": {
    "site": "line_catalog",
@@ -70029,17 +70028,16 @@
    "site": "line_catalog",
    "deal_id": "odakyu-dept",
    "title": "小田急オンライン",
-   "points_text": "5.0%還元",
+   "points_text": "3.0%還元",
    "yen": null,
-   "percent": 5.0,
+   "percent": 3.0,
    "url": "https://ec.line.me/shop/odakyu-dept/",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-25",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-09-15 11:00",
-   "renewed_from": "3.0%還元"
+   "renew_hold": true
   },
   "line_catalog:necdirect_online": {
    "site": "line_catalog",
@@ -71124,33 +71122,32 @@
    "site": "line_catalog",
    "deal_id": "samsonite",
    "title": "サムソナイト公式サイト",
-   "points_text": "6.0%還元",
+   "points_text": "8.0%還元",
    "yen": null,
-   "percent": 6.0,
+   "percent": 8.0,
    "url": "https://ec.line.me/shop/samsonite/",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-25",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-22 11:00",
+   "renewed_at": "2026-12-25 11:00",
    "renewed_from": "5.0%還元"
   },
   "line_catalog:shaddy": {
    "site": "line_catalog",
    "deal_id": "shaddy",
    "title": "シャディギフトモール",
-   "points_text": "13.0%還元",
+   "points_text": "2.5%還元",
    "yen": null,
-   "percent": 13.0,
+   "percent": 2.5,
    "url": "https://ec.line.me/shop/shaddy/",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-25",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-10 11:00",
-   "renewed_from": "2.5%還元"
+   "renew_hold": true
   },
   "line_catalog:yumeyado": {
    "site": "line_catalog",
@@ -71468,17 +71465,16 @@
    "site": "line_catalog",
    "deal_id": "bonaventura",
    "title": "ボナベンチュラ",
-   "points_text": "13.0%還元",
+   "points_text": "12.0%還元",
    "yen": null,
-   "percent": 13.0,
+   "percent": 12.0,
    "url": "https://ec.line.me/shop/bonaventura/",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-25",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-11-10 11:00",
-   "renewed_from": "12.0%還元"
+   "renew_hold": true
   },
   "line_catalog:sogoseibu": {
    "site": "line_catalog",
@@ -77815,16 +77811,17 @@
    "site": "line_catalog",
    "deal_id": "mix_tokyo",
    "title": "mix.tokyo",
-   "points_text": "7.0%還元",
+   "points_text": "9.0%還元",
    "yen": null,
-   "percent": 7.0,
+   "percent": 9.0,
    "url": "https://ec.line.me/shop/mix_tokyo/",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-25",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-25 11:00",
+   "renewed_from": "7.0%還元"
   },
   "line_catalog:caguuu": {
    "site": "line_catalog",
@@ -141925,17 +141922,16 @@
    "site": "tamaru_mall",
    "deal_id": "113",
    "title": "大丸松坂屋オンラインストア",
-   "points_text": "5%",
+   "points_text": "1.5%",
    "yen": null,
-   "percent": 5.0,
+   "percent": 1.5,
    "url": "https://furunavi.jp/tamaru/Advertisement/Detail?AdvertisementId=113",
    "condition": "商品購入",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "seed_filled": true,
-   "renewed_at": "2026-12-09 01:00",
-   "renewed_from": "1.5%"
+   "renew_hold": true
   },
   "tamaru_mall:54": {
    "site": "tamaru_mall",
@@ -652484,7 +652480,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-25"
   },
   "gendama:1491169": {
    "site": "gendama",
@@ -749017,8 +749013,8 @@
    "site": "point_hiroba",
    "deal_id": "5744",
    "title": "【合計1,500pt還元】ドコモ×Netflix（爆アゲセレクション）",
-   "points_text": "250 P",
-   "yen": 250.0,
+   "points_text": "500",
+   "yen": 500.0,
    "percent": null,
    "url": "https://hiroba.dpoint.docomo.ne.jp/item/5744",
    "condition": "サービス契約・取引",
@@ -749026,14 +749022,15 @@
    "first_seen": "2026-10-27",
    "first_seen_at": "2026-10-27 13:00",
    "last_seen": "2026-12-25",
-   "renew_hold": true
+   "renewed_at": "2026-12-25 11:00",
+   "renewed_from": "250 P"
   },
   "point_hiroba:5745": {
    "site": "point_hiroba",
    "deal_id": "5745",
    "title": "【合計2,200pt還元】Google One（ドコモ｜爆アゲ セレクション）【初月無料】",
-   "points_text": "250 P",
-   "yen": 250.0,
+   "points_text": "500",
+   "yen": 500.0,
    "percent": null,
    "url": "https://hiroba.dpoint.docomo.ne.jp/item/5745",
    "condition": "サービス契約・取引",
@@ -749041,7 +749038,8 @@
    "first_seen": "2026-10-27",
    "first_seen_at": "2026-10-27 13:00",
    "last_seen": "2026-12-25",
-   "renew_hold": true
+   "renewed_at": "2026-12-25 11:00",
+   "renewed_from": "250 P"
   },
   "pointchips:1235": {
    "site": "pointchips",
@@ -864080,7 +864078,7 @@
    "seeded": false,
    "first_seen": "2026-12-22",
    "first_seen_at": "2026-12-22 21:00",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "poikatsu_club:22896": {
    "site": "poikatsu_club",
@@ -869279,6 +869277,104 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 10:00",
+   "last_seen": "2026-12-25"
+  },
+  "amefri:143886": {
+   "site": "amefri",
+   "deal_id": "143886",
+   "title": "ブレードウォー_マルチ4",
+   "points_text": "73,280pt",
+   "yen": 7328.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143886",
+   "condition": "条件達成",
+   "seeded": false,
+   "first_seen": "2026-12-25",
+   "first_seen_at": "2026-12-25 11:00",
+   "last_seen": "2026-12-25"
+  },
+  "amefri:143885": {
+   "site": "amefri",
+   "deal_id": "143885",
+   "title": "ブレードウォー_マルチ4",
+   "points_text": "73,280pt",
+   "yen": 7328.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143885",
+   "condition": "条件達成",
+   "seeded": false,
+   "first_seen": "2026-12-25",
+   "first_seen_at": "2026-12-25 11:00",
+   "last_seen": "2026-12-25"
+  },
+  "powl:50211": {
+   "site": "powl",
+   "deal_id": "50211",
+   "title": "引越しポルタ",
+   "points_text": "17,520pt",
+   "yen": 1752.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/50211",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-25",
+   "first_seen_at": "2026-12-25 11:00",
+   "last_seen": "2026-12-25"
+  },
+  "powl:11233": {
+   "site": "powl",
+   "deal_id": "11233",
+   "title": "ポケットアクアリウム（拡張タブ「最後の守護神」出現）（iOS）",
+   "points_text": "1,850pt",
+   "yen": 185.0,
+   "percent": null,
+   "url": "https://web.powl.jp/reward/11233",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-25",
+   "first_seen_at": "2026-12-25 11:00",
+   "last_seen": "2026-12-25"
+  },
+  "poikatsu_club:22961": {
+   "site": "poikatsu_club",
+   "deal_id": "22961",
+   "title": "楽天家計簿（Rakuten家計簿）",
+   "points_text": "240pt",
+   "yen": 240.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/22961",
+   "condition": "<p>新規インストール後、口座を1つ以上連携<br class=\"hard-break\"><br class=\"hard-break\">【却下条件】<br class=\"hard-break\">●過去に会員登録済み/口座連携/サービス連携された事のあるデータ<br class=\"hard-break\">●アプリ内での口座連携が未完のデータ<br class=\"hard-break\">●すでにアプリインストールされている場合<br class=\"hard-break\">●過去にアプリインストール後、初回起動されたことのある場合<br class=\"hard-break\">●広告クリックから1時間以内に初回起動しなかった場合<br class=\"hard-break\">●広告クリックから7日以内に初回口座連携しなかった場合<br class=\"hard-break\">●ポイント付与時点で退会済み/口座連携解除済みのデータ<br class=\"hard-break\">●PC経由（QRコード経由）のデータ<br class=\"hard-break\">●不備・不正・虚偽・架空・重複・いたずら・キャンセル・未入金・返品<br class=\"hard-break\"><br class=\"hard-break\"><span style=\"color: rgb(51, 51, 51)\">【ポイント未反映／否認】</span><br class=\"hard-break\"><span style=\"color: rgb(51, 51, 51)\">広告先の下記情報を記載のうえ、必ずポイ活倶楽部にお問い合わせください。</span><br class=\"hard-break\"><span style=\"color: rgb(51, 51, 51)\">──────────</span><br class=\"hard-break\"><span style=\"color: rgb(51, 51, 51)\">〇調査可能期間：</span><br class=\"hard-break\">インストール日より<span style=\"color: rgb(51, 51, 51)\">80日以内</span><br class=\"hard-break\"><br class=\"hard-break\"><span style=\"color: rgb(51, 51, 51)\">〇必須情報：</span><br class=\"hard-break\">・楽天家計簿ユーザーID（家計簿アプリ内から確認可能です。）<br class=\"hard-break\">・会員登録完了メールの受信日時<br class=\"hard-break\"><span style=\"color: rgb(51, 51, 51)\">──────────</span><br class=\"hard-break\"><span style=\"color: rgb(51, 51, 51)\">※サービス内容、不具合については広告主へお問い合わせください。</span></p>",
+   "seeded": false,
+   "first_seen": "2026-12-25",
+   "first_seen_at": "2026-12-25 11:00",
+   "last_seen": "2026-12-25"
+  },
+  "poikatsu_club:22960": {
+   "site": "poikatsu_club",
+   "deal_id": "22960",
+   "title": "ブレードウォー_マルチ4（Android）",
+   "points_text": "8244pt",
+   "yen": 8244.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/22960",
+   "condition": "新規アプリインストール後、各ミッションクリアで条件達成となります。\n1：新規アプリインストール後、30日以内に火炉レベル10達成■到達目安：2時間\n2：新規アプリインストール後、30日以内に火炉レベル15達成■到達目安：4日\n3：新規アプリインストール後、『月パス』購入完了■到達目安：即時\n4：新規アプリインストール後、累計課金金額 2,000円以上達成■到達目安：即時\n5：新規アプリインストール後、30日以内に火炉レベル23達成■到達目安：16日\n6：新規アプリインストール後、30日以内に火炉レベル27達成（条件：課金累計金額2,000円以上）■到達目安：20日\n7：新規アプリインストール後、累計課金金額8,000円以上達成（条件：火炉レベル10達成かつ、課金累計金額2,000円以上は必須）■到達目安：即時\n8：新規アプリインストール後、30日以内に火炉レベル30達成（条件：課金累計金額8,000円以上）■到達目安：25日\n\n■条件達成に関する注意事項\n・広告をクリックしてから1時間以内にアプリ起動まで完了しなかった場合、報酬の対象外となることがあります。\n※広告をクリックしてからアプリ起動までに1時間を超える場合は、アプリ起動前に再度広告をクリックしてください。\n・本広告経由でアプリをインストールした際の条件が適用されます。\n※同時期に同一アプリの他の広告に参加されている場合は、本広告に参加できません。\n・アプリをインストールした日を起算日として、30日間（720時間）以内での達成が条件となります。\n・広告をクリックした端末でアプリをインストールしてください。\n・アプリをインストールした端末で条件を達成してください、他の端末にデータの引き継ぎを行うと報酬の対象外となります。\n・広告をクリックしてから条件を達成するまでに、ブラウザおよび通信環境を変更した場合、報酬の対象外となることがあります。\n・通信環境が不安定な状態やオフラインモードで条件を達成した場合、報酬の対象外となることがあります。\n・条件達成後、報酬の反映までに一定の時間を要する場合があります。\n・広告は予告なく変更・終了する場合があります。\n・iOS15以降をご利用で、iCloud+ を利用しておりプライベートリレーの設定をONにされている場合、正常に計測できず、報酬の対象外となることがあります。\nプライベートリレーの設定をOFFにしてからご利用ください。\n※設定方法：設定→Apple ID→iCloud→プライベートリレー→スライドボタンOFF\n\n■却下条件\n・通信環境が不安定な状態でアプリをインストールした場合\n・本広告を経由したアプリのインストールが確認できない場合\n・過去に同一アプリをインストールしたことがある場合\n・過去に同一アプリ内で条件を達成したことがある場合\n・アプリを新規インストールした端末に、異なる端末のデータを引き継いで条件を達成した場合\n・アプリを新規インストールした端末とは異なる端末に、データを引き継いで条件を達成した場合\n・同一IPアドレスで複数端末からアプリをインストールした場合、または条件を達成した場合\n※ご家族やご友人などによる、同一IPアドレス環境下での複数端末からのアプリインストールや条件達成が確認された場合は報酬対象外となります。\n・広告の利用にあたって不正があったことが認められた場合\n・公共WiFiを利用してアプリをインストールした場合、または条件を達成した場合\n・日本国以外からの利用、または日本国以外のIPアドレスを利用した場合\n・「Appからのトラッキング要求を許可」設定がOFFになっている場合\n※設定方法：設定→プライバシー→トラッキング→「Appからのトラッキング要求を許可」をON\n\n■報酬が付与されない場合の調査に関して\n・条件達成後に報酬が付与されない場合、本サイトのお問合わせフォームよりご連絡ください。\n・報酬が付与されない場合の調査受付期限はアプリをインストールした日を起算日として45日間以内までとなります。\n・直接広告主へ問合わせることはお控えください。\n・本広告は広告主側に調査を依頼するため、3ヶ月程度お時間を頂戴する場合があります。\n・調査に関して虚偽の申告が認められた場合は却下となります。\n・報酬の調査依頼時に該当アプリをアンインストールしている場合は却下となります。\n・報酬が付与されない場合の調査には、下記の情報が必要になります。\n　・達成した条件\n　・条件を達成したことが確認できるキャプチャ\n　・アプリTOP画面のキャプチャ\n　・マイページまたは、ユーザーIDが確認できるキャプチャ\n　・条件達成日\n　・インストール日\n　・OS（iOS／Android）\n　・ユーザーID\n\nユーザーIDが確認できない場合、下記の情報が必要になります。\n・GAID（端末ID）\n※端末IDの確認方法\n「Google advertising ID」を確認→Android端末内の「Google設定」を開き、”広告”をクリック、ページ下部の広告IDを確認してください。",
+   "seeded": false,
+   "first_seen": "2026-12-25",
+   "first_seen_at": "2026-12-25 11:00",
+   "last_seen": "2026-12-25"
+  },
+  "poikatsu_club:22959": {
+   "site": "poikatsu_club",
+   "deal_id": "22959",
+   "title": "ブレードウォー_マルチ4（iOS）",
+   "points_text": "8244pt",
+   "yen": 8244.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/22959",
+   "condition": "新規アプリインストール後、各ミッションクリアで条件達成となります。\n1：新規アプリインストール後、30日以内に火炉レベル10達成■到達目安：2時間\n2：新規アプリインストール後、30日以内に火炉レベル15達成■到達目安：4日\n3：新規アプリインストール後、『月パス』購入完了■到達目安：即時\n4：新規アプリインストール後、累計課金金額 2,000円以上達成■到達目安：即時\n5：新規アプリインストール後、30日以内に火炉レベル23達成■到達目安：16日\n6：新規アプリインストール後、30日以内に火炉レベル27達成（条件：課金累計金額2,000円以上）■到達目安：20日\n7：新規アプリインストール後、累計課金金額8,000円以上達成（条件：火炉レベル10達成かつ、課金累計金額2,000円以上は必須）■到達目安：即時\n8：新規アプリインストール後、30日以内に火炉レベル30達成（条件：課金累計金額8,000円以上）■到達目安：25日\n\n■条件達成に関する注意事項\n・広告をクリックしてから1時間以内にアプリ起動まで完了しなかった場合、報酬の対象外となることがあります。\n※広告をクリックしてからアプリ起動までに1時間を超える場合は、アプリ起動前に再度広告をクリックしてください。\n・本広告経由でアプリをインストールした際の条件が適用されます。\n※同時期に同一アプリの他の広告に参加されている場合は、本広告に参加できません。\n・アプリをインストールした日を起算日として、30日間（720時間）以内での達成が条件となります。\n・広告をクリックした端末でアプリをインストールしてください。\n・アプリをインストールした端末で条件を達成してください、他の端末にデータの引き継ぎを行うと報酬の対象外となります。\n・広告をクリックしてから条件を達成するまでに、ブラウザおよび通信環境を変更した場合、報酬の対象外となることがあります。\n・通信環境が不安定な状態やオフラインモードで条件を達成した場合、報酬の対象外となることがあります。\n・条件達成後、報酬の反映までに一定の時間を要する場合があります。\n・広告は予告なく変更・終了する場合があります。\n・iOS15以降をご利用で、iCloud+ を利用しておりプライベートリレーの設定をONにされている場合、正常に計測できず、報酬の対象外となることがあります。\nプライベートリレーの設定をOFFにしてからご利用ください。\n※設定方法：設定→Apple ID→iCloud→プライベートリレー→スライドボタンOFF\n\n■却下条件\n・通信環境が不安定な状態でアプリをインストールした場合\n・本広告を経由したアプリのインストールが確認できない場合\n・過去に同一アプリをインストールしたことがある場合\n・過去に同一アプリ内で条件を達成したことがある場合\n・アプリを新規インストールした端末に、異なる端末のデータを引き継いで条件を達成した場合\n・アプリを新規インストールした端末とは異なる端末に、データを引き継いで条件を達成した場合\n・同一IPアドレスで複数端末からアプリをインストールした場合、または条件を達成した場合\n※ご家族やご友人などによる、同一IPアドレス環境下での複数端末からのアプリインストールや条件達成が確認された場合は報酬対象外となります。\n・広告の利用にあたって不正があったことが認められた場合\n・公共WiFiを利用してアプリをインストールした場合、または条件を達成した場合\n・日本国以外からの利用、または日本国以外のIPアドレスを利用した場合\n・「Appからのトラッキング要求を許可」設定がOFFになっている場合\n※設定方法：設定→プライバシー→トラッキング→「Appからのトラッキング要求を許可」をON\n\n■報酬が付与されない場合の調査に関して\n・条件達成後に報酬が付与されない場合、本サイトのお問合わせフォームよりご連絡ください。\n・報酬が付与されない場合の調査受付期限はアプリをインストールした日を起算日として45日間以内までとなります。\n・直接広告主へ問合わせることはお控えください。\n・本広告は広告主側に調査を依頼するため、3ヶ月程度お時間を頂戴する場合があります。\n・調査に関して虚偽の申告が認められた場合は却下となります。\n・報酬の調査依頼時に該当アプリをアンインストールしている場合は却下となります。\n・報酬が付与されない場合の調査には、下記の情報が必要になります。\n　・達成した条件\n　・条件を達成したことが確認できるキャプチャ\n　・アプリTOP画面のキャプチャ\n　・マイページまたは、ユーザーIDが確認できるキャプチャ\n　・条件達成日\n　・インストール日\n　・OS（iOS／Android）\n　・ユーザーID\n\nユーザーIDが確認できない場合、下記の情報が必要になります。\n・IDFA（端末ID）\n※端末IDの確認方法\n①下記アプリをインストールし、「IDFA(デバイスID)」を確認してください。\nhttps://apps.apple.com/jp/app/adjust-insights/id1125517808\n②数字が全て0になる場合→設定→プライバシー→トラッキングの画面で、「adjust Insights」を許可にして確認してください。",
+   "seeded": false,
+   "first_seen": "2026-12-25",
+   "first_seen_at": "2026-12-25 11:00",
    "last_seen": "2026-12-25"
   }
  }

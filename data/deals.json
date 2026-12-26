@@ -170276,8 +170276,8 @@
    "site": "mikoshi_mall",
    "deal_id": "980",
    "title": "JCB Biz ONE　ゴールド",
-   "points_text": "28350pt",
-   "yen": 25515.0,
+   "points_text": "25650pt",
+   "yen": 23085.0,
    "percent": null,
    "url": "https://web.mikoshi.jp/shopping/980",
    "condition": "新規カード発行",
@@ -170285,8 +170285,7 @@
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-26",
    "seed_filled": true,
-   "renewed_at": "2026-12-02 13:00",
-   "renewed_from": "6840pt"
+   "renew_hold": true
   },
   "mikoshi_mall:1148": {
    "site": "mikoshi_mall",
@@ -170338,8 +170337,8 @@
    "site": "mikoshi_mall",
    "deal_id": "979",
    "title": "JCB Biz ONE　一般",
-   "points_text": "27000pt",
-   "yen": 24300.0,
+   "points_text": "24300pt",
+   "yen": 21870.0,
    "percent": null,
    "url": "https://web.mikoshi.jp/shopping/979",
    "condition": "新規カード発行",
@@ -170347,8 +170346,7 @@
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-26",
    "seed_filled": true,
-   "renewed_at": "2026-12-02 11:00",
-   "renewed_from": "6480pt"
+   "renew_hold": true
   },
   "mikoshi_mall:2170": {
    "site": "mikoshi_mall",
@@ -294631,7 +294629,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-26"
   },
   "moppy:161609": {
    "site": "moppy",
@@ -407628,7 +407626,7 @@
    "seeded": false,
    "first_seen": "2026-08-27",
    "first_seen_at": "2026-08-27 21:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   "powl:40022": {
    "site": "powl",
@@ -481847,7 +481845,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-26",
    "backfill_dated": true,
    "site_new": true,
    "renewed_at": "2026-12-11 01:00",
@@ -865986,7 +865984,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 15:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   "poikatsu_club:22911": {
    "site": "poikatsu_club",
@@ -866000,7 +865998,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 15:00",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "renewed_at": "2026-12-25 01:00",
    "renewed_from": "12216pt"
   },
@@ -867093,7 +867091,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 21:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   "poikatsu_club:22922": {
    "site": "poikatsu_club",
@@ -868288,7 +868286,7 @@
    "seeded": false,
    "first_seen": "2026-12-24",
    "first_seen_at": "2026-12-24 17:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   "chobirich:1906427": {
    "site": "chobirich",

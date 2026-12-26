@@ -55987,17 +55987,16 @@
    "site": "rebates",
    "deal_id": "14694",
    "title": "UNITED ARROWS ONLINE",
-   "points_text": "5.0%",
+   "points_text": "4.0%",
    "yen": null,
-   "percent": 5.0,
+   "percent": 4.0,
    "url": "https://www.rebates.jp/united-arrows",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-26",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-12-24 10:00",
-   "renewed_from": "2.5%"
+   "renew_hold": true
   },
   "rebates:19260": {
    "site": "rebates",
@@ -61500,16 +61499,17 @@
    "site": "rebates",
    "deal_id": "10423",
    "title": "トリー バーチ 公式オンラインストア",
-   "points_text": "3.5%",
+   "points_text": "6.5%",
    "yen": null,
-   "percent": 3.5,
+   "percent": 6.5,
    "url": "https://www.rebates.jp/toryburch",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-26",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-26 10:00",
+   "renewed_from": "3.5%"
   },
   "rebates:14653": {
    "site": "rebates",
@@ -705804,8 +705804,8 @@
    "site": "mikoshi_mall",
    "deal_id": "2932",
    "title": "Amazon Prime Video",
-   "points_text": "600pt",
-   "yen": 540.0,
+   "points_text": "580pt",
+   "yen": 522.0,
    "percent": null,
    "url": "https://web.mikoshi.jp/shopping/2932",
    "condition": "新規会員登録後、7日以内にプライムビデオ初回視聴完了（最低1つの動画を10分以上）",
@@ -705814,8 +705814,7 @@
    "first_seen_at": "2026-10-06 13:00",
    "last_seen": "2026-12-26",
    "seed_filled": true,
-   "renewed_at": "2026-12-22 10:00",
-   "renewed_from": "580pt"
+   "renew_hold": true
   },
   "mikoshi_mall:2931": {
    "site": "mikoshi_mall",
@@ -759569,7 +759568,7 @@
    "seeded": false,
    "first_seen": "2026-11-01",
    "first_seen_at": "2026-11-01 01:00",
-   "last_seen": "2026-11-05"
+   "last_seen": "2026-12-26"
   },
   "gmo_poikatsu:13326": {
    "site": "gmo_poikatsu",

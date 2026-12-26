@@ -294626,7 +294626,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   "moppy:161609": {
    "site": "moppy",
@@ -295140,7 +295140,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "renew_hold": true
   },
   "moppy:160968": {
@@ -360086,7 +360086,7 @@
    "seeded": false,
    "first_seen": "2026-08-01",
    "first_seen_at": "2026-08-01 13:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "site_new": false
   },
   "moppy:148982": {
@@ -473738,7 +473738,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-27",
    "backfill_dated": true,
    "site_new": false
   },
@@ -473818,7 +473818,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "backfill_dated": true,
    "site_new": false
   },
@@ -474496,7 +474496,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-27",
    "backfill_dated": true,
    "site_new": false
   },
@@ -703202,7 +703202,7 @@
    "seeded": false,
    "first_seen": "2026-10-05",
    "first_seen_at": "2026-10-05 21:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "site_new": false,
    "delisted_at": "2026-11-03"
   },
@@ -825421,16 +825421,18 @@
    "site": "moppy",
    "deal_id": "162488",
    "title": "Quack Bag: Duck Mafia（第50章クリア）",
-   "points_text": "450P",
-   "yen": 450.0,
+   "points_text": "550P",
+   "yen": 550.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=162488",
    "condition": "【▼ポイント獲得条件】記載の条件を達成",
    "seeded": false,
    "first_seen": "2026-12-02",
    "first_seen_at": "2026-12-02 05:00",
-   "last_seen": "2026-12-22",
-   "site_new": false
+   "last_seen": "2026-12-27",
+   "site_new": false,
+   "renewed_at": "2026-12-27 05:00",
+   "renewed_from": "450P"
   },
   "chobirich:1904731": {
    "site": "chobirich",
@@ -857713,7 +857715,7 @@
    "seeded": false,
    "first_seen": "2026-12-18",
    "first_seen_at": "2026-12-18 21:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "site_new": false,
    "renewed_at": "2026-12-25 01:00"
   },
@@ -857729,7 +857731,7 @@
    "seeded": false,
    "first_seen": "2026-12-18",
    "first_seen_at": "2026-12-18 21:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "site_new": false,
    "renewed_at": "2026-12-25 01:00"
   },
@@ -858409,7 +858411,7 @@
    "seeded": false,
    "first_seen": "2026-12-19",
    "first_seen_at": "2026-12-19 01:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "site_new": false,
    "renewed_at": "2026-12-26 05:00"
   },
@@ -865952,7 +865954,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 15:00",
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   "poikatsu_club:22906": {
    "site": "poikatsu_club",
@@ -869321,7 +869323,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 10:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "delisted_at": "2026-12-25"
   },
   "warau:210938": {
@@ -869627,7 +869629,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 13:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "delisted_at": "2026-12-25"
   },
   "amefri:143893": {
@@ -872490,7 +872492,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   "pointchips:1636": {
    "site": "pointchips",
@@ -872504,7 +872506,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   "pointchips:1637": {
    "site": "pointchips",

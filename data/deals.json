@@ -320110,7 +320110,7 @@
   "moppy:102667": {
    "site": "moppy",
    "deal_id": "102667",
-   "title": "※合計13,000P※楽天銀行 口座開設",
+   "title": "【12/31まで合計15,000P】楽天銀行 口座開設",
    "points_text": "1,500P",
    "yen": 1500.0,
    "percent": null,
@@ -320119,7 +320119,7 @@
    "seeded": false,
    "first_seen": "2026-07-13",
    "first_seen_at": "2026-07-13 12:37",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "delisted_at": "2026-07-13"
   },
   "moppy:152830": {
@@ -400407,7 +400407,7 @@
    "seeded": false,
    "first_seen": "2026-08-24",
    "first_seen_at": "2026-08-24 17:00",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "site_new": true,
    "renewed_at": "2026-12-25 13:15"
   },
@@ -404919,8 +404919,8 @@
    "site": "moppy",
    "deal_id": "162051",
    "title": "CoincheckアプリDL（コインチェックアプリダウンロード）",
-   "points_text": "60P",
-   "yen": 60.0,
+   "points_text": "50P",
+   "yen": 50.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=162051",
    "condition": "新規アプリインストール後の初回起動",
@@ -404930,8 +404930,7 @@
    "last_seen": "2026-12-26",
    "site_new": true,
    "delisted_at": "2026-08-29",
-   "renewed_at": "2026-11-22 21:00",
-   "renewed_from": "40P"
+   "renew_hold": true
   },
   "moppy:162047": {
    "site": "moppy",
@@ -482827,9 +482826,9 @@
   "moppy:158473": {
    "site": "moppy",
    "deal_id": "158473",
-   "title": "Hulu（フールー）",
-   "points_text": "3,000P",
-   "yen": 3000.0,
+   "title": "【1/4まで超還元】Hulu（フールー）",
+   "points_text": "3,300P",
+   "yen": 3300.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=158473",
    "condition": "初回の見放題会員（月額有料）登録",
@@ -482839,7 +482838,7 @@
    "last_seen": "2026-12-26",
    "backfill_dated": true,
    "site_new": false,
-   "renewed_at": "2026-12-24 21:00",
+   "renewed_at": "2026-12-26 13:00",
    "renewed_from": "2,400P"
   },
   "moppy:154946": {
@@ -783665,8 +783664,8 @@
    "site": "powl",
    "deal_id": "44920",
    "title": "ライフカード（利用）",
-   "points_text": "76,800pt",
-   "yen": 7680.0,
+   "points_text": "84,000pt",
+   "yen": 8400.0,
    "percent": null,
    "url": "https://web.powl.jp/reward/44920",
    "condition": "",
@@ -783674,7 +783673,8 @@
    "first_seen": "2026-11-11",
    "first_seen_at": "2026-11-11 01:00",
    "last_seen": "2026-12-26",
-   "renew_hold": true
+   "renewed_at": "2026-12-26 13:00",
+   "renewed_from": "76,800pt"
   },
   "powl:44921": {
    "site": "powl",
@@ -838826,8 +838826,8 @@
    "site": "moppy",
    "deal_id": "162533",
    "title": "※還元UP※ラグナロク：アドベンチャーズ(初回起動)",
-   "points_text": "140P",
-   "yen": 140.0,
+   "points_text": "100P",
+   "yen": 100.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=162533",
    "condition": "初回起動完了",
@@ -838836,8 +838836,7 @@
    "first_seen_at": "2026-12-09 21:00",
    "last_seen": "2026-12-26",
    "site_new": true,
-   "renewed_at": "2026-12-21 15:00",
-   "renewed_from": "80P"
+   "renew_hold": true
   },
   "moppy:162532": {
    "site": "moppy",
@@ -857734,7 +857733,7 @@
    "seeded": false,
    "first_seen": "2026-12-18",
    "first_seen_at": "2026-12-18 21:00",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "site_new": false,
    "renewed_at": "2026-12-25 01:00"
   },
@@ -872460,7 +872459,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   "pointchips:1633": {
    "site": "pointchips",

@@ -1297,9 +1297,7 @@
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-24",
    "condition": "ポイント対象者の条件を満たしたうえで、新規個別面談への申込後、 90日以内の個別面談実施",
-   "site_new": true,
-   "renewed_at": "2026-12-23 01:00",
-   "renewed_from": "80,000P"
+   "site_new": false
   },
   "moppy:4165": {
    "site": "moppy",
@@ -78532,8 +78530,7 @@
    "seeded": false,
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-24",
-   "site_new": true,
-   "renewed_at": "2026-12-24 13:15"
+   "site_new": false
   },
   "moppy:6612": {
    "site": "moppy",
@@ -286565,9 +286562,7 @@
    "first_seen": "2026-07-07",
    "first_seen_at": "2026-07-07 10:36",
    "last_seen": "2026-12-24",
-   "site_new": true,
-   "renewed_at": "2026-12-24 13:15",
-   "renewed_from": "13,000P"
+   "site_new": false
   },
   "moppy:158378": {
    "site": "moppy",
@@ -293159,9 +293154,7 @@
    "first_seen": "2026-07-09",
    "first_seen_at": "2026-07-09 15:00",
    "last_seen": "2026-12-24",
-   "site_new": true,
-   "renewed_at": "2026-12-24 13:15",
-   "renewed_from": "10,000P"
+   "site_new": false
   },
   "moppy:157635": {
    "site": "moppy",
@@ -293176,9 +293169,7 @@
    "first_seen": "2026-07-09",
    "first_seen_at": "2026-07-09 15:00",
    "last_seen": "2026-12-24",
-   "site_new": true,
-   "renewed_at": "2026-12-24 13:15",
-   "renewed_from": "10,000P"
+   "site_new": false
   },
   "moppy:142186": {
    "site": "moppy",
@@ -319039,7 +319030,7 @@
    "first_seen": "2026-07-11",
    "first_seen_at": "2026-07-11 01:00",
    "last_seen": "2026-12-24",
-   "site_new": true,
+   "site_new": false,
    "renew_hold": true
   },
   "moppy:141416": {
@@ -329530,9 +329521,7 @@
    "first_seen": "2026-07-16",
    "first_seen_at": "2026-07-16 13:00",
    "last_seen": "2026-12-24",
-   "site_new": true,
-   "renewed_at": "2026-12-17 01:00",
-   "renewed_from": "20,000P"
+   "site_new": false
   },
   "warau:204691": {
    "site": "warau",
@@ -345111,7 +345100,8 @@
    "first_seen": "2026-07-25",
    "first_seen_at": "2026-07-25 01:01",
    "last_seen": "2026-12-27",
-   "site_new": false
+   "site_new": true,
+   "renewed_at": "2026-12-27 13:15"
   },
   "moppy:130135": {
    "site": "moppy",
@@ -365038,8 +365028,7 @@
    "first_seen": "2026-08-04",
    "first_seen_at": "2026-08-04 21:00",
    "last_seen": "2026-12-24",
-   "site_new": true,
-   "renewed_at": "2026-12-24 13:15"
+   "site_new": false
   },
   "moppy:161967": {
    "site": "moppy",
@@ -401321,7 +401310,7 @@
    "first_seen": "2026-08-25",
    "first_seen_at": "2026-08-25 01:00",
    "last_seen": "2026-12-24",
-   "site_new": true,
+   "site_new": false,
    "renew_hold": true
   },
   "moppy:147520": {
@@ -769477,7 +769466,7 @@
    "last_seen": "2026-12-25",
    "site_new": true,
    "renew_hold": true,
-   "dead_streak": 2
+   "delisted_at": "2026-12-27"
   },
   "warau:208651": {
    "site": "warau",
@@ -794582,9 +794571,7 @@
    "first_seen": "2026-11-16",
    "first_seen_at": "2026-11-16 13:00",
    "last_seen": "2026-12-24",
-   "site_new": true,
-   "renewed_at": "2026-12-24 13:15",
-   "renewed_from": "1,350pt"
+   "site_new": false
   },
   "amefri:142647": {
    "site": "amefri",
@@ -819667,7 +819654,8 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 13:00",
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-26",
+   "dead_streak": 1
   },
   "powl:47981": {
    "site": "powl",
@@ -819813,7 +819801,8 @@
    "seeded": false,
    "first_seen": "2026-11-30",
    "first_seen_at": "2026-11-30 15:00",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-11-30",
+   "dead_streak": 1
   },
   "warau:209762": {
    "site": "warau",
@@ -865225,7 +865214,7 @@
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 13:00",
    "last_seen": "2026-12-27",
-   "site_new": true
+   "site_new": false
   },
   "moppy:6903": {
    "site": "moppy",
@@ -867208,7 +867197,8 @@
    "seeded": false,
    "first_seen": "2026-12-24",
    "first_seen_at": "2026-12-24 01:00",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-24",
+   "dead_streak": 1
   },
   "warau:210800": {
    "site": "warau",

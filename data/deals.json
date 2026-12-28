@@ -80010,7 +80010,7 @@
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-11"
+   "last_seen": "2026-12-28"
   },
   "getmoney:67041": {
    "site": "getmoney",
@@ -80023,7 +80023,7 @@
    "condition": "",
    "seeded": false,
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-08"
+   "last_seen": "2026-12-28"
   },
   "getmoney:67035": {
    "site": "getmoney",
@@ -90024,7 +90024,7 @@
   "powl:28565": {
    "site": "powl",
    "deal_id": "28565",
-   "title": "【貸出3万円以上】BitLending（ビットレンディング）",
+   "title": "貸借料率10％ブーストキャンペーン実施中！【貸出3万円以上】BitLending（ビットレンディング）",
    "points_text": "56,000pt",
    "yen": 5600.0,
    "percent": null,
@@ -90038,7 +90038,7 @@
   "powl:28566": {
    "site": "powl",
    "deal_id": "28566",
-   "title": "【貸出50万円以上】BitLending（ビットレンディング）",
+   "title": "貸借料率10％ブーストキャンペーン実施中！【貸出50万円以上】BitLending（ビットレンディング）",
    "points_text": "136,000pt",
    "yen": 13600.0,
    "percent": null,
@@ -295151,7 +295151,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-12",
+   "last_seen": "2026-12-28",
    "site_new": false
   },
   "moppy:159179": {
@@ -295954,11 +295954,11 @@
    "yen": 21888.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=160688",
-   "condition": "新規アプリインストール後、45日以内に各成果地点到達でクリア",
+   "condition": "新規アプリインストール後、各ミッションクリア",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "site_new": false,
    "renewed_at": "2026-12-21 21:00",
    "renewed_from": "15,775P"
@@ -295966,17 +295966,18 @@
   "moppy:159713": {
    "site": "moppy",
    "deal_id": "159713",
-   "title": "GiGO ONLINE CRANE ギゴクレ（StepUp）【iOS】",
-   "points_text": "1,089P",
-   "yen": 1089.0,
+   "title": "GiGO ONLINE CRANE ギゴクレ（StepUp）_iOS",
+   "points_text": "1,008P",
+   "yen": 1008.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=159713",
-   "condition": "新規アプリインストール後、【StepUpミッション!!】クリア",
+   "condition": "新規アプリインストール後、各ミッションクリア",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-07-09",
-   "site_new": false
+   "last_seen": "2026-12-28",
+   "site_new": false,
+   "renew_hold": true
   },
   "moppy:158232": {
    "site": "moppy",
@@ -296683,7 +296684,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "renewed_at": "2026-09-01 15:00",
    "renewed_from": "378P",
    "site_new": false
@@ -488874,19 +488875,18 @@
    "site": "moppy",
    "deal_id": "6831",
    "title": "【航空券】 Skyscanner（スカイスキャナー）",
-   "points_text": "1.5%",
+   "points_text": "1.0%",
    "yen": null,
-   "percent": 1.5,
+   "percent": 1.0,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=6831",
    "condition": "Web予約完了後、1年以内の旅程完了",
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-28",
    "backfill_dated": true,
    "delisted_at": "2026-09-18",
-   "renewed_at": "2026-11-25 21:00",
-   "renewed_from": "1.0%"
+   "renew_hold": true
   },
   "moppy:129463": {
    "site": "moppy",
@@ -807081,29 +807081,33 @@
    "site": "powl",
    "deal_id": "45286",
    "title": "SubRest（サブレスト）[インストール＆ログイン]（iOS）",
-   "points_text": "560pt",
-   "yen": 56.0,
+   "points_text": "590pt",
+   "yen": 59.0,
    "percent": null,
    "url": "https://web.powl.jp/reward/45286",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-28",
+   "renewed_at": "2026-12-28 15:00",
+   "renewed_from": "560pt"
   },
   "powl:45287": {
    "site": "powl",
    "deal_id": "45287",
    "title": "SubRest（サブレスト）[インストール＆ログイン]（Android）",
-   "points_text": "560pt",
-   "yen": 56.0,
+   "points_text": "590pt",
+   "yen": 59.0,
    "percent": null,
    "url": "https://web.powl.jp/reward/45287",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-11-20",
    "first_seen_at": "2026-11-20 21:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-28",
+   "renewed_at": "2026-12-28 15:00",
+   "renewed_from": "560pt"
   },
   "powl:45288": {
    "site": "powl",
@@ -821292,7 +821296,7 @@
    "seeded": false,
    "first_seen": "2026-12-01",
    "first_seen_at": "2026-12-01 01:00",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-28",
    "delisted_at": "2026-12-10"
   },
   "warau:209732": {
@@ -842260,8 +842264,8 @@
    "site": "gendama",
    "deal_id": "1607069",
    "title": "[数量限定] マイナビウエディング/来店予約  ※最大75,000円相当の電子マネープレゼントキャンペーン実施中！",
-   "points_text": "10,000pt",
-   "yen": 1000.0,
+   "points_text": "14,000pt",
+   "yen": 1400.0,
    "percent": null,
    "url": "https://www.gendama.jp/service/item/1607069",
    "condition": "マイナビウエディング内の指定結婚式場でのブライダルフェア予約・見学予約",
@@ -842269,7 +842273,7 @@
    "first_seen": "2026-12-10",
    "first_seen_at": "2026-12-10 21:00",
    "last_seen": "2026-12-28",
-   "renewed_at": "2026-12-11 13:00",
+   "renewed_at": "2026-12-28 15:00",
    "renewed_from": "9,000pt"
   },
   "warau:210187": {
@@ -857274,7 +857278,7 @@
    "seeded": false,
    "first_seen": "2026-12-18",
    "first_seen_at": "2026-12-18 17:00",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   "moppy:161333": {
    "site": "moppy",
@@ -864566,7 +864570,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 01:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-28"
   },
   "poikatsu_club:22887": {
    "site": "poikatsu_club",
@@ -866273,7 +866277,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 17:00",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   "poikatsu_club:22919": {
    "site": "poikatsu_club",
@@ -866287,7 +866291,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 17:00",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   "poikatsu_club:22918": {
    "site": "poikatsu_club",
@@ -866998,7 +867002,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 21:00",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   "poikatsu_club:22922": {
    "site": "poikatsu_club",
@@ -868198,7 +868202,7 @@
    "seeded": false,
    "first_seen": "2026-12-24",
    "first_seen_at": "2026-12-24 17:00",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   "chobirich:1906427": {
    "site": "chobirich",
@@ -873601,6 +873605,356 @@
    "seeded": false,
    "first_seen": "2026-12-28",
    "first_seen_at": "2026-12-28 13:00",
+   "last_seen": "2026-12-28"
+  },
+  "moppy:162641": {
+   "site": "moppy",
+   "deal_id": "162641",
+   "title": "ブレードウォー三国（StepUp）_iOS",
+   "points_text": "11,574P",
+   "yen": 11574.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162641",
+   "condition": "新規アプリインストール後、各ミッションクリア",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "moppy:162652": {
+   "site": "moppy",
+   "deal_id": "162652",
+   "title": "Daily占い（デイリー占い）（110円コース）",
+   "points_text": "100P",
+   "yen": 100.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162652",
+   "condition": "キャリア決済での新規有料会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "moppy:162650": {
+   "site": "moppy",
+   "deal_id": "162650",
+   "title": "今日の運勢DX（110円コース）",
+   "points_text": "100P",
+   "yen": 100.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162650",
+   "condition": "キャリア決済での新規有料会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "moppy:162649": {
+   "site": "moppy",
+   "deal_id": "162649",
+   "title": "スマート占いDX（297円コース）",
+   "points_text": "300P",
+   "yen": 300.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162649",
+   "condition": "キャリア決済での新規有料会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "moppy:162647": {
+   "site": "moppy",
+   "deal_id": "162647",
+   "title": "名前が導く運命の恋（330円コース）",
+   "points_text": "330P",
+   "yen": 330.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162647",
+   "condition": "キャリア決済での新規有料会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "moppy:162646": {
+   "site": "moppy",
+   "deal_id": "162646",
+   "title": "らぶなび（330円コース）",
+   "points_text": "330P",
+   "yen": 330.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162646",
+   "condition": "キャリア決済での新規有料会員登録",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "moppy:162644": {
+   "site": "moppy",
+   "deal_id": "162644",
+   "title": "ポケパ365（StepUp）_iOS",
+   "points_text": "1,512P",
+   "yen": 1512.0,
+   "percent": null,
+   "url": "https://pc.moppy.jp/ad/detail.php?site_id=162644",
+   "condition": "新規アプリインストール後、各ミッションクリア",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:211085": {
+   "site": "warau",
+   "deal_id": "211085",
+   "title": "【GFRewards】プランツ・オン・ファイア（StepUp）",
+   "points_text": "2,573pt",
+   "yen": 2573.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211085",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:211086": {
+   "site": "warau",
+   "deal_id": "211086",
+   "title": "【GFRewards】プランツ・オン・ファイア（StepUp）",
+   "points_text": "2,573pt",
+   "yen": 2573.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211086",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:210551": {
+   "site": "warau",
+   "deal_id": "210551",
+   "title": "365チャージWiFi",
+   "points_text": "7%還元",
+   "yen": null,
+   "percent": 7.0,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210551",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:199687": {
+   "site": "warau",
+   "deal_id": "199687",
+   "title": "nojimaスマホ買取",
+   "points_text": "420pt",
+   "yen": 420.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199687",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:211083": {
+   "site": "warau",
+   "deal_id": "211083",
+   "title": "au PAY ゴールドカード",
+   "points_text": "4,000pt",
+   "yen": 4000.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211083",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:211082": {
+   "site": "warau",
+   "deal_id": "211082",
+   "title": "au PAY カード",
+   "points_text": "500pt",
+   "yen": 500.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211082",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:211080": {
+   "site": "warau",
+   "deal_id": "211080",
+   "title": "エン転職",
+   "points_text": "210pt",
+   "yen": 210.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211080",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:211076": {
+   "site": "warau",
+   "deal_id": "211076",
+   "title": "デザートショップ：マッチ3ラッシュ（StepUp）",
+   "points_text": "2,000pt",
+   "yen": 2000.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211076",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:211075": {
+   "site": "warau",
+   "deal_id": "211075",
+   "title": "デザートショップ：マッチ3ラッシュ（StepUp）",
+   "points_text": "2,000pt",
+   "yen": 2000.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211075",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:210026": {
+   "site": "warau",
+   "deal_id": "210026",
+   "title": "アキュビュー Johnson & Johnson（レンズアップル）",
+   "points_text": "5%還元",
+   "yen": null,
+   "percent": 5.0,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210026",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:210027": {
+   "site": "warau",
+   "deal_id": "210027",
+   "title": "CooperVision - クーパービジョン（レンズアップル）",
+   "points_text": "5%還元",
+   "yen": null,
+   "percent": 5.0,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210027",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:209877": {
+   "site": "warau",
+   "deal_id": "209877",
+   "title": "WAVE コンタクト（レンズアップル）",
+   "points_text": "5%還元",
+   "yen": null,
+   "percent": 5.0,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209877",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "warau:211067": {
+   "site": "warau",
+   "deal_id": "211067",
+   "title": "通信制高校リアルレビュー",
+   "points_text": "200pt",
+   "yen": 200.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211067",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "amefri:143949": {
+   "site": "amefri",
+   "deal_id": "143949",
+   "title": "プランツ・オン・ファイア【iOS】",
+   "points_text": "35,150pt",
+   "yen": 3515.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143949",
+   "condition": "条件達成",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "amefri:143948": {
+   "site": "amefri",
+   "deal_id": "143948",
+   "title": "プランツ・オン・ファイア【Android】",
+   "points_text": "35,150pt",
+   "yen": 3515.0,
+   "percent": null,
+   "url": "https://www.amefri.net/detail/id/143948",
+   "condition": "条件達成",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "tamaru_mall:2969": {
+   "site": "tamaru_mall",
+   "deal_id": "2969",
+   "title": "プレミアムパートナーズ 不動産面談",
+   "points_text": "10,000コイン",
+   "yen": 10000.0,
+   "percent": null,
+   "url": "https://furunavi.jp/tamaru/Advertisement/Detail?AdvertisementId=2969",
+   "condition": "オンライン個別面談完了",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "poikatsu_club:23006": {
+   "site": "poikatsu_club",
+   "deal_id": "23006",
+   "title": "プランツ・オン・ファイア（Android）",
+   "points_text": "4634pt",
+   "yen": 4634.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/23006",
+   "condition": "新規アプリインストール後、広告クリックから14日以内に\n・トロフィー300到達\n・トロフィー500到達\n・トロフィー1000到達\n・トロフィー1500到達\n・「グローリールビーパス」または「グローリーゴールドパス」購入\n・累積課金額5000円以上\nで成果となります。各成果地点毎に報酬が発生します。\r\n\r\nこのキャンペーンは2026/12/28以降にインストールされた方が対象です。\n\n成果地点到達後、報酬が24時間経過しても反映されない場合は、お問い合わせください。\n\n成果受付期限　　：広告クリックから14日以内\n成果調査受付期限：広告クリックから27日以内\n※掲載が終了した場合も成果達成期限までに達成された場合は成果対象となります。\n\n※同一アプリでの広告利用は1人1回までとなります。(OSが異なっても1回のみ参加可能)\n※同一アプリの成果地点違いのキャンペーンを複数利用いただくことはできません。\n【例】\nキャンペーン①アプリA/成果地点レベル10\nキャンペーン②アプリA/成果地点レベル20\n・インストール時に進行中のミッションに表示があることを確認できたキャンペーンがご利用いただけます。\n・キャンペーン①経由でインストールし、進行中のミッションに反映した後、キャンペーン②経由で再度インストールしても初回インストールではないため、進行中のミッションに表示されません。\n\n■成果調査に関して\n成果条件達成後に報酬が未付与の場合、本サイトのお問合せフォームよりご連絡ください。\n※広告主やスポンサーサイトへ直接問い合わせする事を固く禁じます。\n問い合わせた場合、いかなる理由があろうと報酬付与対象外となりますのでご了承ください。\n報酬未付与に関する調査の際は下記が必要になりますのでご準備ください。\n・広告クリック日時\n・成果達成日時\n・達成した条件\n・成果到達したことがわかるキャプチャ画像\n・アプリTOP画面のキャプチャ\n・OS（iOS／Android）\n・ユーザーIDのテキスト情報\n・マイページまたは、ユーザーIDが確認できるキャプチャ\nユーザーIDが確認できない場合、下記の情報が必要になります。\n・GAID（端末ID）\n※端末IDの確認方法\n「Google advertising ID」を確認→Android端末内の「Google設定」を開き、”広告”をクリック、ページ下部の広告IDを確認してください。\n\nまた下記内容に該当する場合、成果対象外となることがあります。\n・別の広告経由でインストールまたは成果到達した\n・既にアプリをインストールしている\n・広告クリックから成果に至るまで、同一の標準ブラウザ内で遷移されていない\n・【1時間以内】に広告クリックからアプリ初回起動までが完了しなかった\n・広告クリックから初回起動までに通信環境を変更した\n・回線が不安定な状態でインストールまたは成果地点に到達した\n・広告クリックした端末とは違う端末にデータを引き継いで成果地点まで到達した\n・他端末での同一IPアドレスからのインストールまたは成果到達した\n・他端末やご家族、ご友人と同一IPアドレスでのインストール\n・不正･虚偽の申請、その他異常値等\n・成果調査依頼時から完了までに該当アプリをアンインストールしている\n・端末の「追跡型広告を制限」設定がONになっている\n・公共WiFiをご利用しインストールまたは成果地点に到達した\n・日本国内以外からのアクセスまたは日本国以外のIPを利用したアクセス\n・異なる成果条件のキャンペーンからアプリをインストール\n・インストールが他の広告成果としてみなされている",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
+   "last_seen": "2026-12-28"
+  },
+  "poikatsu_club:23005": {
+   "site": "poikatsu_club",
+   "deal_id": "23005",
+   "title": "プランツ・オン・ファイア（iOS）",
+   "points_text": "4634pt",
+   "yen": 4634.0,
+   "percent": null,
+   "url": "https://poikatsu.club/projects/23005",
+   "condition": "新規アプリインストール後、広告クリックから14日以内に\n・トロフィー300到達\n・トロフィー500到達\n・トロフィー1000到達\n・トロフィー1500到達\n・「グローリールビーパス」または「グローリーゴールドパス」購入\n・累積課金額5000円以上\nで成果となります。各成果地点毎に報酬が発生します。\r\n\r\nこのキャンペーンは2026/12/28以降にインストールされた方が対象です。\n\n成果地点到達後、報酬が24時間経過しても反映されない場合は、お問い合わせください。\n\n成果受付期限　　：広告クリックから14日以内\n成果調査受付期限：広告クリックから27日以内\n※掲載が終了した場合も成果達成期限までに達成された場合は成果対象となります。\n\n※同一アプリでの広告利用は1人1回までとなります。(OSが異なっても1回のみ参加可能)\n※同一アプリの成果地点違いのキャンペーンを複数利用いただくことはできません。\n【例】\nキャンペーン①アプリA/成果地点レベル10\nキャンペーン②アプリA/成果地点レベル20\n・インストール時に進行中のミッションに表示があることを確認できたキャンペーンがご利用いただけます。\n・キャンペーン①経由でインストールし、進行中のミッションに反映した後、キャンペーン②経由で再度インストールしても初回インストールではないため、進行中のミッションに表示されません。\n\n■成果調査に関して\n成果条件達成後に報酬が未付与の場合、本サイトのお問合せフォームよりご連絡ください。\n※広告主やスポンサーサイトへ直接問い合わせする事を固く禁じます。\n問い合わせた場合、いかなる理由があろうと報酬付与対象外となりますのでご了承ください。\n報酬未付与に関する調査の際は下記が必要になりますのでご準備ください。\n・広告クリック日時\n・成果達成日時\n・達成した条件\n・成果到達したことがわかるキャプチャ画像\n・アプリTOP画面のキャプチャ\n・OS（iOS／Android）\n・ユーザーIDのテキスト情報\n・マイページまたは、ユーザーIDが確認できるキャプチャ\nユーザーIDが確認できない場合、下記の情報が必要になります。\n・IDFA（端末ID）\n※端末IDの確認方法\n①下記アプリをインストールし、「IDFA(デバイスID)」を確認してください。\nhttps://apps.apple.com/jp/app/adjust-insights/id1125517808\n②数字が全て0になる場合→設定→プライバシー→トラッキングの画面で、「adjust Insights」を許可にして確認してください。\n\n※iOSを11.0以上にアップグレードしていて、Safariの設定（設定≫Safari≫プライバシーとセキュリティ）で「サイト越えトラッキングを防ぐ」を有効にしている方は、成果対象外となることがあります。広告をご利用の前に、必ず端末の設定をご確認いただき、「サイト越えトラッキングを防ぐ」をOFFにしてください。\n※iOSを14.0以上にアップグレードしていて、トラッキングの設定（設定≫プライバシーとセキュリティ≫トラッキング）で「アプリからのトラッキング要求を許可」をOFFにしている方は、成果対象外となることがあります。広告をご利用の前に、必ず端末の設定をご確認いただき、「アプリからのトラッキング要求を許可」をONにしてください。\nまた該当インストールアプリの設定においても「アプリからのトラッキング要求を許可」をOFFにしている場合も成果対象外となることがあります。端末での許可だけでなく各アプリの設定でも「アプリからのトラッキング要求を許可」をONにしてください。「他社が所有するAppやWebサイトを横断してあなたを追跡する許可」が表示された場合はOKと回答していただくと該当設定がONになります。\n※iOS15以降をご利用で、iCloud+ を利用しておりプライベートリレーの設定をONにされている場合、正常に計測できず、報酬の対象外となることがあります。\nプライベートリレーの設定をOFFにしてからご利用ください。\n※設定方法：設定→Apple ID→iCloud→プライベートリレー→スライドボタンOFF\n\n\nまた下記内容に該当する場合、成果対象外となることがあります。\n・別の広告経由でインストールまたは成果到達した\n・既にアプリをインストールしている\n・広告クリックから成果に至るまで、同一の標準ブラウザ内で遷移されていない\n・【1時間以内】に広告クリックからアプリ初回起動までが完了しなかった\n・広告クリックから初回起動までに通信環境を変更した\n・回線が不安定な状態でインストールまたは成果地点に到達した\n・広告クリックした端末とは違う端末にデータを引き継いで成果地点まで到達した\n・他端末での同一IPアドレスからのインストールまたは成果到達した\n・他端末やご家族、ご友人と同一IPアドレスでのインストール\n・不正･虚偽の申請、その他異常値等\n・成果調査依頼時から完了までに該当アプリをアンインストールしている\n・端末の「追跡型広告を制限」設定がONになっている\n・公共WiFiをご利用しインストールまたは成果地点に到達した\n・日本国内以外からのアクセスまたは日本国以外のIPを利用したアクセス\n・異なる成果条件のキャンペーンからアプリをインストール\n・インストールが他の広告成果としてみなされている",
+   "seeded": false,
+   "first_seen": "2026-12-28",
+   "first_seen_at": "2026-12-28 15:00",
    "last_seen": "2026-12-28"
   }
  }

@@ -294266,7 +294266,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "moppy:160874": {
    "site": "moppy",
@@ -295520,7 +295520,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "site_new": false
   },
   "moppy:159742": {
@@ -295655,7 +295655,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "site_new": false,
    "renewed_at": "2026-10-12 05:00",
    "renewed_from": "133P"
@@ -296670,7 +296670,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "renewed_at": "2026-09-01 15:00",
    "renewed_from": "378P",
    "site_new": false
@@ -473566,7 +473566,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-30",
    "backfill_dated": true,
    "site_new": false,
    "renew_hold": true
@@ -476638,7 +476638,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "backfill_dated": true,
    "site_new": false
   },
@@ -511926,16 +511926,17 @@
    "site": "moppy",
    "deal_id": "157243",
    "title": "奇跡の力◆上地一美[396円コース]",
-   "points_text": "420P",
-   "yen": 420.0,
+   "points_text": "400P",
+   "yen": 400.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=157243",
    "condition": "月額396円（税込）コース会員登録",
    "seeded": false,
    "first_seen": "2026-09-15",
    "first_seen_at": "2026-09-15 01:00",
-   "last_seen": "2026-11-09",
-   "site_new": false
+   "last_seen": "2026-12-30",
+   "site_new": false,
+   "renew_hold": true
   },
   "moppy:157244": {
    "site": "moppy",
@@ -809315,7 +809316,7 @@
    "seeded": false,
    "first_seen": "2026-11-24",
    "first_seen_at": "2026-11-24 21:00",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "site_new": false
   },
   "moppy:1853": {
@@ -848863,7 +848864,7 @@
    "seeded": false,
    "first_seen": "2026-12-14",
    "first_seen_at": "2026-12-14 21:00",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "site_new": false,
    "renewed_at": "2026-12-28 01:00"
   },
@@ -872417,7 +872418,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "pointchips:1642": {
    "site": "pointchips",
@@ -873755,7 +873756,7 @@
    "seeded": false,
    "first_seen": "2026-12-28",
    "first_seen_at": "2026-12-28 15:00",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "site_new": true
   },
   "moppy:162647": {
@@ -874101,7 +874102,7 @@
    "seeded": false,
    "first_seen": "2026-12-28",
    "first_seen_at": "2026-12-28 17:00",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "delisted_at": "2026-12-29"
   },
   "warau:211100": {
@@ -874116,7 +874117,7 @@
    "seeded": false,
    "first_seen": "2026-12-28",
    "first_seen_at": "2026-12-28 17:00",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "delisted_at": "2026-12-29"
   },
   "warau:211102": {
@@ -874131,7 +874132,7 @@
    "seeded": false,
    "first_seen": "2026-12-28",
    "first_seen_at": "2026-12-28 17:00",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "delisted_at": "2026-12-29"
   },
   "warau:211099": {

@@ -61854,16 +61854,17 @@
    "site": "rebates",
    "deal_id": "13971",
    "title": "ビックカメラ.com",
-   "points_text": "2.0%",
+   "points_text": "5.0%",
    "yen": null,
-   "percent": 2.0,
+   "percent": 5.0,
    "url": "https://www.rebates.jp/bic-camera",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-29",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2026-12-29 13:00",
+   "renewed_from": "2.0%"
   },
   "rebates:19373": {
    "site": "rebates",
@@ -380863,17 +380864,16 @@
    "site": "line_catalog",
    "deal_id": "maisonmargiela-fragrances",
    "title": "メゾン マルジェラ フレグランス",
-   "points_text": "10.0%還元",
+   "points_text": "1.0%還元",
    "yen": null,
-   "percent": 10.0,
+   "percent": 1.0,
    "url": "https://ec.line.me/shop/maisonmargiela-fragrances/",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-08-17",
    "first_seen_at": "2026-08-17 13:00",
    "last_seen": "2026-12-29",
-   "renewed_at": "2026-11-24 11:00",
-   "renewed_from": "1.0%還元"
+   "renew_hold": true
   },
   "rebates:24771": {
    "site": "rebates",
@@ -421897,7 +421897,7 @@
    "seeded": false,
    "first_seen": "2026-09-02",
    "first_seen_at": "2026-09-02 21:00",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "site_new": false,
    "delisted_at": "2026-10-06",
    "renewed_at": "2026-10-17 01:00",
@@ -725087,7 +725087,7 @@
    "seeded": false,
    "first_seen": "2026-10-14",
    "first_seen_at": "2026-10-14 17:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "kurashiru_reward:18464": {
    "site": "kurashiru_reward",
@@ -861431,9 +861431,9 @@
    "seeded": false,
    "first_seen": "2026-12-22",
    "first_seen_at": "2026-12-22 01:00",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "site_new": false,
-   "renewed_at": "2026-12-26 15:00"
+   "renewed_at": "2026-12-29 13:00"
   },
   "amefri:143736": {
    "site": "amefri",
@@ -861447,9 +861447,9 @@
    "seeded": false,
    "first_seen": "2026-12-22",
    "first_seen_at": "2026-12-22 01:00",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "site_new": false,
-   "renewed_at": "2026-12-26 15:00"
+   "renewed_at": "2026-12-29 13:00"
   },
   "powl:46195": {
    "site": "powl",
@@ -872387,7 +872387,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "pointchips:1641": {
    "site": "pointchips",

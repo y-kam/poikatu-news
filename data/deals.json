@@ -296669,7 +296669,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "renewed_at": "2026-09-01 15:00",
    "renewed_from": "378P",
    "site_new": false
@@ -296886,7 +296886,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-29",
    "renewed_at": "2026-09-04 17:00",
    "renewed_from": "147P"
   },
@@ -481706,7 +481706,7 @@
   "moppy:157105": {
    "site": "moppy",
    "deal_id": "157105",
-   "title": "【PR】creal PB(年収500万円以上)【不動産投資個別面談/クリアルPB】",
+   "title": "※12/31まで35,000P※【PR】creal PB(年収500万円以上)【不動産投資個別面談/クリアルPB】",
    "points_text": "35,000P",
    "yen": 35000.0,
    "percent": null,
@@ -481715,7 +481715,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "backfill_dated": true,
    "site_new": true,
    "renewed_at": "2026-12-11 01:00",
@@ -571038,7 +571038,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "poikatsu_club:2134": {
    "site": "poikatsu_club",
@@ -725103,7 +725103,7 @@
    "seeded": false,
    "first_seen": "2026-10-14",
    "first_seen_at": "2026-10-14 17:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "powl:42588": {
    "site": "powl",
@@ -860320,17 +860320,17 @@
    "site": "amefri",
    "deal_id": "143702",
    "title": "Warline: スナイパー・スクワッド【iOS】",
-   "points_text": "245,730pt",
-   "yen": 24573.0,
+   "points_text": "166,080pt",
+   "yen": 16608.0,
    "percent": null,
    "url": "https://www.amefri.net/detail/id/143702",
    "condition": "条件達成",
    "seeded": false,
    "first_seen": "2026-12-21",
    "first_seen_at": "2026-12-21 13:00",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "site_new": false,
-   "renewed_at": "2026-12-28 01:00"
+   "renew_hold": true
   },
   "amefri:143700": {
    "site": "amefri",
@@ -862224,7 +862224,7 @@
    "seeded": false,
    "first_seen": "2026-12-22",
    "first_seen_at": "2026-12-22 13:00",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-29"
   },
   "warau:210700": {
    "site": "warau",
@@ -866892,7 +866892,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 21:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "poikatsu_club:22929": {
    "site": "poikatsu_club",
@@ -866920,7 +866920,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 21:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "poikatsu_club:22930": {
    "site": "poikatsu_club",
@@ -866934,7 +866934,7 @@
    "seeded": false,
    "first_seen": "2026-12-23",
    "first_seen_at": "2026-12-23 21:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "poikatsu_club:22931": {
    "site": "poikatsu_club",
@@ -870433,15 +870433,17 @@
    "site": "poikatsu_club",
    "deal_id": "22966",
    "title": "エイジ・オブ・エンパイア モバイル（iOS）",
-   "points_text": "4245pt",
-   "yen": 4245.0,
+   "points_text": "5351pt",
+   "yen": 5351.0,
    "percent": null,
    "url": "https://poikatsu.club/projects/22966",
    "condition": "新規アプリインストール後、広告クリックから\n・30日以内にチュートリアルを完了\n・30日以内にタウンセンター（城）をLv2に到達\n・30日以内にタウンセンター（城）をLv4に到達\n・30日以内にタウンセンター（城）をLv9に到達\n・30日以内にタウンセンター（城）をLv12に到達\n・30日以内にタウンセンター（城）をLv14に到達\n・30日以内にタウンセンター（城）をLv16に到達\n・30日以内にタウンセンター（城）をLv18に到達\n・30日以内にタウンセンター（城）をLv21に到達\n・30日以内にタウンセンター（城）をLv23に到達\n・30日以内に伝説の英雄を10体解放\n・30日以内にいずれかの英雄を星3にアップグレード\n・30日以内にタウンセンター（城）をLv9に到達し、4.99ドル以上商品を1回で購入\n・1日以内に1.99ドルのウィークリーパスを購入\n・30日以内に2.99ドルの建設キューパックを購入\n・30日以内に4.99ドル以上商品を1回で購入\n・30日以内に9.99ドル以上商品を1回で購入\nで成果となります。各成果地点毎に報酬が発生します。\n\n【課金条件に関するご注意】\n課金条件はドル建てで判定されます。\n日本円でのお支払い額は「条件達成時点の為替レート」でドルに換算されるため、\n同じ金額のご購入でも、時期によって条件を満たさない場合があります。\r\n\r\n成果地点到達後、報酬が24時間経過しても反映されない場合は、お問い合わせください。\n\n成果受付期限　　：広告クリックから1日以内（1.99ドルのウィークリーパスを購入）\n　　　　　　　　：広告クリックから30日以内（上記以外の成果地点）\n成果調査受付期限：広告クリックから8日以内（1.99ドルのウィークリーパスを購入）\n　　　　　　　　　広告クリックから37日以内（上記以外の成果地点）\n※掲載が終了した場合も成果達成期限までに達成された場合は成果対象となります。\n\n※同一アプリでの広告利用は1人1回までとなります。(OSが異なっても1回のみ参加可能)\n※同一アプリの成果地点違いのキャンペーンを複数利用いただくことはできません。\n【例】\nキャンペーン①アプリA/成果地点レベル10\nキャンペーン②アプリA/成果地点レベル20\n・インストール時に進行中のミッションに表示があることを確認できたキャンペーンがご利用いただけます。\n・キャンペーン①経由でインストールし、進行中のミッションに反映した後、キャンペーン②経由で再度インストールしても初回インストールではないため、進行中のミッションに表示されません。\n\n■成果調査に関して\n成果条件達成後に報酬が未付与の場合、本サイトのお問合せフォームよりご連絡ください。\n※広告主やスポンサーサイトへ直接問い合わせする事を固く禁じます。\n問い合わせた場合、いかなる理由があろうと報酬付与対象外となりますのでご了承ください。\n報酬未付与に関する調査の際は下記が必要になりますのでご準備ください。\n・成果到達したことがわかるキャプチャ画像\n・ゲーム内ユーザーIDのテキスト情報\n・ゲーム内ユーザーIDがわかるキャプチャ画像\n\n※iOSを11.0以上にアップグレードしていて、Safariの設定（設定≫Safari≫プライバシーとセキュリティ）で「サイト越えトラッキングを防ぐ」を有効にしている方は、成果対象外となることがあります。広告をご利用の前に、必ず端末の設定をご確認いただき、「サイト越えトラッキングを防ぐ」をOFFにしてください。\n※iOSを14.0以上にアップグレードしていて、トラッキングの設定（設定≫プライバシーとセキュリティ≫トラッキング）で「アプリからのトラッキング要求を許可」をOFFにしている方は、成果対象外となることがあります。広告をご利用の前に、必ず端末の設定をご確認いただき、「アプリからのトラッキング要求を許可」をONにしてください。\nまた該当インストールアプリの設定においても「アプリからのトラッキング要求を許可」をOFFにしている場合も成果対象外となることがあります。端末での許可だけでなく各アプリの設定でも「アプリからのトラッキング要求を許可」をONにしてください。「他社が所有するAppやWebサイトを横断してあなたを追跡する許可」が表示された場合はOKと回答していただくと該当設定がONになります。\n\nまた下記内容に該当する場合、成果対象外となることがあります。\n・別の広告経由でインストールまたは成果到達した\n・既にアプリをインストールしている\n・広告クリックから成果に至るまで、同一の標準ブラウザ内で遷移されていない\n・【1時間以内】に広告クリックからアプリ初回起動までが完了しなかった\n・広告クリックから初回起動までに通信環境を変更した\n・回線が不安定な状態でインストールまたは成果地点に到達した\n・広告クリックした端末とは違う端末にデータを引き継いで成果地点まで到達した\n・他端末での同一IPアドレスからのインストールまたは成果到達した\n・他端末やご家族、ご友人と同一IPアドレスでのインストール\n・不正･虚偽の申請、その他異常値等\n・成果調査依頼時から完了までに該当アプリをアンインストールしている\n・端末の「追跡型広告を制限」設定がONになっている\n・公共WiFiをご利用しインストールまたは成果地点に到達した\n・日本国内以外からのアクセスまたは日本国以外のIPを利用したアクセス\n・異なる成果条件のキャンペーンからアプリをインストール\n・インストールが他の広告成果としてみなされている",
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 17:00",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-29",
+   "renewed_at": "2026-12-29 17:00",
+   "renewed_from": "4245pt"
   },
   "poikatsu_club:22967": {
    "site": "poikatsu_club",
@@ -872436,7 +872438,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "pointchips:1638": {
    "site": "pointchips",
@@ -872450,7 +872452,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "pointchips:1635": {
    "site": "pointchips",
@@ -875457,6 +875459,132 @@
    "seeded": false,
    "first_seen": "2026-12-29",
    "first_seen_at": "2026-12-29 15:00",
+   "last_seen": "2026-12-29"
+  },
+  "warau:210921": {
+   "site": "warau",
+   "deal_id": "210921",
+   "title": "Sweet Impact：マッチ3パズル（StepUp）",
+   "points_text": "5,000pt",
+   "yen": 5000.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210921",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-29",
+   "first_seen_at": "2026-12-29 17:00",
+   "last_seen": "2026-12-29"
+  },
+  "warau:211174": {
+   "site": "warau",
+   "deal_id": "211174",
+   "title": "Sweet Impact：マッチ3パズル（StepUp）",
+   "points_text": "5,000pt",
+   "yen": 5000.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211174",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-29",
+   "first_seen_at": "2026-12-29 17:00",
+   "last_seen": "2026-12-29"
+  },
+  "warau:211169": {
+   "site": "warau",
+   "deal_id": "211169",
+   "title": "Loop Sort（StepUp）",
+   "points_text": "8,400pt",
+   "yen": 8400.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211169",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-29",
+   "first_seen_at": "2026-12-29 17:00",
+   "last_seen": "2026-12-29"
+  },
+  "warau:211166": {
+   "site": "warau",
+   "deal_id": "211166",
+   "title": "Loop Sort（StepUp）",
+   "points_text": "8,400pt",
+   "yen": 8400.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211166",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-29",
+   "first_seen_at": "2026-12-29 17:00",
+   "last_seen": "2026-12-29"
+  },
+  "warau:211081": {
+   "site": "warau",
+   "deal_id": "211081",
+   "title": "SBI証券（口座開設）",
+   "points_text": "2,000pt",
+   "yen": 2000.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211081",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-29",
+   "first_seen_at": "2026-12-29 17:00",
+   "last_seen": "2026-12-29"
+  },
+  "warau:211165": {
+   "site": "warau",
+   "deal_id": "211165",
+   "title": "Heroes vs Crazy Wiggler（StepUp）",
+   "points_text": "28,000pt",
+   "yen": 28000.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211165",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-29",
+   "first_seen_at": "2026-12-29 17:00",
+   "last_seen": "2026-12-29"
+  },
+  "warau:211161": {
+   "site": "warau",
+   "deal_id": "211161",
+   "title": "Heroes vs Crazy Wiggler（StepUp）",
+   "points_text": "20,000pt",
+   "yen": 20000.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211161",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-29",
+   "first_seen_at": "2026-12-29 17:00",
+   "last_seen": "2026-12-29"
+  },
+  "warau:211163": {
+   "site": "warau",
+   "deal_id": "211163",
+   "title": "なんでも酒やカクヤス（初回購入）",
+   "points_text": "1,200pt",
+   "yen": 1200.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211163",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-29",
+   "first_seen_at": "2026-12-29 17:00",
+   "last_seen": "2026-12-29"
+  },
+  "warau:211164": {
+   "site": "warau",
+   "deal_id": "211164",
+   "title": "“絆”のコミュニティ",
+   "points_text": "140pt",
+   "yen": 140.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=211164",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2026-12-29",
+   "first_seen_at": "2026-12-29 17:00",
    "last_seen": "2026-12-29"
   }
  }

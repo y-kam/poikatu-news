@@ -295096,7 +295096,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "site_new": false
   },
   "moppy:159179": {
@@ -295432,7 +295432,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "site_new": false
   },
   "moppy:160670": {
@@ -325995,7 +325995,7 @@
    "seeded": false,
    "first_seen": "2026-07-15",
    "first_seen_at": "2026-07-15 01:00",
-   "last_seen": "2026-12-16",
+   "last_seen": "2027-01-01",
    "site_new": true,
    "delisted_at": "2026-09-04",
    "renew_hold": true
@@ -343904,7 +343904,7 @@
    "seeded": false,
    "first_seen": "2026-07-24",
    "first_seen_at": "2026-07-24 21:00",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "site_new": false,
    "delisted_at": "2026-10-23"
   },
@@ -344956,7 +344956,7 @@
    "seeded": false,
    "first_seen": "2026-07-25",
    "first_seen_at": "2026-07-25 01:01",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "site_new": false
   },
   "warau:204925": {
@@ -359923,7 +359923,7 @@
    "seeded": false,
    "first_seen": "2026-08-01",
    "first_seen_at": "2026-08-01 13:00",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "site_new": false
   },
   "moppy:148982": {
@@ -400003,7 +400003,7 @@
    "seeded": false,
    "first_seen": "2026-08-24",
    "first_seen_at": "2026-08-24 13:00",
-   "last_seen": "2026-11-24",
+   "last_seen": "2027-01-01",
    "site_new": false
   },
   "pointtown:10027": {
@@ -417503,7 +417503,7 @@
    "seeded": false,
    "first_seen": "2026-09-01",
    "first_seen_at": "2026-09-01 13:00",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "renewed_at": "2026-10-01 01:00",
    "renewed_from": "55,000コイン"
   },
@@ -434474,7 +434474,7 @@
    "seeded": false,
    "first_seen": "2026-09-08",
    "first_seen_at": "2026-09-08 21:00",
-   "last_seen": "2026-11-16",
+   "last_seen": "2027-01-01",
    "site_new": true,
    "delisted_at": "2026-09-11",
    "renew_hold": true
@@ -502602,7 +502602,7 @@
    "seeded": false,
    "first_seen": "2026-09-10",
    "first_seen_at": "2026-09-10 01:00",
-   "last_seen": "2026-11-30",
+   "last_seen": "2027-01-01",
    "site_new": false
   },
   "moppy:161320": {
@@ -511818,7 +511818,7 @@
    "seeded": false,
    "first_seen": "2026-09-15",
    "first_seen_at": "2026-09-15 01:00",
-   "last_seen": "2026-12-08",
+   "last_seen": "2027-01-01",
    "site_new": false
   },
   "moppy:157270": {
@@ -646275,9 +646275,9 @@
    "site": "gendama",
    "deal_id": "1241266",
    "title": "公式通販【ダイソーネットストア】",
-   "points_text": "購入金額の 2.5%分のポイント",
+   "points_text": "購入金額の1.5％分のポイント",
    "yen": null,
-   "percent": 2.5,
+   "percent": 1.5,
    "url": "https://www.gendama.jp/service/item/1241266",
    "condition": "購入（リピート可）",
    "seeded": false,
@@ -646285,7 +646285,8 @@
    "first_seen_at": "2026-09-17 15:00",
    "last_seen": "2027-01-01",
    "backfill": true,
-   "backfill_dated": true
+   "backfill_dated": true,
+   "renew_hold": true
   },
   "gendama:1439534": {
    "site": "gendama",
@@ -703065,7 +703066,7 @@
    "seeded": false,
    "first_seen": "2026-10-05",
    "first_seen_at": "2026-10-05 21:00",
-   "last_seen": "2026-12-28",
+   "last_seen": "2027-01-01",
    "site_new": false,
    "delisted_at": "2026-11-03"
   },
@@ -717021,16 +717022,17 @@
    "site": "moppy",
    "deal_id": "145227",
    "title": "婚活の女神イリヤ (396円コース)",
-   "points_text": "420P",
-   "yen": 420.0,
+   "points_text": "400P",
+   "yen": 400.0,
    "percent": null,
    "url": "https://pc.moppy.jp/ad/detail.php?site_id=145227",
    "condition": "月額396円（税込）コース、初回会員登録",
    "seeded": false,
    "first_seen": "2026-10-08",
    "first_seen_at": "2026-10-08 05:00",
-   "last_seen": "2026-11-20",
-   "site_new": false
+   "last_seen": "2027-01-01",
+   "site_new": false,
+   "renew_hold": true
   },
   "chobirich:1900935": {
    "site": "chobirich",
@@ -845063,7 +845065,7 @@
    "seeded": false,
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11 21:00",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "site_new": false
   },
   "moppy:162560": {
@@ -845078,7 +845080,7 @@
    "seeded": false,
    "first_seen": "2026-12-11",
    "first_seen_at": "2026-12-11 21:00",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "site_new": false
   },
   "moppy:162559": {
@@ -846364,7 +846366,7 @@
    "seeded": false,
    "first_seen": "2026-12-12",
    "first_seen_at": "2026-12-12 05:00",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "site_new": false,
    "renew_hold": true
   },
@@ -860411,7 +860413,7 @@
    "seeded": false,
    "first_seen": "2026-12-21",
    "first_seen_at": "2026-12-21 13:00",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "site_new": false,
    "renewed_at": "2026-12-31 15:00"
   },
@@ -872550,7 +872552,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "pointchips:1639": {
    "site": "pointchips",
@@ -876906,6 +876908,34 @@
    "seeded": false,
    "first_seen": "2027-01-01",
    "first_seen_at": "2027-01-01 01:00",
+   "last_seen": "2027-01-01"
+  },
+  "hapitas:91701": {
+   "site": "hapitas",
+   "deal_id": "91701",
+   "title": "【久々の再開★増量還元中】東京スター銀行「おまとめローン」",
+   "points_text": "20,000pt",
+   "yen": 20000.0,
+   "percent": null,
+   "url": "https://hapitas.jp/item/detail/itemid/91701/",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2027-01-01",
+   "first_seen_at": "2027-01-01 05:00",
+   "last_seen": "2027-01-01"
+  },
+  "warau:210950": {
+   "site": "warau",
+   "deal_id": "210950",
+   "title": "DARWIN funding 出資完了",
+   "points_text": "60,000pt",
+   "yen": 60000.0,
+   "percent": null,
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210950",
+   "condition": "",
+   "seeded": false,
+   "first_seen": "2027-01-01",
+   "first_seen_at": "2027-01-01 05:00",
    "last_seen": "2027-01-01"
   }
  }

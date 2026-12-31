@@ -646275,9 +646275,9 @@
    "site": "gendama",
    "deal_id": "1241266",
    "title": "公式通販【ダイソーネットストア】",
-   "points_text": "購入金額の1.5％分のポイント",
+   "points_text": "購入金額の 2.5%分のポイント",
    "yen": null,
-   "percent": 1.5,
+   "percent": 2.5,
    "url": "https://www.gendama.jp/service/item/1241266",
    "condition": "購入（リピート可）",
    "seeded": false,
@@ -646286,7 +646286,8 @@
    "last_seen": "2027-01-01",
    "backfill": true,
    "backfill_dated": true,
-   "renew_hold": true
+   "renewed_at": "2027-01-01 08:00",
+   "renewed_from": "購入金額の1.5％分のポイント"
   },
   "gendama:1439534": {
    "site": "gendama",
@@ -861137,7 +861138,7 @@
    "seeded": false,
    "first_seen": "2026-12-21",
    "first_seen_at": "2026-12-21 21:00",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "site_new": false,
    "renewed_at": "2026-12-31 15:00"
   },
@@ -872566,21 +872567,23 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "pointchips:1638": {
    "site": "pointchips",
    "deal_id": "1638",
    "title": "Magic Pieces Rush",
-   "points_text": "最大 9,542 pt",
-   "yen": 9542.0,
+   "points_text": "最大 9,667 pt",
+   "yen": 9667.0,
    "percent": null,
    "url": "https://pointchips.com/promotion/detail/1638",
    "condition": "",
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01",
+   "renewed_at": "2027-01-01 08:00",
+   "renewed_from": "最大 9,542 pt"
   },
   "pointchips:1635": {
    "site": "pointchips",

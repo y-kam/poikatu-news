@@ -68852,17 +68852,16 @@
    "site": "line_catalog",
    "deal_id": "starbucks_onlinestore",
    "title": "スターバックス公式オンラインストア",
-   "points_text": "3.0%還元",
+   "points_text": "1.0%還元",
    "yen": null,
-   "percent": 3.0,
+   "percent": 1.0,
    "url": "https://ec.line.me/shop/starbucks_onlinestore/",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2026-12-31",
    "condition": "",
    "seed_filled": true,
-   "renewed_at": "2026-10-30 13:00",
-   "renewed_from": "1.0%還元"
+   "renew_hold": true
   },
   "line_catalog:jalpak_kokunai": {
    "site": "line_catalog",

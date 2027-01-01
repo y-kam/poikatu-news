@@ -646402,9 +646402,9 @@
    "site": "gendama",
    "deal_id": "1241266",
    "title": "公式通販【ダイソーネットストア】",
-   "points_text": "購入金額の1.5％分のポイント",
+   "points_text": "購入金額の 2.5%分のポイント",
    "yen": null,
-   "percent": 1.5,
+   "percent": 2.5,
    "url": "https://www.gendama.jp/service/item/1241266",
    "condition": "購入（リピート可）",
    "seeded": false,
@@ -646413,7 +646413,8 @@
    "last_seen": "2027-01-01",
    "backfill": true,
    "backfill_dated": true,
-   "renew_hold": true
+   "renewed_at": "2027-01-01 11:00",
+   "renewed_from": "購入金額の1.5％分のポイント"
   },
   "gendama:1439534": {
    "site": "gendama",

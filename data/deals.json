@@ -68310,16 +68310,17 @@
    "site": "line_catalog",
    "deal_id": "nike_com",
    "title": "[ナイキ公式]オンラインストアNIKE.COM",
-   "points_text": "5.0%還元",
+   "points_text": "8.0%還元",
    "yen": null,
-   "percent": 5.0,
+   "percent": 8.0,
    "url": "https://ec.line.me/shop/nike_com/",
    "seeded": false,
    "first_seen": "2026-07-05",
    "last_seen": "2027-01-02",
    "condition": "",
    "seed_filled": true,
-   "renew_hold": true
+   "renewed_at": "2027-01-02 21:00",
+   "renewed_from": "5.0%還元"
   },
   "line_catalog:orbisshop": {
    "site": "line_catalog",
@@ -294719,7 +294720,7 @@
    "seeded": false,
    "backfill": true,
    "first_seen": "2000-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "site_new": false
   },
   "moppy:161811": {
@@ -722602,7 +722603,7 @@
    "seeded": false,
    "first_seen": "2026-10-10",
    "first_seen_at": "2026-10-10 01:00",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "delisted_at": "2026-10-16"
   },
   "warau:207788": {
@@ -858021,9 +858022,9 @@
    "seeded": false,
    "first_seen": "2026-12-18",
    "first_seen_at": "2026-12-18 21:00",
-   "last_seen": "2026-12-28",
+   "last_seen": "2027-01-02",
    "site_new": false,
-   "renewed_at": "2026-12-28 05:00"
+   "renewed_at": "2027-01-02 21:00"
   },
   "amefri:143676": {
    "site": "amefri",
@@ -858648,7 +858649,7 @@
    "seeded": false,
    "first_seen": "2026-12-19",
    "first_seen_at": "2026-12-19 01:00",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "site_new": false,
    "renewed_at": "2027-01-01 21:00"
   },
@@ -858726,9 +858727,9 @@
    "seeded": false,
    "first_seen": "2026-12-19",
    "first_seen_at": "2026-12-19 01:00",
-   "last_seen": "2026-12-28",
+   "last_seen": "2027-01-02",
    "site_new": false,
-   "renewed_at": "2026-12-26 05:00"
+   "renewed_at": "2027-01-02 21:00"
   },
   "amefri:143649": {
    "site": "amefri",
@@ -869348,7 +869349,7 @@
    "seeded": false,
    "first_seen": "2026-12-24",
    "first_seen_at": "2026-12-24 21:00",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "renewed_at": "2027-01-01 17:00",
    "renewed_from": "5735pt"
   },
@@ -869364,7 +869365,7 @@
    "seeded": false,
    "first_seen": "2026-12-24",
    "first_seen_at": "2026-12-24 21:00",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "renewed_at": "2027-01-01 21:00",
    "renewed_from": "5735pt"
   },
@@ -869858,7 +869859,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 11:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "poikatsu_club:22959": {
    "site": "poikatsu_club",
@@ -872334,7 +872335,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "poikatsu_club:22980": {
    "site": "poikatsu_club",
@@ -872348,7 +872349,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "poikatsu_club:22995": {
    "site": "poikatsu_club",
@@ -872938,7 +872939,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "renewed_at": "2027-01-01 17:00",
    "renewed_from": "最大 13,320 pt"
   },
@@ -872954,7 +872955,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "renewed_at": "2027-01-01 21:00",
    "renewed_from": "最大 11,582 pt"
   },
@@ -872970,7 +872971,7 @@
    "seeded": false,
    "first_seen": "2026-12-25",
    "first_seen_at": "2026-12-25 21:00",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "renewed_at": "2027-01-01 21:00",
    "renewed_from": "最大 10,179 pt"
   },
